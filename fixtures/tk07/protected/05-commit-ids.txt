@@ -1,0 +1,14 @@
+commit 15a4d176df22350ff0b97c322784df68c1529d57 (HEAD -> feat/tk-06-core-dispatcher)
+Author: Example Author <immo@example.invalid>
+Date:   Tue Nov 11 19:40:12 2026 +0100
+
+    docs(tk-06): record the protectedHits input bound
+
+commit 0a88bd3f6b0e1c7d9a2f4e5c8b7a6d3e2f1c0b9a
+Author: Example Author <immo@example.invalid>
+Date:   Tue Nov 11 19:12:44 2026 +0100
+
+    fix(core): bound protectedHits input work before traversal
+
+ src/compression/orchestration.js | 42 ++++++++++++++++++++++-------
+ 1 file changed, 30 insertions(+), 12 deletions(-)

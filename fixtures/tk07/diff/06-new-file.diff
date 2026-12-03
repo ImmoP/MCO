@@ -1,0 +1,10 @@
+diff --git a/docs/new.md b/docs/new.md
+new file mode 100644
+index 0000000..5555555
+--- /dev/null
++++ b/docs/new.md
+@@ -0,0 +1,4 @@
++# New document
++
++First paragraph.
++Second paragraph.

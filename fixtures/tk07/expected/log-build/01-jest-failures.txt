@@ -1,0 +1,141 @@
+[mco-log-summary:v1 lines=151 kept=133 omitted=18]
+[mco-ref:d89c9169872ef8f66114459ece19fdd20457a7458e178ebaf2e6bfa96f48db80:tool-result:4962:fixture-session:08268ab5bdabd08dcf9550ef0109e17008ae2eeb313a0dfaf23b307ea635ad1e]
+> jest --runInBand
+PASS test/unit/module-0.test.js
+  module-0
+[mco-omitted: 3 lines: passing-tests]
+FAIL test/unit/module-0-failure.test.js
+  module-0-failure
+    ✓ passes the first assertion (1 ms)
+    ✕ fails the second assertion (4 ms)
+
+  ● module-0-failure › fails the second assertion
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 42
+    Received: undefined
+
+      87 |   const value = await read(ref);
+      88 |   expect(value.code).toBe('MCO_STORE_UNKNOWN_REF');
+         |                      ^
+      89 |   expect(value.pending).toBe(false);
+
+      at Object.<anonymous> (test/unit/module-0-failure.test.js:88:22)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5)
+PASS test/unit/module-1.test.js
+  module-1
+[mco-omitted: 3 lines: passing-tests]
+FAIL test/unit/module-1-failure.test.js
+  module-1-failure
+    ✓ passes the first assertion (1 ms)
+    ✕ fails the second assertion (4 ms)
+
+  ● module-1-failure › fails the second assertion
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 42
+    Received: undefined
+
+      87 |   const value = await read(ref);
+      88 |   expect(value.code).toBe('MCO_STORE_UNKNOWN_REF');
+         |                      ^
+      89 |   expect(value.pending).toBe(false);
+
+      at Object.<anonymous> (test/unit/module-1-failure.test.js:88:22)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5)
+PASS test/unit/module-2.test.js
+  module-2
+[mco-omitted: 3 lines: passing-tests]
+FAIL test/unit/module-2-failure.test.js
+  module-2-failure
+    ✓ passes the first assertion (1 ms)
+    ✕ fails the second assertion (4 ms)
+
+  ● module-2-failure › fails the second assertion
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 42
+    Received: undefined
+
+      87 |   const value = await read(ref);
+      88 |   expect(value.code).toBe('MCO_STORE_UNKNOWN_REF');
+         |                      ^
+      89 |   expect(value.pending).toBe(false);
+
+      at Object.<anonymous> (test/unit/module-2-failure.test.js:88:22)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5)
+PASS test/unit/module-3.test.js
+  module-3
+[mco-omitted: 3 lines: passing-tests]
+FAIL test/unit/module-3-failure.test.js
+  module-3-failure
+    ✓ passes the first assertion (1 ms)
+    ✕ fails the second assertion (4 ms)
+
+  ● module-3-failure › fails the second assertion
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 42
+    Received: undefined
+
+      87 |   const value = await read(ref);
+      88 |   expect(value.code).toBe('MCO_STORE_UNKNOWN_REF');
+         |                      ^
+      89 |   expect(value.pending).toBe(false);
+
+      at Object.<anonymous> (test/unit/module-3-failure.test.js:88:22)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5)
+PASS test/unit/module-4.test.js
+  module-4
+[mco-omitted: 3 lines: passing-tests]
+FAIL test/unit/module-4-failure.test.js
+  module-4-failure
+    ✓ passes the first assertion (1 ms)
+    ✕ fails the second assertion (4 ms)
+
+  ● module-4-failure › fails the second assertion
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 42
+    Received: undefined
+
+      87 |   const value = await read(ref);
+      88 |   expect(value.code).toBe('MCO_STORE_UNKNOWN_REF');
+         |                      ^
+      89 |   expect(value.pending).toBe(false);
+
+      at Object.<anonymous> (test/unit/module-4-failure.test.js:88:22)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5)
+PASS test/unit/module-5.test.js
+  module-5
+[mco-omitted: 3 lines: passing-tests]
+FAIL test/unit/module-5-failure.test.js
+  module-5-failure
+    ✓ passes the first assertion (1 ms)
+    ✕ fails the second assertion (4 ms)
+
+  ● module-5-failure › fails the second assertion
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 42
+    Received: undefined
+
+      87 |   const value = await read(ref);
+      88 |   expect(value.code).toBe('MCO_STORE_UNKNOWN_REF');
+         |                      ^
+      89 |   expect(value.pending).toBe(false);
+
+      at Object.<anonymous> (test/unit/module-5-failure.test.js:88:22)
+      at processTicksAndRejections (node:internal/process/task_queues:95:5)
+
+Test Suites: 6 failed, 6 passed, 12 total
+Tests:       6 failed, 36 passed, 42 total
+Snapshots:   0 total
+Time:        4.128 s
+Ran all test suites.

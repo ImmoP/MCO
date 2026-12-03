@@ -1,0 +1,6 @@
+# origin: mco-authored
+--- a/src/parser.ts
++++ b/src/parser.ts
+@@ -12,7 +12,7 @@
+-  const value = 1;
++  const value = 2;

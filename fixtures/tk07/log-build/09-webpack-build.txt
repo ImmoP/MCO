@@ -1,0 +1,27 @@
+webpack 5.94.0 compiled with 1 error in 2142 ms
+
+asset main.js 184 KiB [emitted] [minimized] (name: main)
+modules by path ./src/ 42.1 KiB
+  [built] ./src/module-1.js 1.2 KiB {main} [depth 1]
+  [built] ./src/module-2.js 1.2 KiB {main} [depth 2]
+  [built] ./src/module-3.js 1.2 KiB {main} [depth 3]
+  [built] ./src/module-4.js 1.2 KiB {main} [depth 4]
+  [built] ./src/module-5.js 1.2 KiB {main} [depth 5]
+  [built] ./src/module-6.js 1.2 KiB {main} [depth 6]
+  [built] ./src/module-7.js 1.2 KiB {main} [depth 7]
+  [built] ./src/module-8.js 1.2 KiB {main} [depth 8]
+  [built] ./src/module-9.js 1.2 KiB {main} [depth 9]
+  [built] ./src/module-10.js 1.2 KiB {main} [depth 10]
+  [built] ./src/module-11.js 1.2 KiB {main} [depth 11]
+  [built] ./src/module-12.js 1.2 KiB {main} [depth 12]
+  [built] ./src/module-13.js 1.2 KiB {main} [depth 13]
+  [built] ./src/module-14.js 1.2 KiB {main} [depth 14]
+  [built] ./src/module-15.js 1.2 KiB {main} [depth 15]
+  [built] ./src/module-16.js 1.2 KiB {main} [depth 16]
+  [built] ./src/module-17.js 1.2 KiB {main} [depth 17]
+  [built] ./src/module-18.js 1.2 KiB {main} [depth 18]
+
+ERROR in ./src/index.js 14:9-27
+Module not found: Error: Can't resolve './missing.js' in '/work/mco/src'
+ @ ./src/index.js 14:9-27
+ @ ./entry.js 1:0-28

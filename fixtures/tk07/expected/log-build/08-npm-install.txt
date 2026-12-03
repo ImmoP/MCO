@@ -1,0 +1,7 @@
+[mco-log-summary:v1 lines=32 kept=4 omitted=28]
+[mco-ref:05e5d6681229aa8ba365cd5a58e5c9c557a2ddd60ef4a1d90a9b010980ff2636:tool-result:1178:fixture-session:9c9073d1e6db0b64959f8a7f671687a42f859921949f76bb4c4cc821ddd0e7de]
+[mco-omitted: 28 lines: install-chatter+passing-tests]
+npm ERR! code ELIFECYCLE
+npm ERR! errno 1
+npm ERR! mco@0.0.0 test: `node --test`
+npm ERR! Exit status 1

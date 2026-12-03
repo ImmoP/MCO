@@ -1,0 +1,9 @@
+> app@1.0.0 build
+  ✓ bundled module a
+  ✓ bundled module b
+  ✓ bundled module c
+error: cannot resolve "./missing.js" from "src/index.js"
+    at Object.<anonymous> (src/index.js:14:9)
+  ✓ wrote 3 assets
+  ✓ wrote 4 assets
+  ✓ wrote 5 assets

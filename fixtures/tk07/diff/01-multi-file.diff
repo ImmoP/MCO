@@ -1,0 +1,59 @@
+diff --git a/src/compression/dispatcher.js b/src/compression/dispatcher.js
+index 3f2a1b4..9c8d7e6 100644
+--- a/src/compression/dispatcher.js
++++ b/src/compression/dispatcher.js
+@@ -118,15 +118,16 @@ export function createDispatcher({ registry, minimumConfidence }) {
+   const candidates = [];
+   for (const strategy of registry.strategies) {
+     let confidence;
+     try {
+       confidence = strategy.detect(text);
+     } catch {
+-      continue;
++      diagnostics.push(compressionDiagnostic("MCO_COMPRESS_DETECT_THREW"));
++      continue;
+     }
+     candidates.push({ strategy, confidence });
+   }
+   return candidates;
+ }
+diff --git a/src/store/seam.js b/src/store/seam.js
+index 1a2b3c4..5d6e7f8 100644
+--- a/src/store/seam.js
++++ b/src/store/seam.js
+@@ -396,26 +396,28 @@ function put(content, meta) {
+ context line 0 of the surrounding function
+ context line 1 of the surrounding function
+ context line 2 of the surrounding function
+ context line 3 of the surrounding function
+ context line 4 of the surrounding function
+ context line 5 of the surrounding function
+ context line 6 of the surrounding function
+ context line 7 of the surrounding function
+ context line 8 of the surrounding function
+ context line 9 of the surrounding function
+ context line 10 of the surrounding function
+ context line 11 of the surrounding function
+-const oldValue = compute(input);
++const newValue = compute(input, options);
+ context line 12 of the surrounding function
+ context line 13 of the surrounding function
+ context line 14 of the surrounding function
+ context line 15 of the surrounding function
+ context line 16 of the surrounding function
+ context line 17 of the surrounding function
+ context line 18 of the surrounding function
+ context line 19 of the surrounding function
+ context line 20 of the surrounding function
+ context line 21 of the surrounding function
+ context line 22 of the surrounding function
+ context line 23 of the surrounding function
+diff --git a/test/dispatcher.test.mjs b/test/dispatcher.test.mjs
+index 7c8d9e0..1f2a3b4 100644
+--- a/test/dispatcher.test.mjs
++++ b/test/dispatcher.test.mjs
+@@ -42,4 +42,5 @@
+   assert.equal(dispatch.selected.id, "fixture-a");
+   assert.equal(dispatch.candidates.length, 2);
++  assert.equal(dispatch.diagnostics.length, 0);
+ });

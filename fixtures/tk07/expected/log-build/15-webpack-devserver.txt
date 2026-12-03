@@ -1,0 +1,10 @@
+[mco-log-summary:v1 lines=48 kept=7 omitted=41]
+[mco-ref:19143d7eddabf1d8ff6977e73893708622768ce06e301a8430614ad902593030:tool-result:2473:fixture-session:63d89c439c9f60d26e866c8df5e6402c5cd1a72356537ad1c58f59a941989831]
+webpack 5.94.0 compiled with 1 error in 1842 ms
+
+asset main.js 812 KiB [emitted] [minimized] (name: main)
+orphan modules 412 KiB [orphan] 120 modules
+[mco-omitted: 41 lines: build-progress+blank]
+ERROR in ./src/index.js 14:9-27
+Module not found: Error: Can't resolve './missing.js' in '/work/mco/src'
+ @ ./src/index.js 14:9-27

@@ -1,0 +1,24 @@
+{
+  "name": "mco",
+  "version": "0.0.0",
+  "private": true,
+  "description": "MCO monorepo workspace root (scaffold only: no runtime code, no build step).",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "guard": "node tools/guards/dependency-graph.mjs && node tools/guards/toolchain.mjs && node tools/ci/generate-matrix.mjs --check",
+    "guard:deps": "node tools/guards/dependency-graph.mjs",
+    "guard:toolchain": "node tools/guards/toolchain.mjs",
+    "guard:ci": "node tools/ci/generate-matrix.mjs --check",
+    "native:r23": "node scripts/tk14-r23-native-qualification.mjs",
+    "native:r23:manifest": "node scripts/tk14-r23-native-qualification.mjs --manifest-only",
+    "native:r24:freeze": "node scripts/tk14-r24-evidence-freeze.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@mco/adapter-omp",
+  "version": "0.0.0",
+  "private": true,
+  "description": "MCO adapter for OMP (bundled artifact, not published). Scaffold only (TK-01).",
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "require": "./src/index.cjs"
+    }
+  },
+  "dependencies": {
+    "@mco/config": "0.0.0",
+    "@mco/core": "0.0.0"
+  }
+}

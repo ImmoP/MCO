@@ -1,0 +1,44 @@
+#1 [internal] load build definition from Dockerfile
+#2 [internal] load metadata for docker.io/library/node:22-alpine
+#3 [builder 1/30] FROM docker.io/library/node:22-alpine
+#4 [builder 2/30] WORKDIR /app
+#1 [builder 1/30] RUN npm run build:part-1
+#2 [builder 2/30] RUN npm run build:part-2
+#3 [builder 3/30] RUN npm run build:part-3
+#4 [builder 4/30] RUN npm run build:part-4
+#5 [builder 5/30] RUN npm run build:part-5
+#6 [builder 6/30] RUN npm run build:part-6
+#7 [builder 7/30] RUN npm run build:part-7
+#8 [builder 8/30] RUN npm run build:part-8
+#9 [builder 9/30] RUN npm run build:part-9
+#10 [builder 10/30] RUN npm run build:part-10
+#11 [builder 11/30] RUN npm run build:part-11
+#12 [builder 12/30] RUN npm run build:part-12
+#13 [builder 13/30] RUN npm run build:part-13
+#14 [builder 14/30] RUN npm run build:part-14
+#15 [builder 15/30] RUN npm run build:part-15
+#16 [builder 16/30] RUN npm run build:part-16
+#17 [builder 17/30] RUN npm run build:part-17
+#18 [builder 18/30] RUN npm run build:part-18
+#19 [builder 19/30] RUN npm run build:part-19
+#20 [builder 20/30] RUN npm run build:part-20
+#21 [builder 21/30] RUN npm run build:part-21
+#22 [builder 22/30] RUN npm run build:part-22
+#23 [builder 23/30] RUN npm run build:part-23
+#24 [builder 24/30] RUN npm run build:part-24
+#25 [builder 25/30] RUN npm run build:part-25
+#26 [builder 26/30] RUN npm run build:part-26
+#27 [builder 27/30] RUN npm run build:part-27
+#28 [builder 28/30] RUN npm run build:part-28
+#29 [builder 29/30] RUN npm run build:part-29
+#30 [builder 30/30] RUN npm run build:part-30
+#31 [builder 31/30] RUN npm run build
+#31 0.412 > mco@0.0.0 build
+#31 0.913 Error: Cannot find module "./missing.js"
+#31 0.913     at Object.<anonymous> (/app/src/index.js:14:9)
+#31 ERROR: process "/bin/sh -c npm run build" did not complete successfully: exit code: 1
+------
+ > [builder 31/30] RUN npm run build:
+------
+Dockerfile:24
+ERROR: failed to solve: process "/bin/sh -c npm run build" did not complete successfully: exit code: 1

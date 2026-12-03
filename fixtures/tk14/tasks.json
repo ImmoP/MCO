@@ -1,0 +1,84 @@
+{
+  "taskSuiteVersion": "1.0.0",
+  "fixtureHash": "e3452eef2a094acba2b0c92bed2d6c54f3d8c91aaebe410715df1c3c3562feaa",
+  "tasks": [
+    {
+      "path": "search/01-repeated-payload.txt",
+      "group": "search",
+      "toolHint": "grep",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "search/02-distinct-payload.txt",
+      "group": "search",
+      "toolHint": "grep",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "tabular/01-padded-csv.txt",
+      "group": "tabular-config",
+      "toolHint": "read",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "tabular/02-plain-csv.txt",
+      "group": "tabular-config",
+      "toolHint": "read",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "tabular/03-padded-ini.txt",
+      "group": "tabular-config",
+      "toolHint": "read",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "dense/01-repeated-prose.txt",
+      "group": "dense-lines",
+      "toolHint": "read",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "protected/00-secret.txt",
+      "group": "protected",
+      "toolHint": "grep",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "protected/tool-call-ids.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "protected/stacktrace.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "protected/test-failure.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "protected/diff-hunks.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "protected/paths-file-line.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored"
+    },
+    {
+      "path": "protected/system-developer.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored"
+    }
+  ]
+}

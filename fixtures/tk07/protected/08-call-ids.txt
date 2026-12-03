@@ -1,0 +1,5 @@
+PASS suite
+  ✓ one
+  ✓ two
+  ✓ three
+[debug] tool_call_id=call_mco_stable_0001 finished

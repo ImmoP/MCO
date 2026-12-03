@@ -1,0 +1,15 @@
+I'll start by examining the file structure.
+The initial view was truncated. Let me see the full file.
+I've seen the tail; I still need the middle range (svc-029 through svc-059). Let me extract just that region.
+Now let me verify by scanning the whole file programmatically for any rate above 2.
+I've now seen every row (120 data rows, svc-000 through svc-119) across the three passes, and confirmed with a full-file scan that the maximum rate in the file is 4.
+
+Rows with ERROR_RATE above 2 percent:
+
+```
+svc-000 — 4.0000
+svc-017 — 3.4991
+svc-051 — 2.1129
+```
+
+A note on close calls: svc-034 at 1.9486 is under the threshold and correctly excluded, as are svc-068 (1.3652), svc-085 (1.5682), svc-102 (1.0892), and svc-119 (1.2771). The only rows in the file with error counts in the double digits are these nine, so nothing else could plausibly cross 2%. Nothing was modified.

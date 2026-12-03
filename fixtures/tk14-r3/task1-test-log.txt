@@ -1,0 +1,919 @@
+FAIL  test/parser/tokenizer.test.ts
+  ● tokenizer › keeps the comment attached to the token
+
+  ● src/parser/tokenizer.ts › shard 1
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/tokenizer.ts:148:19)
+
+    TypeError: cannot read properties of undefined (reading "length")
+
+  ● src/parser/lexer.ts › shard 1
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/lexer.ts:92:19)
+
+    AssertionError: expected "if" to be "else"
+
+  ● src/runtime/evaluator.ts › shard 1
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/evaluator.ts:311:19)
+
+    RangeError: Maximum call stack size exceeded
+
+  ● src/runtime/scopes.ts › shard 1
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/scopes.ts:57:19)
+
+    ReferenceError: scopeToken is not defined
+
+✓ tokenizer › shard 1 › case 0 keeps its state
+✓ tokenizer › shard 1 › case 1 keeps its state
+✓ tokenizer › shard 1 › case 2 keeps its state
+✓ tokenizer › shard 1 › case 3 keeps its state
+✓ tokenizer › shard 1 › case 4 keeps its state
+✓ tokenizer › shard 1 › case 5 keeps its state
+✓ tokenizer › shard 1 › case 6 keeps its state
+✓ tokenizer › shard 1 › case 7 keeps its state
+✓ tokenizer › shard 1 › case 8 keeps its state
+✓ tokenizer › shard 1 › case 9 keeps its state
+✓ tokenizer › shard 1 › case 10 keeps its state
+✓ tokenizer › shard 1 › case 11 keeps its state
+✓ tokenizer › shard 1 › case 12 keeps its state
+✓ tokenizer › shard 1 › case 13 keeps its state
+✓ tokenizer › shard 1 › case 14 keeps its state
+✓ tokenizer › shard 1 › case 15 keeps its state
+✓ tokenizer › shard 1 › case 16 keeps its state
+✓ tokenizer › shard 1 › case 17 keeps its state
+✓ lexer › shard 1 › case 0 keeps its state
+✓ lexer › shard 1 › case 1 keeps its state
+✓ lexer › shard 1 › case 2 keeps its state
+✓ lexer › shard 1 › case 3 keeps its state
+✓ lexer › shard 1 › case 4 keeps its state
+✓ lexer › shard 1 › case 5 keeps its state
+✓ lexer › shard 1 › case 6 keeps its state
+✓ lexer › shard 1 › case 7 keeps its state
+✓ lexer › shard 1 › case 8 keeps its state
+✓ lexer › shard 1 › case 9 keeps its state
+✓ lexer › shard 1 › case 10 keeps its state
+✓ lexer › shard 1 › case 11 keeps its state
+✓ lexer › shard 1 › case 12 keeps its state
+✓ lexer › shard 1 › case 13 keeps its state
+✓ lexer › shard 1 › case 14 keeps its state
+✓ lexer › shard 1 › case 15 keeps its state
+✓ lexer › shard 1 › case 16 keeps its state
+✓ lexer › shard 1 › case 17 keeps its state
+✓ evaluator › shard 1 › case 0 keeps its state
+✓ evaluator › shard 1 › case 1 keeps its state
+✓ evaluator › shard 1 › case 2 keeps its state
+✓ evaluator › shard 1 › case 3 keeps its state
+✓ evaluator › shard 1 › case 4 keeps its state
+✓ evaluator › shard 1 › case 5 keeps its state
+✓ evaluator › shard 1 › case 6 keeps its state
+✓ evaluator › shard 1 › case 7 keeps its state
+✓ evaluator › shard 1 › case 8 keeps its state
+✓ evaluator › shard 1 › case 9 keeps its state
+✓ evaluator › shard 1 › case 10 keeps its state
+✓ evaluator › shard 1 › case 11 keeps its state
+✓ evaluator › shard 1 › case 12 keeps its state
+✓ evaluator › shard 1 › case 13 keeps its state
+✓ evaluator › shard 1 › case 14 keeps its state
+✓ evaluator › shard 1 › case 15 keeps its state
+✓ evaluator › shard 1 › case 16 keeps its state
+✓ evaluator › shard 1 › case 17 keeps its state
+✓ scopes › shard 1 › case 0 keeps its state
+✓ scopes › shard 1 › case 1 keeps its state
+✓ scopes › shard 1 › case 2 keeps its state
+✓ scopes › shard 1 › case 3 keeps its state
+✓ scopes › shard 1 › case 4 keeps its state
+✓ scopes › shard 1 › case 5 keeps its state
+✓ scopes › shard 1 › case 6 keeps its state
+✓ scopes › shard 1 › case 7 keeps its state
+✓ scopes › shard 1 › case 8 keeps its state
+✓ scopes › shard 1 › case 9 keeps its state
+✓ scopes › shard 1 › case 10 keeps its state
+✓ scopes › shard 1 › case 11 keeps its state
+✓ scopes › shard 1 › case 12 keeps its state
+✓ scopes › shard 1 › case 13 keeps its state
+✓ scopes › shard 1 › case 14 keeps its state
+✓ scopes › shard 1 › case 15 keeps its state
+✓ scopes › shard 1 › case 16 keeps its state
+✓ scopes › shard 1 › case 17 keeps its state
+✓ printer › shard 1 › case 0 keeps its state
+✓ printer › shard 1 › case 1 keeps its state
+✓ printer › shard 1 › case 2 keeps its state
+✓ printer › shard 1 › case 3 keeps its state
+✓ printer › shard 1 › case 4 keeps its state
+✓ printer › shard 1 › case 5 keeps its state
+✓ printer › shard 1 › case 6 keeps its state
+✓ printer › shard 1 › case 7 keeps its state
+✓ printer › shard 1 › case 8 keeps its state
+✓ printer › shard 1 › case 9 keeps its state
+✓ printer › shard 1 › case 10 keeps its state
+✓ printer › shard 1 › case 11 keeps its state
+✓ printer › shard 1 › case 12 keeps its state
+✓ printer › shard 1 › case 13 keeps its state
+✓ printer › shard 1 › case 14 keeps its state
+✓ printer › shard 1 › case 15 keeps its state
+✓ printer › shard 1 › case 16 keeps its state
+✓ printer › shard 1 › case 17 keeps its state
+✓ reader › shard 1 › case 0 keeps its state
+✓ reader › shard 1 › case 1 keeps its state
+✓ reader › shard 1 › case 2 keeps its state
+✓ reader › shard 1 › case 3 keeps its state
+✓ reader › shard 1 › case 4 keeps its state
+✓ reader › shard 1 › case 5 keeps its state
+✓ reader › shard 1 › case 6 keeps its state
+✓ reader › shard 1 › case 7 keeps its state
+✓ reader › shard 1 › case 8 keeps its state
+✓ reader › shard 1 › case 9 keeps its state
+✓ reader › shard 1 › case 10 keeps its state
+✓ reader › shard 1 › case 11 keeps its state
+✓ reader › shard 1 › case 12 keeps its state
+✓ reader › shard 1 › case 13 keeps its state
+✓ reader › shard 1 › case 14 keeps its state
+✓ reader › shard 1 › case 15 keeps its state
+✓ reader › shard 1 › case 16 keeps its state
+✓ reader › shard 1 › case 17 keeps its state
+  ● src/parser/tokenizer.ts › shard 2
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/tokenizer.ts:148:19)
+
+    TypeError: cannot read properties of undefined (reading "length")
+
+  ● src/parser/lexer.ts › shard 2
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/lexer.ts:92:19)
+
+    AssertionError: expected "if" to be "else"
+
+  ● src/runtime/evaluator.ts › shard 2
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/evaluator.ts:311:19)
+
+    RangeError: Maximum call stack size exceeded
+
+  ● src/runtime/scopes.ts › shard 2
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/scopes.ts:57:19)
+
+    ReferenceError: scopeToken is not defined
+
+✓ tokenizer › shard 2 › case 0 keeps its state
+✓ tokenizer › shard 2 › case 1 keeps its state
+✓ tokenizer › shard 2 › case 2 keeps its state
+✓ tokenizer › shard 2 › case 3 keeps its state
+✓ tokenizer › shard 2 › case 4 keeps its state
+✓ tokenizer › shard 2 › case 5 keeps its state
+✓ tokenizer › shard 2 › case 6 keeps its state
+✓ tokenizer › shard 2 › case 7 keeps its state
+✓ tokenizer › shard 2 › case 8 keeps its state
+✓ tokenizer › shard 2 › case 9 keeps its state
+✓ tokenizer › shard 2 › case 10 keeps its state
+✓ tokenizer › shard 2 › case 11 keeps its state
+✓ tokenizer › shard 2 › case 12 keeps its state
+✓ tokenizer › shard 2 › case 13 keeps its state
+✓ tokenizer › shard 2 › case 14 keeps its state
+✓ tokenizer › shard 2 › case 15 keeps its state
+✓ tokenizer › shard 2 › case 16 keeps its state
+✓ tokenizer › shard 2 › case 17 keeps its state
+✓ lexer › shard 2 › case 0 keeps its state
+✓ lexer › shard 2 › case 1 keeps its state
+✓ lexer › shard 2 › case 2 keeps its state
+✓ lexer › shard 2 › case 3 keeps its state
+✓ lexer › shard 2 › case 4 keeps its state
+✓ lexer › shard 2 › case 5 keeps its state
+✓ lexer › shard 2 › case 6 keeps its state
+✓ lexer › shard 2 › case 7 keeps its state
+✓ lexer › shard 2 › case 8 keeps its state
+✓ lexer › shard 2 › case 9 keeps its state
+✓ lexer › shard 2 › case 10 keeps its state
+✓ lexer › shard 2 › case 11 keeps its state
+✓ lexer › shard 2 › case 12 keeps its state
+✓ lexer › shard 2 › case 13 keeps its state
+✓ lexer › shard 2 › case 14 keeps its state
+✓ lexer › shard 2 › case 15 keeps its state
+✓ lexer › shard 2 › case 16 keeps its state
+✓ lexer › shard 2 › case 17 keeps its state
+✓ evaluator › shard 2 › case 0 keeps its state
+✓ evaluator › shard 2 › case 1 keeps its state
+✓ evaluator › shard 2 › case 2 keeps its state
+✓ evaluator › shard 2 › case 3 keeps its state
+✓ evaluator › shard 2 › case 4 keeps its state
+✓ evaluator › shard 2 › case 5 keeps its state
+✓ evaluator › shard 2 › case 6 keeps its state
+✓ evaluator › shard 2 › case 7 keeps its state
+✓ evaluator › shard 2 › case 8 keeps its state
+✓ evaluator › shard 2 › case 9 keeps its state
+✓ evaluator › shard 2 › case 10 keeps its state
+✓ evaluator › shard 2 › case 11 keeps its state
+✓ evaluator › shard 2 › case 12 keeps its state
+✓ evaluator › shard 2 › case 13 keeps its state
+✓ evaluator › shard 2 › case 14 keeps its state
+✓ evaluator › shard 2 › case 15 keeps its state
+✓ evaluator › shard 2 › case 16 keeps its state
+✓ evaluator › shard 2 › case 17 keeps its state
+✓ scopes › shard 2 › case 0 keeps its state
+✓ scopes › shard 2 › case 1 keeps its state
+✓ scopes › shard 2 › case 2 keeps its state
+✓ scopes › shard 2 › case 3 keeps its state
+✓ scopes › shard 2 › case 4 keeps its state
+✓ scopes › shard 2 › case 5 keeps its state
+✓ scopes › shard 2 › case 6 keeps its state
+✓ scopes › shard 2 › case 7 keeps its state
+✓ scopes › shard 2 › case 8 keeps its state
+✓ scopes › shard 2 › case 9 keeps its state
+✓ scopes › shard 2 › case 10 keeps its state
+✓ scopes › shard 2 › case 11 keeps its state
+✓ scopes › shard 2 › case 12 keeps its state
+✓ scopes › shard 2 › case 13 keeps its state
+✓ scopes › shard 2 › case 14 keeps its state
+✓ scopes › shard 2 › case 15 keeps its state
+✓ scopes › shard 2 › case 16 keeps its state
+✓ scopes › shard 2 › case 17 keeps its state
+✓ printer › shard 2 › case 0 keeps its state
+✓ printer › shard 2 › case 1 keeps its state
+✓ printer › shard 2 › case 2 keeps its state
+✓ printer › shard 2 › case 3 keeps its state
+✓ printer › shard 2 › case 4 keeps its state
+✓ printer › shard 2 › case 5 keeps its state
+✓ printer › shard 2 › case 6 keeps its state
+✓ printer › shard 2 › case 7 keeps its state
+✓ printer › shard 2 › case 8 keeps its state
+✓ printer › shard 2 › case 9 keeps its state
+✓ printer › shard 2 › case 10 keeps its state
+✓ printer › shard 2 › case 11 keeps its state
+✓ printer › shard 2 › case 12 keeps its state
+✓ printer › shard 2 › case 13 keeps its state
+✓ printer › shard 2 › case 14 keeps its state
+✓ printer › shard 2 › case 15 keeps its state
+✓ printer › shard 2 › case 16 keeps its state
+✓ printer › shard 2 › case 17 keeps its state
+✓ reader › shard 2 › case 0 keeps its state
+✓ reader › shard 2 › case 1 keeps its state
+✓ reader › shard 2 › case 2 keeps its state
+✓ reader › shard 2 › case 3 keeps its state
+✓ reader › shard 2 › case 4 keeps its state
+✓ reader › shard 2 › case 5 keeps its state
+✓ reader › shard 2 › case 6 keeps its state
+✓ reader › shard 2 › case 7 keeps its state
+✓ reader › shard 2 › case 8 keeps its state
+✓ reader › shard 2 › case 9 keeps its state
+✓ reader › shard 2 › case 10 keeps its state
+✓ reader › shard 2 › case 11 keeps its state
+✓ reader › shard 2 › case 12 keeps its state
+✓ reader › shard 2 › case 13 keeps its state
+✓ reader › shard 2 › case 14 keeps its state
+✓ reader › shard 2 › case 15 keeps its state
+✓ reader › shard 2 › case 16 keeps its state
+✓ reader › shard 2 › case 17 keeps its state
+  ● src/parser/tokenizer.ts › shard 3
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/tokenizer.ts:148:19)
+
+    TypeError: cannot read properties of undefined (reading "length")
+
+  ● src/parser/lexer.ts › shard 3
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/lexer.ts:92:19)
+
+    AssertionError: expected "if" to be "else"
+
+  ● src/runtime/evaluator.ts › shard 3
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/evaluator.ts:311:19)
+
+    RangeError: Maximum call stack size exceeded
+
+  ● src/runtime/scopes.ts › shard 3
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/scopes.ts:57:19)
+
+    ReferenceError: scopeToken is not defined
+
+✓ tokenizer › shard 3 › case 0 keeps its state
+✓ tokenizer › shard 3 › case 1 keeps its state
+✓ tokenizer › shard 3 › case 2 keeps its state
+✓ tokenizer › shard 3 › case 3 keeps its state
+✓ tokenizer › shard 3 › case 4 keeps its state
+✓ tokenizer › shard 3 › case 5 keeps its state
+✓ tokenizer › shard 3 › case 6 keeps its state
+✓ tokenizer › shard 3 › case 7 keeps its state
+✓ tokenizer › shard 3 › case 8 keeps its state
+✓ tokenizer › shard 3 › case 9 keeps its state
+✓ tokenizer › shard 3 › case 10 keeps its state
+✓ tokenizer › shard 3 › case 11 keeps its state
+✓ tokenizer › shard 3 › case 12 keeps its state
+✓ tokenizer › shard 3 › case 13 keeps its state
+✓ tokenizer › shard 3 › case 14 keeps its state
+✓ tokenizer › shard 3 › case 15 keeps its state
+✓ tokenizer › shard 3 › case 16 keeps its state
+✓ tokenizer › shard 3 › case 17 keeps its state
+✓ lexer › shard 3 › case 0 keeps its state
+✓ lexer › shard 3 › case 1 keeps its state
+✓ lexer › shard 3 › case 2 keeps its state
+✓ lexer › shard 3 › case 3 keeps its state
+✓ lexer › shard 3 › case 4 keeps its state
+✓ lexer › shard 3 › case 5 keeps its state
+✓ lexer › shard 3 › case 6 keeps its state
+✓ lexer › shard 3 › case 7 keeps its state
+✓ lexer › shard 3 › case 8 keeps its state
+✓ lexer › shard 3 › case 9 keeps its state
+✓ lexer › shard 3 › case 10 keeps its state
+✓ lexer › shard 3 › case 11 keeps its state
+✓ lexer › shard 3 › case 12 keeps its state
+✓ lexer › shard 3 › case 13 keeps its state
+✓ lexer › shard 3 › case 14 keeps its state
+✓ lexer › shard 3 › case 15 keeps its state
+✓ lexer › shard 3 › case 16 keeps its state
+✓ lexer › shard 3 › case 17 keeps its state
+✓ evaluator › shard 3 › case 0 keeps its state
+✓ evaluator › shard 3 › case 1 keeps its state
+✓ evaluator › shard 3 › case 2 keeps its state
+✓ evaluator › shard 3 › case 3 keeps its state
+✓ evaluator › shard 3 › case 4 keeps its state
+✓ evaluator › shard 3 › case 5 keeps its state
+✓ evaluator › shard 3 › case 6 keeps its state
+✓ evaluator › shard 3 › case 7 keeps its state
+✓ evaluator › shard 3 › case 8 keeps its state
+✓ evaluator › shard 3 › case 9 keeps its state
+✓ evaluator › shard 3 › case 10 keeps its state
+✓ evaluator › shard 3 › case 11 keeps its state
+✓ evaluator › shard 3 › case 12 keeps its state
+✓ evaluator › shard 3 › case 13 keeps its state
+✓ evaluator › shard 3 › case 14 keeps its state
+✓ evaluator › shard 3 › case 15 keeps its state
+✓ evaluator › shard 3 › case 16 keeps its state
+✓ evaluator › shard 3 › case 17 keeps its state
+✓ scopes › shard 3 › case 0 keeps its state
+✓ scopes › shard 3 › case 1 keeps its state
+✓ scopes › shard 3 › case 2 keeps its state
+✓ scopes › shard 3 › case 3 keeps its state
+✓ scopes › shard 3 › case 4 keeps its state
+✓ scopes › shard 3 › case 5 keeps its state
+✓ scopes › shard 3 › case 6 keeps its state
+✓ scopes › shard 3 › case 7 keeps its state
+✓ scopes › shard 3 › case 8 keeps its state
+✓ scopes › shard 3 › case 9 keeps its state
+✓ scopes › shard 3 › case 10 keeps its state
+✓ scopes › shard 3 › case 11 keeps its state
+✓ scopes › shard 3 › case 12 keeps its state
+✓ scopes › shard 3 › case 13 keeps its state
+✓ scopes › shard 3 › case 14 keeps its state
+✓ scopes › shard 3 › case 15 keeps its state
+✓ scopes › shard 3 › case 16 keeps its state
+✓ scopes › shard 3 › case 17 keeps its state
+✓ printer › shard 3 › case 0 keeps its state
+✓ printer › shard 3 › case 1 keeps its state
+✓ printer › shard 3 › case 2 keeps its state
+✓ printer › shard 3 › case 3 keeps its state
+✓ printer › shard 3 › case 4 keeps its state
+✓ printer › shard 3 › case 5 keeps its state
+✓ printer › shard 3 › case 6 keeps its state
+✓ printer › shard 3 › case 7 keeps its state
+✓ printer › shard 3 › case 8 keeps its state
+✓ printer › shard 3 › case 9 keeps its state
+✓ printer › shard 3 › case 10 keeps its state
+✓ printer › shard 3 › case 11 keeps its state
+✓ printer › shard 3 › case 12 keeps its state
+✓ printer › shard 3 › case 13 keeps its state
+✓ printer › shard 3 › case 14 keeps its state
+✓ printer › shard 3 › case 15 keeps its state
+✓ printer › shard 3 › case 16 keeps its state
+✓ printer › shard 3 › case 17 keeps its state
+✓ reader › shard 3 › case 0 keeps its state
+✓ reader › shard 3 › case 1 keeps its state
+✓ reader › shard 3 › case 2 keeps its state
+✓ reader › shard 3 › case 3 keeps its state
+✓ reader › shard 3 › case 4 keeps its state
+✓ reader › shard 3 › case 5 keeps its state
+✓ reader › shard 3 › case 6 keeps its state
+✓ reader › shard 3 › case 7 keeps its state
+✓ reader › shard 3 › case 8 keeps its state
+✓ reader › shard 3 › case 9 keeps its state
+✓ reader › shard 3 › case 10 keeps its state
+✓ reader › shard 3 › case 11 keeps its state
+✓ reader › shard 3 › case 12 keeps its state
+✓ reader › shard 3 › case 13 keeps its state
+✓ reader › shard 3 › case 14 keeps its state
+✓ reader › shard 3 › case 15 keeps its state
+✓ reader › shard 3 › case 16 keeps its state
+✓ reader › shard 3 › case 17 keeps its state
+  ● src/parser/tokenizer.ts › shard 4
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/tokenizer.ts:148:19)
+
+    TypeError: cannot read properties of undefined (reading "length")
+
+  ● src/parser/lexer.ts › shard 4
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/lexer.ts:92:19)
+
+    AssertionError: expected "if" to be "else"
+
+  ● src/runtime/evaluator.ts › shard 4
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/evaluator.ts:311:19)
+
+    RangeError: Maximum call stack size exceeded
+
+  ● src/runtime/scopes.ts › shard 4
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/scopes.ts:57:19)
+
+    ReferenceError: scopeToken is not defined
+
+✓ tokenizer › shard 4 › case 0 keeps its state
+✓ tokenizer › shard 4 › case 1 keeps its state
+✓ tokenizer › shard 4 › case 2 keeps its state
+✓ tokenizer › shard 4 › case 3 keeps its state
+✓ tokenizer › shard 4 › case 4 keeps its state
+✓ tokenizer › shard 4 › case 5 keeps its state
+✓ tokenizer › shard 4 › case 6 keeps its state
+✓ tokenizer › shard 4 › case 7 keeps its state
+✓ tokenizer › shard 4 › case 8 keeps its state
+✓ tokenizer › shard 4 › case 9 keeps its state
+✓ tokenizer › shard 4 › case 10 keeps its state
+✓ tokenizer › shard 4 › case 11 keeps its state
+✓ tokenizer › shard 4 › case 12 keeps its state
+✓ tokenizer › shard 4 › case 13 keeps its state
+✓ tokenizer › shard 4 › case 14 keeps its state
+✓ tokenizer › shard 4 › case 15 keeps its state
+✓ tokenizer › shard 4 › case 16 keeps its state
+✓ tokenizer › shard 4 › case 17 keeps its state
+✓ lexer › shard 4 › case 0 keeps its state
+✓ lexer › shard 4 › case 1 keeps its state
+✓ lexer › shard 4 › case 2 keeps its state
+✓ lexer › shard 4 › case 3 keeps its state
+✓ lexer › shard 4 › case 4 keeps its state
+✓ lexer › shard 4 › case 5 keeps its state
+✓ lexer › shard 4 › case 6 keeps its state
+✓ lexer › shard 4 › case 7 keeps its state
+✓ lexer › shard 4 › case 8 keeps its state
+✓ lexer › shard 4 › case 9 keeps its state
+✓ lexer › shard 4 › case 10 keeps its state
+✓ lexer › shard 4 › case 11 keeps its state
+✓ lexer › shard 4 › case 12 keeps its state
+✓ lexer › shard 4 › case 13 keeps its state
+✓ lexer › shard 4 › case 14 keeps its state
+✓ lexer › shard 4 › case 15 keeps its state
+✓ lexer › shard 4 › case 16 keeps its state
+✓ lexer › shard 4 › case 17 keeps its state
+✓ evaluator › shard 4 › case 0 keeps its state
+✓ evaluator › shard 4 › case 1 keeps its state
+✓ evaluator › shard 4 › case 2 keeps its state
+✓ evaluator › shard 4 › case 3 keeps its state
+✓ evaluator › shard 4 › case 4 keeps its state
+✓ evaluator › shard 4 › case 5 keeps its state
+✓ evaluator › shard 4 › case 6 keeps its state
+✓ evaluator › shard 4 › case 7 keeps its state
+✓ evaluator › shard 4 › case 8 keeps its state
+✓ evaluator › shard 4 › case 9 keeps its state
+✓ evaluator › shard 4 › case 10 keeps its state
+✓ evaluator › shard 4 › case 11 keeps its state
+✓ evaluator › shard 4 › case 12 keeps its state
+✓ evaluator › shard 4 › case 13 keeps its state
+✓ evaluator › shard 4 › case 14 keeps its state
+✓ evaluator › shard 4 › case 15 keeps its state
+✓ evaluator › shard 4 › case 16 keeps its state
+✓ evaluator › shard 4 › case 17 keeps its state
+✓ scopes › shard 4 › case 0 keeps its state
+✓ scopes › shard 4 › case 1 keeps its state
+✓ scopes › shard 4 › case 2 keeps its state
+✓ scopes › shard 4 › case 3 keeps its state
+✓ scopes › shard 4 › case 4 keeps its state
+✓ scopes › shard 4 › case 5 keeps its state
+✓ scopes › shard 4 › case 6 keeps its state
+✓ scopes › shard 4 › case 7 keeps its state
+✓ scopes › shard 4 › case 8 keeps its state
+✓ scopes › shard 4 › case 9 keeps its state
+✓ scopes › shard 4 › case 10 keeps its state
+✓ scopes › shard 4 › case 11 keeps its state
+✓ scopes › shard 4 › case 12 keeps its state
+✓ scopes › shard 4 › case 13 keeps its state
+✓ scopes › shard 4 › case 14 keeps its state
+✓ scopes › shard 4 › case 15 keeps its state
+✓ scopes › shard 4 › case 16 keeps its state
+✓ scopes › shard 4 › case 17 keeps its state
+✓ printer › shard 4 › case 0 keeps its state
+✓ printer › shard 4 › case 1 keeps its state
+✓ printer › shard 4 › case 2 keeps its state
+✓ printer › shard 4 › case 3 keeps its state
+✓ printer › shard 4 › case 4 keeps its state
+✓ printer › shard 4 › case 5 keeps its state
+✓ printer › shard 4 › case 6 keeps its state
+✓ printer › shard 4 › case 7 keeps its state
+✓ printer › shard 4 › case 8 keeps its state
+✓ printer › shard 4 › case 9 keeps its state
+✓ printer › shard 4 › case 10 keeps its state
+✓ printer › shard 4 › case 11 keeps its state
+✓ printer › shard 4 › case 12 keeps its state
+✓ printer › shard 4 › case 13 keeps its state
+✓ printer › shard 4 › case 14 keeps its state
+✓ printer › shard 4 › case 15 keeps its state
+✓ printer › shard 4 › case 16 keeps its state
+✓ printer › shard 4 › case 17 keeps its state
+✓ reader › shard 4 › case 0 keeps its state
+✓ reader › shard 4 › case 1 keeps its state
+✓ reader › shard 4 › case 2 keeps its state
+✓ reader › shard 4 › case 3 keeps its state
+✓ reader › shard 4 › case 4 keeps its state
+✓ reader › shard 4 › case 5 keeps its state
+✓ reader › shard 4 › case 6 keeps its state
+✓ reader › shard 4 › case 7 keeps its state
+✓ reader › shard 4 › case 8 keeps its state
+✓ reader › shard 4 › case 9 keeps its state
+✓ reader › shard 4 › case 10 keeps its state
+✓ reader › shard 4 › case 11 keeps its state
+✓ reader › shard 4 › case 12 keeps its state
+✓ reader › shard 4 › case 13 keeps its state
+✓ reader › shard 4 › case 14 keeps its state
+✓ reader › shard 4 › case 15 keeps its state
+✓ reader › shard 4 › case 16 keeps its state
+✓ reader › shard 4 › case 17 keeps its state
+  ● src/parser/tokenizer.ts › shard 5
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/tokenizer.ts:148:19)
+
+    TypeError: cannot read properties of undefined (reading "length")
+
+  ● src/parser/lexer.ts › shard 5
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/lexer.ts:92:19)
+
+    AssertionError: expected "if" to be "else"
+
+  ● src/runtime/evaluator.ts › shard 5
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/evaluator.ts:311:19)
+
+    RangeError: Maximum call stack size exceeded
+
+  ● src/runtime/scopes.ts › shard 5
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/scopes.ts:57:19)
+
+    ReferenceError: scopeToken is not defined
+
+✓ tokenizer › shard 5 › case 0 keeps its state
+✓ tokenizer › shard 5 › case 1 keeps its state
+✓ tokenizer › shard 5 › case 2 keeps its state
+✓ tokenizer › shard 5 › case 3 keeps its state
+✓ tokenizer › shard 5 › case 4 keeps its state
+✓ tokenizer › shard 5 › case 5 keeps its state
+✓ tokenizer › shard 5 › case 6 keeps its state
+✓ tokenizer › shard 5 › case 7 keeps its state
+✓ tokenizer › shard 5 › case 8 keeps its state
+✓ tokenizer › shard 5 › case 9 keeps its state
+✓ tokenizer › shard 5 › case 10 keeps its state
+✓ tokenizer › shard 5 › case 11 keeps its state
+✓ tokenizer › shard 5 › case 12 keeps its state
+✓ tokenizer › shard 5 › case 13 keeps its state
+✓ tokenizer › shard 5 › case 14 keeps its state
+✓ tokenizer › shard 5 › case 15 keeps its state
+✓ tokenizer › shard 5 › case 16 keeps its state
+✓ tokenizer › shard 5 › case 17 keeps its state
+✓ lexer › shard 5 › case 0 keeps its state
+✓ lexer › shard 5 › case 1 keeps its state
+✓ lexer › shard 5 › case 2 keeps its state
+✓ lexer › shard 5 › case 3 keeps its state
+✓ lexer › shard 5 › case 4 keeps its state
+✓ lexer › shard 5 › case 5 keeps its state
+✓ lexer › shard 5 › case 6 keeps its state
+✓ lexer › shard 5 › case 7 keeps its state
+✓ lexer › shard 5 › case 8 keeps its state
+✓ lexer › shard 5 › case 9 keeps its state
+✓ lexer › shard 5 › case 10 keeps its state
+✓ lexer › shard 5 › case 11 keeps its state
+✓ lexer › shard 5 › case 12 keeps its state
+✓ lexer › shard 5 › case 13 keeps its state
+✓ lexer › shard 5 › case 14 keeps its state
+✓ lexer › shard 5 › case 15 keeps its state
+✓ lexer › shard 5 › case 16 keeps its state
+✓ lexer › shard 5 › case 17 keeps its state
+✓ evaluator › shard 5 › case 0 keeps its state
+✓ evaluator › shard 5 › case 1 keeps its state
+✓ evaluator › shard 5 › case 2 keeps its state
+✓ evaluator › shard 5 › case 3 keeps its state
+✓ evaluator › shard 5 › case 4 keeps its state
+✓ evaluator › shard 5 › case 5 keeps its state
+✓ evaluator › shard 5 › case 6 keeps its state
+✓ evaluator › shard 5 › case 7 keeps its state
+✓ evaluator › shard 5 › case 8 keeps its state
+✓ evaluator › shard 5 › case 9 keeps its state
+✓ evaluator › shard 5 › case 10 keeps its state
+✓ evaluator › shard 5 › case 11 keeps its state
+✓ evaluator › shard 5 › case 12 keeps its state
+✓ evaluator › shard 5 › case 13 keeps its state
+✓ evaluator › shard 5 › case 14 keeps its state
+✓ evaluator › shard 5 › case 15 keeps its state
+✓ evaluator › shard 5 › case 16 keeps its state
+✓ evaluator › shard 5 › case 17 keeps its state
+✓ scopes › shard 5 › case 0 keeps its state
+✓ scopes › shard 5 › case 1 keeps its state
+✓ scopes › shard 5 › case 2 keeps its state
+✓ scopes › shard 5 › case 3 keeps its state
+✓ scopes › shard 5 › case 4 keeps its state
+✓ scopes › shard 5 › case 5 keeps its state
+✓ scopes › shard 5 › case 6 keeps its state
+✓ scopes › shard 5 › case 7 keeps its state
+✓ scopes › shard 5 › case 8 keeps its state
+✓ scopes › shard 5 › case 9 keeps its state
+✓ scopes › shard 5 › case 10 keeps its state
+✓ scopes › shard 5 › case 11 keeps its state
+✓ scopes › shard 5 › case 12 keeps its state
+✓ scopes › shard 5 › case 13 keeps its state
+✓ scopes › shard 5 › case 14 keeps its state
+✓ scopes › shard 5 › case 15 keeps its state
+✓ scopes › shard 5 › case 16 keeps its state
+✓ scopes › shard 5 › case 17 keeps its state
+✓ printer › shard 5 › case 0 keeps its state
+✓ printer › shard 5 › case 1 keeps its state
+✓ printer › shard 5 › case 2 keeps its state
+✓ printer › shard 5 › case 3 keeps its state
+✓ printer › shard 5 › case 4 keeps its state
+✓ printer › shard 5 › case 5 keeps its state
+✓ printer › shard 5 › case 6 keeps its state
+✓ printer › shard 5 › case 7 keeps its state
+✓ printer › shard 5 › case 8 keeps its state
+✓ printer › shard 5 › case 9 keeps its state
+✓ printer › shard 5 › case 10 keeps its state
+✓ printer › shard 5 › case 11 keeps its state
+✓ printer › shard 5 › case 12 keeps its state
+✓ printer › shard 5 › case 13 keeps its state
+✓ printer › shard 5 › case 14 keeps its state
+✓ printer › shard 5 › case 15 keeps its state
+✓ printer › shard 5 › case 16 keeps its state
+✓ printer › shard 5 › case 17 keeps its state
+✓ reader › shard 5 › case 0 keeps its state
+✓ reader › shard 5 › case 1 keeps its state
+✓ reader › shard 5 › case 2 keeps its state
+✓ reader › shard 5 › case 3 keeps its state
+✓ reader › shard 5 › case 4 keeps its state
+✓ reader › shard 5 › case 5 keeps its state
+✓ reader › shard 5 › case 6 keeps its state
+✓ reader › shard 5 › case 7 keeps its state
+✓ reader › shard 5 › case 8 keeps its state
+✓ reader › shard 5 › case 9 keeps its state
+✓ reader › shard 5 › case 10 keeps its state
+✓ reader › shard 5 › case 11 keeps its state
+✓ reader › shard 5 › case 12 keeps its state
+✓ reader › shard 5 › case 13 keeps its state
+✓ reader › shard 5 › case 14 keeps its state
+✓ reader › shard 5 › case 15 keeps its state
+✓ reader › shard 5 › case 16 keeps its state
+✓ reader › shard 5 › case 17 keeps its state
+  ● src/parser/tokenizer.ts › shard 6
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/tokenizer.ts:148:19)
+
+    TypeError: cannot read properties of undefined (reading "length")
+
+  ● src/parser/lexer.ts › shard 6
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/parser/lexer.ts:92:19)
+
+    AssertionError: expected "if" to be "else"
+
+  ● src/runtime/evaluator.ts › shard 6
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/evaluator.ts:311:19)
+
+    RangeError: Maximum call stack size exceeded
+
+  ● src/runtime/scopes.ts › shard 6
+
+    expect ( received ).toBe ( expected )
+
+    - Expected  - 1
+    + Received  + 1
+
+      at Object.<anonymous> (src/runtime/scopes.ts:57:19)
+
+    ReferenceError: scopeToken is not defined
+
+✓ tokenizer › shard 6 › case 0 keeps its state
+✓ tokenizer › shard 6 › case 1 keeps its state
+✓ tokenizer › shard 6 › case 2 keeps its state
+✓ tokenizer › shard 6 › case 3 keeps its state
+✓ tokenizer › shard 6 › case 4 keeps its state
+✓ tokenizer › shard 6 › case 5 keeps its state
+✓ tokenizer › shard 6 › case 6 keeps its state
+✓ tokenizer › shard 6 › case 7 keeps its state
+✓ tokenizer › shard 6 › case 8 keeps its state
+✓ tokenizer › shard 6 › case 9 keeps its state
+✓ tokenizer › shard 6 › case 10 keeps its state
+✓ tokenizer › shard 6 › case 11 keeps its state
+✓ tokenizer › shard 6 › case 12 keeps its state
+✓ tokenizer › shard 6 › case 13 keeps its state
+✓ tokenizer › shard 6 › case 14 keeps its state
+✓ tokenizer › shard 6 › case 15 keeps its state
+✓ tokenizer › shard 6 › case 16 keeps its state
+✓ tokenizer › shard 6 › case 17 keeps its state
+✓ lexer › shard 6 › case 0 keeps its state
+✓ lexer › shard 6 › case 1 keeps its state
+✓ lexer › shard 6 › case 2 keeps its state
+✓ lexer › shard 6 › case 3 keeps its state
+✓ lexer › shard 6 › case 4 keeps its state
+✓ lexer › shard 6 › case 5 keeps its state
+✓ lexer › shard 6 › case 6 keeps its state
+✓ lexer › shard 6 › case 7 keeps its state
+✓ lexer › shard 6 › case 8 keeps its state
+✓ lexer › shard 6 › case 9 keeps its state
+✓ lexer › shard 6 › case 10 keeps its state
+✓ lexer › shard 6 › case 11 keeps its state
+✓ lexer › shard 6 › case 12 keeps its state
+✓ lexer › shard 6 › case 13 keeps its state
+✓ lexer › shard 6 › case 14 keeps its state
+✓ lexer › shard 6 › case 15 keeps its state
+✓ lexer › shard 6 › case 16 keeps its state
+✓ lexer › shard 6 › case 17 keeps its state
+✓ evaluator › shard 6 › case 0 keeps its state
+✓ evaluator › shard 6 › case 1 keeps its state
+✓ evaluator › shard 6 › case 2 keeps its state
+✓ evaluator › shard 6 › case 3 keeps its state
+✓ evaluator › shard 6 › case 4 keeps its state
+✓ evaluator › shard 6 › case 5 keeps its state
+✓ evaluator › shard 6 › case 6 keeps its state
+✓ evaluator › shard 6 › case 7 keeps its state
+✓ evaluator › shard 6 › case 8 keeps its state
+✓ evaluator › shard 6 › case 9 keeps its state
+✓ evaluator › shard 6 › case 10 keeps its state
+✓ evaluator › shard 6 › case 11 keeps its state
+✓ evaluator › shard 6 › case 12 keeps its state
+✓ evaluator › shard 6 › case 13 keeps its state
+✓ evaluator › shard 6 › case 14 keeps its state
+✓ evaluator › shard 6 › case 15 keeps its state
+✓ evaluator › shard 6 › case 16 keeps its state
+✓ evaluator › shard 6 › case 17 keeps its state
+✓ scopes › shard 6 › case 0 keeps its state
+✓ scopes › shard 6 › case 1 keeps its state
+✓ scopes › shard 6 › case 2 keeps its state
+✓ scopes › shard 6 › case 3 keeps its state
+✓ scopes › shard 6 › case 4 keeps its state
+✓ scopes › shard 6 › case 5 keeps its state
+✓ scopes › shard 6 › case 6 keeps its state
+✓ scopes › shard 6 › case 7 keeps its state
+✓ scopes › shard 6 › case 8 keeps its state
+✓ scopes › shard 6 › case 9 keeps its state
+✓ scopes › shard 6 › case 10 keeps its state
+✓ scopes › shard 6 › case 11 keeps its state
+✓ scopes › shard 6 › case 12 keeps its state
+✓ scopes › shard 6 › case 13 keeps its state
+✓ scopes › shard 6 › case 14 keeps its state
+✓ scopes › shard 6 › case 15 keeps its state
+✓ scopes › shard 6 › case 16 keeps its state
+✓ scopes › shard 6 › case 17 keeps its state
+✓ printer › shard 6 › case 0 keeps its state
+✓ printer › shard 6 › case 1 keeps its state
+✓ printer › shard 6 › case 2 keeps its state
+✓ printer › shard 6 › case 3 keeps its state
+✓ printer › shard 6 › case 4 keeps its state
+✓ printer › shard 6 › case 5 keeps its state
+✓ printer › shard 6 › case 6 keeps its state
+✓ printer › shard 6 › case 7 keeps its state
+✓ printer › shard 6 › case 8 keeps its state
+✓ printer › shard 6 › case 9 keeps its state
+✓ printer › shard 6 › case 10 keeps its state
+✓ printer › shard 6 › case 11 keeps its state
+✓ printer › shard 6 › case 12 keeps its state
+✓ printer › shard 6 › case 13 keeps its state
+✓ printer › shard 6 › case 14 keeps its state
+✓ printer › shard 6 › case 15 keeps its state
+✓ printer › shard 6 › case 16 keeps its state
+✓ printer › shard 6 › case 17 keeps its state
+✓ reader › shard 6 › case 0 keeps its state
+✓ reader › shard 6 › case 1 keeps its state
+✓ reader › shard 6 › case 2 keeps its state
+✓ reader › shard 6 › case 3 keeps its state
+✓ reader › shard 6 › case 4 keeps its state
+✓ reader › shard 6 › case 5 keeps its state
+✓ reader › shard 6 › case 6 keeps its state
+✓ reader › shard 6 › case 7 keeps its state
+✓ reader › shard 6 › case 8 keeps its state
+✓ reader › shard 6 › case 9 keeps its state
+✓ reader › shard 6 › case 10 keeps its state
+✓ reader › shard 6 › case 11 keeps its state
+✓ reader › shard 6 › case 12 keeps its state
+✓ reader › shard 6 › case 13 keeps its state
+✓ reader › shard 6 › case 14 keeps its state
+✓ reader › shard 6 › case 15 keeps its state
+✓ reader › shard 6 › case 16 keeps its state
+✓ reader › shard 6 › case 17 keeps its state
+Test Suites: 1 failed, 12 passed, 13 total
+Tests:       25 failed, 118 passed, 143 total
+Snapshots:   0 total
+Time:        18.442 s

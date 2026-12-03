@@ -1,0 +1,25 @@
+node_modules/
+coverage/
+*.tgz
+*.log
+.DS_Store
+.tk07-debug/
+Thumbs.db
+
+# The benchmark run artefacts (§10.8.1). They are a **run output**, not
+# source: every run rewrites them, and the wire bytes are per-run material.
+# The committed evidence is `docs/development/tk-14-benchmark.{md,json}`.
+/artifacts/
+
+# The **versioned local copies** of the qualified OMP runtimes (TK-14/R17).
+# They are a copy of a binary, not source: the copy is created by
+# `node scripts/tk14-r17-runtime-guard.mjs --prepare --omp <path>` and is
+# verified by its SHA-256 before every benchmark.
+/.runtime/
+
+# Checkout-local MCO configuration: machine- and operator-specific switches
+# (`%APPDATA%\mco\config.jsonc` lives outside the repo; this is the project copy).
+/.mco/
+
+# One-off probe directories: throwaway scripts and raw agent-session captures.
+/.probe-*/

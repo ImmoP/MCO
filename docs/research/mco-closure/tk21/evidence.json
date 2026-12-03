@@ -1,0 +1,156 @@
+{
+ "variants": {
+  "teEvidence_all": [
+   {
+    "repo": "-study-repo-j",
+    "train": 12,
+    "trainPrompts": 13,
+    "test": 9,
+    "removed": 3612,
+    "hitS": 6,
+    "hitC": 47,
+    "hits": {
+     "task": 5,
+     "eval": 2,
+     "grep": 1,
+     "wait": 2,
+     "todo": 1,
+     "glob": 1
+    },
+    "savedUsd": 0.0259,
+    "risk": 66.7
+   },
+   {
+    "repo": "-study-repo-b",
+    "train": 6,
+    "trainPrompts": 13,
+    "test": 5,
+    "removed": 668,
+    "hitS": 0,
+    "hitC": 0,
+    "hits": {},
+    "savedUsd": 0,
+    "risk": 0
+   },
+   {
+    "repo": "-study-repo-a",
+    "train": 8,
+    "trainPrompts": 11,
+    "test": 6,
+    "removed": 302,
+    "hitS": 0,
+    "hitC": 0,
+    "hits": {},
+    "savedUsd": 0.0021,
+    "risk": 0
+   },
+   {
+    "repo": "--study-mco-3--",
+    "train": 30,
+    "trainPrompts": 38,
+    "test": 20,
+    "removed": 179,
+    "hitS": 0,
+    "hitC": 0,
+    "hits": {},
+    "savedUsd": 0,
+    "risk": 0
+   },
+   {
+    "repo": "--study-mco-1--",
+    "train": 45,
+    "trainPrompts": 51,
+    "test": 30,
+    "removed": 0,
+    "hitS": 0,
+    "hitC": 0,
+    "hits": {},
+    "savedUsd": 0,
+    "risk": 0
+   },
+   {
+    "repo": "--study-mco-2--",
+    "train": 9,
+    "trainPrompts": 12,
+    "test": 7,
+    "removed": 935,
+    "hitS": 1,
+    "hitC": 2,
+    "hits": {
+     "web_search": 1
+    },
+    "savedUsd": 0,
+    "risk": 14.3
+   }
+  ],
+  "teEvidence_19": [
+   {
+    "repo": "--study-mco-1--",
+    "train": 26,
+    "trainPrompts": 35,
+    "test": 18,
+    "removed": 0,
+    "hitS": 0,
+    "hitC": 0,
+    "hits": {},
+    "savedUsd": 0,
+    "risk": 0
+   },
+   {
+    "repo": "-study-repo-j",
+    "train": 10,
+    "trainPrompts": 10,
+    "test": 8,
+    "removed": 3612,
+    "hitS": 6,
+    "hitC": 47,
+    "hits": {
+     "task": 5,
+     "eval": 2,
+     "grep": 1,
+     "wait": 2,
+     "todo": 1,
+     "glob": 1
+    },
+    "savedUsd": 0.0259,
+    "risk": 75
+   },
+   {
+    "repo": "--study-mco-2--",
+    "train": 9,
+    "trainPrompts": 12,
+    "test": 7,
+    "removed": 935,
+    "hitS": 1,
+    "hitC": 2,
+    "hits": {
+     "web_search": 1
+    },
+    "savedUsd": 0,
+    "risk": 14.3
+   }
+  ],
+  "strict5x2_all": [
+   {
+    "repo": "--study-mco-1--",
+    "train": 45,
+    "trainPrompts": 51,
+    "test": 30,
+    "removed": 0,
+    "hitS": 0,
+    "hitC": 0,
+    "hits": {},
+    "savedUsd": 0,
+    "risk": 0
+   }
+  ]
+ },
+ "invalidation": {
+  "invalidateCostUsd": 0.001893,
+  "savePerCallUsd": 0.00001,
+  "callsToPayBack": 195,
+  "savedAt20Calls": 0.000194,
+  "savedAt100Calls": 0.000972,
+  "note": "prefix re-billed at input price once; savings accrue at cacheRead price"
+ }
+}

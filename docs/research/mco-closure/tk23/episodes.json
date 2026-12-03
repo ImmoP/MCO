@@ -1,0 +1,87 @@
+{
+ "rows": [
+  {
+   "lane": "failRepeat",
+   "calls": 41,
+   "tok": 1801231,
+   "usd": 0,
+   "pricedUsd": 0,
+   "pricedCalls": 0,
+   "pricedTok": 0,
+   "sessions": 7,
+   "tools": {
+    "bash": 41
+   }
+  },
+  {
+   "lane": "verifyPostGreen",
+   "calls": 12,
+   "tok": 2322267,
+   "usd": 0.00079419,
+   "pricedUsd": 0.00079419,
+   "pricedCalls": 1,
+   "pricedTok": 235087,
+   "sessions": 9,
+   "tools": {
+    "bash": 12
+   }
+  },
+  {
+   "lane": "readRepeat",
+   "calls": 352,
+   "tok": 19037958,
+   "usd": 0.005882508,
+   "pricedUsd": 0.005882508,
+   "pricedCalls": 4,
+   "pricedTok": 548015,
+   "sessions": 64,
+   "tools": {
+    "read": 199,
+    "glob": 36,
+    "grep": 43,
+    "bash": 9,
+    "find": 65
+   }
+  },
+  {
+   "lane": "failStreak",
+   "calls": 57,
+   "tok": 2662681,
+   "usd": 0,
+   "pricedUsd": 0,
+   "pricedCalls": 0,
+   "pricedTok": 0,
+   "sessions": 16,
+   "tools": {
+    "grep": 4,
+    "yield": 7,
+    "todo": 28,
+    "bash": 2,
+    "task": 8,
+    "find": 8
+   }
+  }
+ ],
+ "holdout": {
+  "train": {
+   "n": 264,
+   "calls": 26662,
+   "tok": 4258643818,
+   "usd": 4.302820055999995,
+   "rc": 274,
+   "rtok": 18528924,
+   "rusd": 0.004532087999999999,
+   "rcPriced": 3
+  },
+  "test": {
+   "n": 176,
+   "calls": 22573,
+   "tok": 3490529132,
+   "usd": 10.258934343000028,
+   "rc": 981,
+   "rtok": 26110005,
+   "rusd": 0.00214461,
+   "rcPriced": 2
+  }
+ }
+}

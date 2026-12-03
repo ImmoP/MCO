@@ -1,0 +1,6 @@
+[mco-log-summary:v1 lines=18 kept=3 omitted=15]
+[mco-ref:2495f985ec43da080bf2739237538ccfcb2ce332d9e62b0cf8bb42d1446220ce:tool-result:959:fixture-session:e9faa04a8ebdad844d335dcb4751a3ea31a671e01bd29ba3e8163ea7a7626fc6]
+[mco-omitted: 15 lines: build-progress+install-chatter+passing-tests]
+2026-11-11T09:41:12.900Z  ##[error]Process completed with exit code 1.
+2026-11-11T09:41:12.901Z  FAIL src/compression.test.mjs
+2026-11-11T09:41:12.902Z  AssertionError: expected 4 to equal 5

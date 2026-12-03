@@ -1,0 +1,17 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.gz binary
+
+# TK-07 byte fixtures: frozen bytes, including CRLF. Never let git rewrite a
+# fixture — a normalised fixture would no longer prove the byte-parity gate.
+fixtures/tk07/** -text
+
+# Files preserved with CRLF bytes: git must not normalise them, or the
+# published SHA-256 (PUBLICATION-MANIFEST.md) stops matching the checkout.
+docs/development/tk-14-consolidated-report.md -text
+scripts/real-model-pilot.mjs -text

@@ -1,0 +1,569 @@
+{
+ "corpus": {
+  "sessions": 208,
+  "calls": 36462,
+  "sessions19": 85,
+  "calls19": 13427,
+  "pricedSessions": 25,
+  "pricedCalls": 4647,
+  "spendUsd": 12,
+  "promptTokens": 984320242,
+  "cacheSharePct": 98.66,
+  "effectivePromptRateUsdPerMTok": 0.0076,
+  "schemaTokensPerCall": 6039,
+  "schemaBytesPerCall": 21557,
+  "bytesPerToken": 3.57,
+  "schemaTokenCalls": 23570485,
+  "schemaCostUsd": 0.18,
+  "schemaPctOfPromptTokens": 2.39,
+  "schemaPctOfSpend": 1.49
+ },
+ "measuredPalette": {
+  "full": {
+   "tools": 21136,
+   "system": 13933
+  },
+  "read_bash": {
+   "tools": 5630,
+   "system": 10185
+  },
+  "six": {
+   "tools": 9469,
+   "system": 10489
+  },
+  "seven_toggle_off": {
+   "tools": 15868,
+   "system": 12858
+  }
+ },
+ "toolTable": [
+  {
+   "tool": "read",
+   "schemaBytes": 1806,
+   "schemaTokens": 506,
+   "sessionsUsed": 182,
+   "calls": 9316,
+   "repos": 14,
+   "sessions19": 71,
+   "sessionsPct": 87.5,
+   "mandatory": true,
+   "reposInTool": 14
+  },
+  {
+   "tool": "bash",
+   "schemaBytes": 3821,
+   "schemaTokens": 1070,
+   "sessionsUsed": 178,
+   "calls": 22342,
+   "repos": 14,
+   "sessions19": 73,
+   "sessionsPct": 85.6,
+   "mandatory": true,
+   "reposInTool": 14
+  },
+  {
+   "tool": "edit",
+   "schemaBytes": 2177,
+   "schemaTokens": 610,
+   "sessionsUsed": 154,
+   "calls": 6411,
+   "repos": 13,
+   "sessions19": 52,
+   "sessionsPct": 74,
+   "mandatory": true,
+   "reposInTool": 13
+  },
+  {
+   "tool": "todo",
+   "schemaBytes": 2164,
+   "schemaTokens": 606,
+   "sessionsUsed": 142,
+   "calls": 1907,
+   "repos": 13,
+   "sessions19": 41,
+   "sessionsPct": 68.3,
+   "mandatory": false,
+   "reposInTool": 13
+  },
+  {
+   "tool": "write",
+   "schemaBytes": 427,
+   "schemaTokens": 120,
+   "sessionsUsed": 141,
+   "calls": 1179,
+   "repos": 14,
+   "sessions19": 52,
+   "sessionsPct": 67.8,
+   "mandatory": true,
+   "reposInTool": 14
+  },
+  {
+   "tool": "grep",
+   "schemaBytes": 803,
+   "schemaTokens": 225,
+   "sessionsUsed": 84,
+   "calls": 904,
+   "repos": 9,
+   "sessions19": 28,
+   "sessionsPct": 40.4,
+   "mandatory": false,
+   "reposInTool": 9
+  },
+  {
+   "tool": "wait",
+   "schemaBytes": 1306,
+   "schemaTokens": 366,
+   "sessionsUsed": 78,
+   "calls": 496,
+   "repos": 10,
+   "sessions19": 24,
+   "sessionsPct": 37.5,
+   "mandatory": false,
+   "reposInTool": 10
+  },
+  {
+   "tool": "eval",
+   "schemaBytes": 3684,
+   "schemaTokens": 1032,
+   "sessionsUsed": 75,
+   "calls": 560,
+   "repos": 10,
+   "sessions19": 23,
+   "sessionsPct": 36.1,
+   "mandatory": false,
+   "reposInTool": 10
+  },
+  {
+   "tool": "find",
+   "schemaBytes": 1079,
+   "schemaTokens": 302,
+   "sessionsUsed": 45,
+   "calls": 108,
+   "repos": 5,
+   "sessions19": 20,
+   "sessionsPct": 21.6,
+   "mandatory": false,
+   "reposInTool": 5
+  },
+  {
+   "tool": "task",
+   "schemaBytes": 2697,
+   "schemaTokens": 756,
+   "sessionsUsed": 44,
+   "calls": 98,
+   "repos": 9,
+   "sessions19": 13,
+   "sessionsPct": 21.2,
+   "mandatory": false,
+   "reposInTool": 9
+  },
+  {
+   "tool": "glob",
+   "schemaBytes": 521,
+   "schemaTokens": 146,
+   "sessionsUsed": 43,
+   "calls": 86,
+   "repos": 9,
+   "sessions19": 16,
+   "sessionsPct": 20.7,
+   "mandatory": false,
+   "reposInTool": 9
+  },
+  {
+   "tool": "web_search",
+   "schemaBytes": 638,
+   "schemaTokens": 179,
+   "sessionsUsed": 12,
+   "calls": 37,
+   "repos": 6,
+   "sessions19": 8,
+   "sessionsPct": 5.8,
+   "mandatory": false,
+   "reposInTool": 6
+  }
+ ],
+ "holdout": {
+  "repo": [
+   {
+    "repo": "--study-repo-d--",
+    "trainSessions": 3,
+    "testSessions": 2,
+    "testCalls": 2,
+    "candidates": [
+     "eval",
+     "glob",
+     "grep",
+     "find",
+     "task",
+     "wait",
+     "todo",
+     "web_search"
+    ],
+    "removedTokensPerCall": 3612,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 7224,
+    "savedUsd": 0
+   },
+   {
+    "repo": "-study-repo-j",
+    "trainSessions": 12,
+    "testSessions": 9,
+    "testCalls": 1074,
+    "candidates": [
+     "eval",
+     "glob",
+     "grep",
+     "find",
+     "task",
+     "wait",
+     "todo",
+     "web_search"
+    ],
+    "removedTokensPerCall": 3612,
+    "hitSessions": 6,
+    "hitCalls": 47,
+    "hits": {
+     "task": 5,
+     "eval": 2,
+     "grep": 1,
+     "wait": 2,
+     "todo": 1,
+     "glob": 1
+    },
+    "riskPctSessions": 66.7,
+    "savedTokens": 3879288,
+    "savedUsd": 0.0259
+   },
+   {
+    "repo": "-study-repo-b",
+    "trainSessions": 6,
+    "testSessions": 5,
+    "testCalls": 500,
+    "candidates": [
+     "find",
+     "wait"
+    ],
+    "removedTokensPerCall": 668,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 334000,
+    "savedUsd": 0
+   },
+   {
+    "repo": "-study-repo-a",
+    "trainSessions": 8,
+    "testSessions": 6,
+    "testCalls": 1600,
+    "candidates": [
+     "find"
+    ],
+    "removedTokensPerCall": 302,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 483200,
+    "savedUsd": 0.0021
+   },
+   {
+    "repo": "--study-mco-3--",
+    "trainSessions": 30,
+    "testSessions": 20,
+    "testCalls": 5450,
+    "candidates": [
+     "web_search"
+    ],
+    "removedTokensPerCall": 179,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 975550,
+    "savedUsd": 0
+   },
+   {
+    "repo": "--study-mco-1--",
+    "trainSessions": 45,
+    "testSessions": 30,
+    "testCalls": 6453,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "--study-mco-2--",
+    "trainSessions": 9,
+    "testSessions": 7,
+    "testCalls": 588,
+    "candidates": [
+     "task",
+     "web_search"
+    ],
+    "removedTokensPerCall": 935,
+    "hitSessions": 1,
+    "hitCalls": 2,
+    "hits": {
+     "web_search": 1
+    },
+    "riskPctSessions": 14.3,
+    "savedTokens": 549780,
+    "savedUsd": 0
+   },
+   {
+    "repo": "--study-repo-c--",
+    "trainSessions": 3,
+    "testSessions": 2,
+    "testCalls": 151,
+    "candidates": [
+     "grep",
+     "find"
+    ],
+    "removedTokensPerCall": 527,
+    "hitSessions": 1,
+    "hitCalls": 2,
+    "hits": {
+     "grep": 1,
+     "find": 1
+    },
+    "riskPctSessions": 50,
+    "savedTokens": 79577,
+    "savedUsd": 0.0007
+   }
+  ],
+  "repo19": [
+   {
+    "repo": "--study-mco-1--",
+    "trainSessions": 26,
+    "testSessions": 18,
+    "testCalls": 3536,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "-study-repo-j",
+    "trainSessions": 10,
+    "testSessions": 8,
+    "testCalls": 1073,
+    "candidates": [
+     "eval",
+     "glob",
+     "grep",
+     "find",
+     "task",
+     "wait",
+     "todo",
+     "web_search"
+    ],
+    "removedTokensPerCall": 3612,
+    "hitSessions": 6,
+    "hitCalls": 47,
+    "hits": {
+     "task": 5,
+     "eval": 2,
+     "grep": 1,
+     "wait": 2,
+     "todo": 1,
+     "glob": 1
+    },
+    "riskPctSessions": 75,
+    "savedTokens": 3875676,
+    "savedUsd": 0.0259
+   },
+   {
+    "repo": "--study-mco-2--",
+    "trainSessions": 9,
+    "testSessions": 7,
+    "testCalls": 588,
+    "candidates": [
+     "task",
+     "web_search"
+    ],
+    "removedTokensPerCall": 935,
+    "hitSessions": 1,
+    "hitCalls": 2,
+    "hits": {
+     "web_search": 1
+    },
+    "riskPctSessions": 14.3,
+    "savedTokens": 549780,
+    "savedUsd": 0
+   },
+   {
+    "repo": "--study-repo-c--",
+    "trainSessions": 3,
+    "testSessions": 2,
+    "testCalls": 151,
+    "candidates": [
+     "grep",
+     "find"
+    ],
+    "removedTokensPerCall": 527,
+    "hitSessions": 1,
+    "hitCalls": 2,
+    "hits": {
+     "grep": 1,
+     "find": 1
+    },
+    "riskPctSessions": 50,
+    "savedTokens": 79577,
+    "savedUsd": 0.0007
+   }
+  ],
+  "everProtected": [
+   {
+    "repo": "--study-repo-d--",
+    "trainSessions": 3,
+    "testSessions": 2,
+    "testCalls": 2,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "-study-repo-j",
+    "trainSessions": 12,
+    "testSessions": 9,
+    "testCalls": 1074,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "-study-repo-b",
+    "trainSessions": 6,
+    "testSessions": 5,
+    "testCalls": 500,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "-study-repo-a",
+    "trainSessions": 8,
+    "testSessions": 6,
+    "testCalls": 1600,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "--study-mco-3--",
+    "trainSessions": 30,
+    "testSessions": 20,
+    "testCalls": 5450,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "--study-mco-1--",
+    "trainSessions": 45,
+    "testSessions": 30,
+    "testCalls": 6453,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "--study-mco-2--",
+    "trainSessions": 9,
+    "testSessions": 7,
+    "testCalls": 588,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   },
+   {
+    "repo": "--study-repo-c--",
+    "trainSessions": 3,
+    "testSessions": 2,
+    "testCalls": 151,
+    "candidates": [],
+    "removedTokensPerCall": 0,
+    "hitSessions": 0,
+    "hitCalls": 0,
+    "hits": {},
+    "riskPctSessions": 0,
+    "savedTokens": 0,
+    "savedUsd": 0
+   }
+  ]
+ },
+ "ceilings": {
+  "schemaOnly": {
+   "tokensPerCall": 6039,
+   "tokens": 28063233,
+   "usd": 0.2135,
+   "pctOfSpend": 1.78
+  },
+  "toReadBash": {
+   "deltaTokensPerCall": 5394,
+   "tokens": 25065918,
+   "usd": 0.1907,
+   "pctOfSpend": 1.59
+  },
+  "toSix": {
+   "deltaTokensPerCall": 4233,
+   "tokens": 19670751,
+   "usd": 0.1496,
+   "pctOfSpend": 1.25
+  },
+  "toggleOffSeven": {
+   "deltaTokensPerCall": 1777,
+   "tokens": 8257719,
+   "usd": 0.0628,
+   "pctOfSpend": 0.52
+  }
+ }
+}

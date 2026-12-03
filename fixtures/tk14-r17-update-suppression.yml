@@ -1,0 +1,20 @@
+# TK-14 / R17 — the **update suppression** of a measurement.
+#
+# Both keys are OMP's own documented configuration settings; `omp config
+# list --json` describes them as:
+#
+# - `update.auto` — "Install omp updates in the background on startup; the
+#   next launch runs the new version";
+# - `startup.checkUpdate` — "Check for omp updates on startup".
+#
+# The file is loaded through `PI_CONFIG_FILES` into the **isolated** agent
+# home of a run. It is an additional layer next to the default of the
+# isolated agent home, which already refuses an automatic install.
+#
+# Nothing else is changed: the global configuration of the machine is
+# never read by an isolated run and never written by MCO, and no
+# undocumented update switch is used.
+update:
+  auto: false
+startup:
+  checkUpdate: false

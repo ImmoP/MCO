@@ -1,0 +1,2901 @@
+{
+  "benchmark": "tk07-setA-v1",
+  "fixtureSetVersion": "tk07-setA-v1",
+  "policy": {
+    "enabled": true,
+    "mode": "apply",
+    "minBytes": 0,
+    "minimumConfidence": 0.5,
+    "allowedReversibility": [
+      "L",
+      "R"
+    ],
+    "compressorIds": null,
+    "protectedPatterns": []
+  },
+  "tokenizer": {
+    "requested": false,
+    "available": false,
+    "id": null,
+    "version": null,
+    "encoding": null,
+    "probeTokens": null,
+    "reason": "no approved local tokenizer requested; installing one is a separate dependency decision",
+    "note": "no token figure is reported; bytes are the only measured metric"
+  },
+  "environment": {
+    "node": "v24.18.0",
+    "platform": "win32",
+    "arch": "x64",
+    "osRelease": "10.0.26200",
+    "gitHead": "c61ba7c1250de7df1cc5b2d926b115d023304598",
+    "gitDirty": false,
+    "session": "bench-session"
+  },
+  "determinism": {
+    "repeats": 5,
+    "stable": true,
+    "note": "5 run(s): identical status, byte counts and placeholder-normalised output hash for every fixture (the real authority is random per store and its byte cost is reported as placeholderOverheadBytes)"
+  },
+  "gates": {
+    "passed": true,
+    "qualityFailed": 0,
+    "creditedBytesRule": "a fixture that fails Q1/Q2/Q3 stays in the denominator and contributes 0 credited bytes"
+  },
+  "groups": [
+    {
+      "group": "log-build",
+      "n": 18,
+      "compressed": 9,
+      "bypassed": 9,
+      "qualityFailed": 0,
+      "inputBytes": 26867,
+      "measuredOutputBytes": 19160,
+      "measuredDeltaBytes": 7707,
+      "measuredRatio": 0.2868574831577772,
+      "creditedOutputBytes": 19160,
+      "creditedDeltaBytes": 7707,
+      "creditedRatio": 0.2868574831577772,
+      "medianDeltaBytes": 97.5,
+      "worstDeltaBytes": 0,
+      "bestDeltaBytes": 2472,
+      "worstCompressedDeltaBytes": 195,
+      "placeholderOverheadBytes": 1526,
+      "placeholderOverheadTokens": null,
+      "tokenInput": null,
+      "tokenOutput": null,
+      "tokenReduction": null,
+      "creditedTokenDelta": null,
+      "tokenReductionRatio": null,
+      "medianTokenDelta": null,
+      "worstTokenDelta": null,
+      "worstTokenPath": null,
+      "worstCompressedTokenDelta": null,
+      "worstCompressedTokenPath": null,
+      "nonSavingTokenPaths": [],
+      "compressedNonSavingTokenPaths": [],
+      "bypassTokenPaths": []
+    },
+    {
+      "group": "json-array",
+      "n": 10,
+      "compressed": 6,
+      "bypassed": 4,
+      "qualityFailed": 0,
+      "inputBytes": 11525,
+      "measuredOutputBytes": 8837,
+      "measuredDeltaBytes": 2688,
+      "measuredRatio": 0.23323210412147505,
+      "creditedOutputBytes": 8837,
+      "creditedDeltaBytes": 2688,
+      "creditedRatio": 0.23323210412147505,
+      "medianDeltaBytes": 34,
+      "worstDeltaBytes": 0,
+      "bestDeltaBytes": 2161,
+      "worstCompressedDeltaBytes": 19,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "tokenInput": null,
+      "tokenOutput": null,
+      "tokenReduction": null,
+      "creditedTokenDelta": null,
+      "tokenReductionRatio": null,
+      "medianTokenDelta": null,
+      "worstTokenDelta": null,
+      "worstTokenPath": null,
+      "worstCompressedTokenDelta": null,
+      "worstCompressedTokenPath": null,
+      "nonSavingTokenPaths": [],
+      "compressedNonSavingTokenPaths": [],
+      "bypassTokenPaths": []
+    },
+    {
+      "group": "diff",
+      "n": 8,
+      "compressed": 2,
+      "bypassed": 6,
+      "qualityFailed": 0,
+      "inputBytes": 6879,
+      "measuredOutputBytes": 4952,
+      "measuredDeltaBytes": 1927,
+      "measuredRatio": 0.28012792557057714,
+      "creditedOutputBytes": 4952,
+      "creditedDeltaBytes": 1927,
+      "creditedRatio": 0.28012792557057714,
+      "medianDeltaBytes": 0,
+      "worstDeltaBytes": 0,
+      "bestDeltaBytes": 1209,
+      "worstCompressedDeltaBytes": 718,
+      "placeholderOverheadBytes": 340,
+      "placeholderOverheadTokens": null,
+      "tokenInput": null,
+      "tokenOutput": null,
+      "tokenReduction": null,
+      "creditedTokenDelta": null,
+      "tokenReductionRatio": null,
+      "medianTokenDelta": null,
+      "worstTokenDelta": null,
+      "worstTokenPath": null,
+      "worstCompressedTokenDelta": null,
+      "worstCompressedTokenPath": null,
+      "nonSavingTokenPaths": [],
+      "compressedNonSavingTokenPaths": [],
+      "bypassTokenPaths": []
+    },
+    {
+      "group": "protected",
+      "n": 8,
+      "compressed": 0,
+      "bypassed": 8,
+      "qualityFailed": 0,
+      "inputBytes": 1949,
+      "measuredOutputBytes": 1949,
+      "measuredDeltaBytes": 0,
+      "measuredRatio": 0,
+      "creditedOutputBytes": 1949,
+      "creditedDeltaBytes": 0,
+      "creditedRatio": 0,
+      "medianDeltaBytes": 0,
+      "worstDeltaBytes": 0,
+      "bestDeltaBytes": 0,
+      "worstCompressedDeltaBytes": null,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "tokenInput": null,
+      "tokenOutput": null,
+      "tokenReduction": null,
+      "creditedTokenDelta": null,
+      "tokenReductionRatio": null,
+      "medianTokenDelta": null,
+      "worstTokenDelta": null,
+      "worstTokenPath": null,
+      "worstCompressedTokenDelta": null,
+      "worstCompressedTokenPath": null,
+      "nonSavingTokenPaths": [],
+      "compressedNonSavingTokenPaths": [],
+      "bypassTokenPaths": []
+    }
+  ],
+  "total": {
+    "group": "TOTAL",
+    "n": 44,
+    "compressed": 17,
+    "bypassed": 27,
+    "qualityFailed": 0,
+    "inputBytes": 47220,
+    "measuredOutputBytes": 34898,
+    "measuredDeltaBytes": 12322,
+    "measuredRatio": 0.26094875052943667,
+    "creditedOutputBytes": 34898,
+    "creditedDeltaBytes": 12322,
+    "creditedRatio": 0.26094875052943667,
+    "medianDeltaBytes": 0,
+    "worstDeltaBytes": 0,
+    "bestDeltaBytes": 2472,
+    "worstCompressedDeltaBytes": 19,
+    "placeholderOverheadBytes": 1866,
+    "placeholderOverheadTokens": null,
+    "tokenInput": null,
+    "tokenOutput": null,
+    "tokenReduction": null,
+    "creditedTokenDelta": null,
+    "tokenReductionRatio": null,
+    "medianTokenDelta": null,
+    "worstTokenDelta": null,
+    "worstTokenPath": null,
+    "worstCompressedTokenDelta": null,
+    "worstCompressedTokenPath": null,
+    "nonSavingTokenPaths": [],
+    "compressedNonSavingTokenPaths": [],
+    "bypassTokenPaths": []
+  },
+  "tokenSpread": {
+    "note": "No tokenizer was requested, so there is no token spread to report.",
+    "authorityVarianceSource": "storeRef.authority (random 64-hex per stored reference)",
+    "perRepeat": [
+      {
+        "repeat": 1,
+        "total": {
+          "tokenInput": null,
+          "tokenOutput": null,
+          "tokenReduction": null,
+          "creditedTokenDelta": null
+        },
+        "groups": {
+          "log-build": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "json-array": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "diff": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "protected": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          }
+        }
+      },
+      {
+        "repeat": 2,
+        "total": {
+          "tokenInput": null,
+          "tokenOutput": null,
+          "tokenReduction": null,
+          "creditedTokenDelta": null
+        },
+        "groups": {
+          "log-build": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "json-array": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "diff": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "protected": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          }
+        }
+      },
+      {
+        "repeat": 3,
+        "total": {
+          "tokenInput": null,
+          "tokenOutput": null,
+          "tokenReduction": null,
+          "creditedTokenDelta": null
+        },
+        "groups": {
+          "log-build": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "json-array": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "diff": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "protected": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          }
+        }
+      },
+      {
+        "repeat": 4,
+        "total": {
+          "tokenInput": null,
+          "tokenOutput": null,
+          "tokenReduction": null,
+          "creditedTokenDelta": null
+        },
+        "groups": {
+          "log-build": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "json-array": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "diff": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "protected": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          }
+        }
+      },
+      {
+        "repeat": 5,
+        "total": {
+          "tokenInput": null,
+          "tokenOutput": null,
+          "tokenReduction": null,
+          "creditedTokenDelta": null
+        },
+        "groups": {
+          "log-build": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "json-array": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "diff": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          },
+          "protected": {
+            "tokenInput": null,
+            "tokenOutput": null,
+            "tokenReduction": null,
+            "creditedTokenDelta": null
+          }
+        }
+      }
+    ],
+    "total": {
+      "input": {
+        "median": null,
+        "min": null,
+        "max": null,
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "output": {
+        "median": null,
+        "min": null,
+        "max": null,
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "reduction": {
+        "median": null,
+        "min": null,
+        "max": null,
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "creditedReduction": {
+        "median": null,
+        "min": null,
+        "max": null,
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "groups": {
+      "log-build": {
+        "input": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "output": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reduction": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "creditedReduction": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "json-array": {
+        "input": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "output": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reduction": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "creditedReduction": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "diff": {
+        "input": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "output": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reduction": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "creditedReduction": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "protected": {
+        "input": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "output": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "reduction": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "creditedReduction": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "values": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    }
+  },
+  "fixtures": [
+    {
+      "path": "log-build/01-jest-failures.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 4962,
+      "inputSha256": "d89c9169872ef8f66114459ece19fdd20457a7458e178ebaf2e6bfa96f48db80",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 4698,
+      "outputSha256": "5d1a419558a998321e0b3def4e7dfaa255537b1c9e2358e2d828a5562bc2acc2",
+      "normalisedOutputSha256": "345d3b9456ec7b996be2e1652b2b03d978cc6d84b9af000e2fcec1a849b78aed",
+      "deltaBytes": 264,
+      "ratio": 0.053204353083434096,
+      "qualityPass": true,
+      "creditedDeltaBytes": 264,
+      "placeholderOverheadBytes": 170,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "18 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 11282400
+    },
+    {
+      "path": "log-build/02-vitest-stacktrace.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 1686,
+      "inputSha256": "41ef8dc0948b3bb7a8e82d5fcf09202d509b161156757b639903a09718a77b74",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 1686,
+      "outputSha256": "41ef8dc0948b3bb7a8e82d5fcf09202d509b161156757b639903a09718a77b74",
+      "normalisedOutputSha256": "41ef8dc0948b3bb7a8e82d5fcf09202d509b161156757b639903a09718a77b74",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 1150300
+    },
+    {
+      "path": "log-build/03-tsc-progress.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 1685,
+      "inputSha256": "edfbf2c95865100dc001fc38b7e573c47896ee79112bdfbf759273967da05c32",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 1685,
+      "outputSha256": "edfbf2c95865100dc001fc38b7e573c47896ee79112bdfbf759273967da05c32",
+      "normalisedOutputSha256": "edfbf2c95865100dc001fc38b7e573c47896ee79112bdfbf759273967da05c32",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 1121900
+    },
+    {
+      "path": "log-build/04-cargo-build.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 771,
+      "inputSha256": "da70443e2e21e00d5163995de3f2136defe0340fac8e0ec573a43586fd63b30e",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 771,
+      "outputSha256": "da70443e2e21e00d5163995de3f2136defe0340fac8e0ec573a43586fd63b30e",
+      "normalisedOutputSha256": "da70443e2e21e00d5163995de3f2136defe0340fac8e0ec573a43586fd63b30e",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 521800
+    },
+    {
+      "path": "log-build/05-go-test.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 349,
+      "inputSha256": "bad2010c940979932d10d813ea4d3f2ea7965fe82b0afb71b15a03d1419df1f3",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 349,
+      "outputSha256": "bad2010c940979932d10d813ea4d3f2ea7965fe82b0afb71b15a03d1419df1f3",
+      "normalisedOutputSha256": "bad2010c940979932d10d813ea4d3f2ea7965fe82b0afb71b15a03d1419df1f3",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 426200
+    },
+    {
+      "path": "log-build/06-pytest.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 1629,
+      "inputSha256": "e5af9d915cd914b189beb028d1fc1afb25ea3bac2d0f90475b6c65fd3cffb1ff",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 1629,
+      "outputSha256": "e5af9d915cd914b189beb028d1fc1afb25ea3bac2d0f90475b6c65fd3cffb1ff",
+      "normalisedOutputSha256": "e5af9d915cd914b189beb028d1fc1afb25ea3bac2d0f90475b6c65fd3cffb1ff",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 570700
+    },
+    {
+      "path": "log-build/07-python-traceback.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 535,
+      "inputSha256": "ee77b032e80c313af433d167676f4c74fbf8951e6ecfe21e2eb77ebb2dfcee58",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 535,
+      "outputSha256": "ee77b032e80c313af433d167676f4c74fbf8951e6ecfe21e2eb77ebb2dfcee58",
+      "normalisedOutputSha256": "ee77b032e80c313af433d167676f4c74fbf8951e6ecfe21e2eb77ebb2dfcee58",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 414600
+    },
+    {
+      "path": "log-build/08-npm-install.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 1178,
+      "inputSha256": "05e5d6681229aa8ba365cd5a58e5c9c557a2ddd60ef4a1d90a9b010980ff2636",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 378,
+      "outputSha256": "ab2ef692ca3c1afb1ff4fa5d573954010adbafa7812100168ed8d811a649ec94",
+      "normalisedOutputSha256": "47120e8146c2f9c323261a9f07bdf961002a5227dfa58fcd9e88a25ee2a047e4",
+      "deltaBytes": 800,
+      "ratio": 0.6791171477079796,
+      "qualityPass": true,
+      "creditedDeltaBytes": 800,
+      "placeholderOverheadBytes": 170,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "4 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 550500
+    },
+    {
+      "path": "log-build/09-webpack-build.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 1263,
+      "inputSha256": "219c8d0a5e372a5c7bedf62e2cce52a9d0617ada30706bb1745cae63d14bf339",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 555,
+      "outputSha256": "cf8eb09dbf51de36585b35d10a9a9eba5e6b5a16d1a2422cf1a80d62abb54721",
+      "normalisedOutputSha256": "84f434b0089a737f3753ab3acf4806185dac8fb8939d322989e3dc25860e3a28",
+      "deltaBytes": 708,
+      "ratio": 0.5605700712589073,
+      "qualityPass": true,
+      "creditedDeltaBytes": 708,
+      "placeholderOverheadBytes": 170,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 526500
+    },
+    {
+      "path": "log-build/10-dotnet-build.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 890,
+      "inputSha256": "bcd9009512ff16eeddd8729b9f26bd9bfd6275eb7c56c385a83aba043ae600df",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 559,
+      "outputSha256": "565b13fdb3c8fe4649cd8722d06cc04fb46f45beaf141867273aa999049d7811",
+      "normalisedOutputSha256": "2c457a699dafa558ad884121dcf15f9a1db803748c860f28c209610f1d6d6945",
+      "deltaBytes": 331,
+      "ratio": 0.37191011235955057,
+      "qualityPass": true,
+      "creditedDeltaBytes": 331,
+      "placeholderOverheadBytes": 169,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 600100
+    },
+    {
+      "path": "log-build/11-git-log.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 528,
+      "inputSha256": "3e5e05ab1ae758dd9854f9086a89ca544530ba98b927f8c6eac92b5400e026d9",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 528,
+      "outputSha256": "3e5e05ab1ae758dd9854f9086a89ca544530ba98b927f8c6eac92b5400e026d9",
+      "normalisedOutputSha256": "3e5e05ab1ae758dd9854f9086a89ca544530ba98b927f8c6eac92b5400e026d9",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 127800
+    },
+    {
+      "path": "log-build/12-gradle-build.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 793,
+      "inputSha256": "0c3e2fefb8b145435ed19684342bb25825a140f571c7623bcc0641ce958ee743",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 598,
+      "outputSha256": "913acd830bba805c72097171c0fdfd08b83afd21ddc9c1cea9d817d60c00d4a9",
+      "normalisedOutputSha256": "d87983c06737090ba7a8bc7e831c41f3792a4d6780d34579da162a7dd6b13db7",
+      "deltaBytes": 195,
+      "ratio": 0.2459016393442623,
+      "qualityPass": true,
+      "creditedDeltaBytes": 195,
+      "placeholderOverheadBytes": 169,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "4 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 761800
+    },
+    {
+      "path": "log-build/13-crlf-mixed.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 262,
+      "inputSha256": "705e40947a3944d092929baf3595a14d5bcd6382c2b1c4552c32b40a495a737e",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 262,
+      "outputSha256": "705e40947a3944d092929baf3595a14d5bcd6382c2b1c4552c32b40a495a737e",
+      "normalisedOutputSha256": "705e40947a3944d092929baf3595a14d5bcd6382c2b1c4552c32b40a495a737e",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 542800
+    },
+    {
+      "path": "log-build/14-jest-long-run.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 3922,
+      "inputSha256": "6a57a6a0d97ba67c24398edea31b939329221c33ac7e359f242709a8c3e6d885",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 1450,
+      "outputSha256": "7cc3370bffd4abb094f96242be53b41902e517b655d4fc45c62ddaca25474b97",
+      "normalisedOutputSha256": "7d75654a7ac949c25075e872e28ac974007ad41d7d28d1cc9a2edcda6c174b4a",
+      "deltaBytes": 2472,
+      "ratio": 0.6302906680265171,
+      "qualityPass": true,
+      "creditedDeltaBytes": 2472,
+      "placeholderOverheadBytes": 170,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "2 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 1046600
+    },
+    {
+      "path": "log-build/15-webpack-devserver.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 2473,
+      "inputSha256": "19143d7eddabf1d8ff6977e73893708622768ce06e301a8430614ad902593030",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 546,
+      "outputSha256": "bb76b8f6daba9aa0024dbbcd3a1c0e0a956ceaf4377046397ab2b64b3362bae9",
+      "normalisedOutputSha256": "c8047b00b4de81bff535c66014c2fef6571a46c5b5bd1a2bd57dc434d56bf1d9",
+      "deltaBytes": 1927,
+      "ratio": 0.7792155276991508,
+      "qualityPass": true,
+      "creditedDeltaBytes": 1927,
+      "placeholderOverheadBytes": 170,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 580700
+    },
+    {
+      "path": "log-build/16-gradle-long.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 988,
+      "inputSha256": "650e2765bc976ca87e22389e5f9ee99e162ddc54e757d3c9d6b8b536e77de6ed",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 458,
+      "outputSha256": "3639e0fea5084a101cdf6e916c756909deda91fef22e91de722ac8f40154a8dc",
+      "normalisedOutputSha256": "e1a02e3cdb378f446bc1d0920f9beb0f3bb95ec4d04520c7c28170135029cdf3",
+      "deltaBytes": 530,
+      "ratio": 0.5364372469635628,
+      "qualityPass": true,
+      "creditedDeltaBytes": 530,
+      "placeholderOverheadBytes": 169,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "2 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 503800
+    },
+    {
+      "path": "log-build/17-docker-build.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 1994,
+      "inputSha256": "b641715be56268e93b5204cf5846327b72c8ed7d6a97df41aaf4a0b84aab8b08",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 1994,
+      "outputSha256": "b641715be56268e93b5204cf5846327b72c8ed7d6a97df41aaf4a0b84aab8b08",
+      "normalisedOutputSha256": "b641715be56268e93b5204cf5846327b72c8ed7d6a97df41aaf4a0b84aab8b08",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 569700
+    },
+    {
+      "path": "log-build/18-ci-pipeline.txt",
+      "group": "log-build",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 959,
+      "inputSha256": "2495f985ec43da080bf2739237538ccfcb2ce332d9e62b0cf8bb42d1446220ce",
+      "status": "compressed",
+      "strategyId": "log",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 479,
+      "outputSha256": "cb8222b315e4f2986bbc9ca6f571960e72497497e1e993e5d86ebdf957b843be",
+      "normalisedOutputSha256": "32f70c8f4eb8f869a1620fe9c9b810687003cb32aaac6fc7545b16021a72ec77",
+      "deltaBytes": 480,
+      "ratio": 0.5005213764337852,
+      "qualityPass": true,
+      "creditedDeltaBytes": 480,
+      "placeholderOverheadBytes": 169,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "1 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "every failure line still present and recognisable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 489400
+    },
+    {
+      "path": "json-array/01-api-list.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 1226,
+      "inputSha256": "003ddda086b6691d75d6a5273ddee47fcd86508cf6b18a9a5b99e8f19e32407b",
+      "status": "compressed",
+      "strategyId": "json-array",
+      "reversibility": "L",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 889,
+      "outputSha256": "3b84718d1bcf0ba046d7862cdd25610ff4cea9bf9068761bf16461c3ca979c04",
+      "normalisedOutputSha256": "3b84718d1bcf0ba046d7862cdd25610ff4cea9bf9068761bf16461c3ca979c04",
+      "deltaBytes": 337,
+      "ratio": 0.27487765089722677,
+      "qualityPass": true,
+      "creditedDeltaBytes": 337,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "decode(output) === persisted original, byte-exact"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "parseable, every element findable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 1647100
+    },
+    {
+      "path": "json-array/02-compact.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 102,
+      "inputSha256": "fd9f773f03b606ee2156427e8f84d9a6b4711590ebc5be92477d9fa503d33edb",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 102,
+      "outputSha256": "fd9f773f03b606ee2156427e8f84d9a6b4711590ebc5be92477d9fa503d33edb",
+      "normalisedOutputSha256": "fd9f773f03b606ee2156427e8f84d9a6b4711590ebc5be92477d9fa503d33edb",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 114100
+    },
+    {
+      "path": "json-array/03-mixed-layout.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 58,
+      "inputSha256": "cb7d0ed24ba594e9ae9999c2163f3d26f07d1ef5cc844aa4855c5f9d23c7d172",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 58,
+      "outputSha256": "cb7d0ed24ba594e9ae9999c2163f3d26f07d1ef5cc844aa4855c5f9d23c7d172",
+      "normalisedOutputSha256": "cb7d0ed24ba594e9ae9999c2163f3d26f07d1ef5cc844aa4855c5f9d23c7d172",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 49600
+    },
+    {
+      "path": "json-array/04-unicode.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 221,
+      "inputSha256": "e161e53b3d76b070e8a213e33e07cad44c76bbca11bbb9013e6e7dfab013fc85",
+      "status": "compressed",
+      "strategyId": "json-array",
+      "reversibility": "L",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 148,
+      "outputSha256": "f68f9fdf821bf1455c297b7e0e7fa94e0413a65082253a42712e23bda57edac7",
+      "normalisedOutputSha256": "f68f9fdf821bf1455c297b7e0e7fa94e0413a65082253a42712e23bda57edac7",
+      "deltaBytes": 73,
+      "ratio": 0.33031674208144796,
+      "qualityPass": true,
+      "creditedDeltaBytes": 73,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "decode(output) === persisted original, byte-exact"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "parseable, every element findable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 295700
+    },
+    {
+      "path": "json-array/05-escapes.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 165,
+      "inputSha256": "8d72ab22819fd1f0263b725cceed491d15b371ecb6f36ee38d9e1a3f7dec74b5",
+      "status": "compressed",
+      "strategyId": "json-array",
+      "reversibility": "L",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 116,
+      "outputSha256": "85eccbb15b17ca05d63144279fb67bae871b8a4d2e2effe630d5d3bb26c1fa54",
+      "normalisedOutputSha256": "85eccbb15b17ca05d63144279fb67bae871b8a4d2e2effe630d5d3bb26c1fa54",
+      "deltaBytes": 49,
+      "ratio": 0.296969696969697,
+      "qualityPass": true,
+      "creditedDeltaBytes": 49,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "decode(output) === persisted original, byte-exact"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "parseable, every element findable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 452500
+    },
+    {
+      "path": "json-array/06-duplicate-keys.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 95,
+      "inputSha256": "2076f11c8906642a7e4c756304515d2172481d8ce9cfebf6ba5e8e207dadc162",
+      "status": "compressed",
+      "strategyId": "json-array",
+      "reversibility": "L",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 46,
+      "outputSha256": "034850cf7b46cb4323f372e92fa2002e495bdc9c40253bd628bff4203bd2b191",
+      "normalisedOutputSha256": "034850cf7b46cb4323f372e92fa2002e495bdc9c40253bd628bff4203bd2b191",
+      "deltaBytes": 49,
+      "ratio": 0.5157894736842106,
+      "qualityPass": true,
+      "creditedDeltaBytes": 49,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "decode(output) === persisted original, byte-exact"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "parseable, every element findable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 620600
+    },
+    {
+      "path": "json-array/07-empty-array.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 3,
+      "inputSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 3,
+      "outputSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "normalisedOutputSha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 104500
+    },
+    {
+      "path": "json-array/08-nested.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 49,
+      "inputSha256": "6b3074e53b5ef90f653acf41afc1e265992e4909315a0dd4a0c89cbe4693210e",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 49,
+      "outputSha256": "6b3074e53b5ef90f653acf41afc1e265992e4909315a0dd4a0c89cbe4693210e",
+      "normalisedOutputSha256": "6b3074e53b5ef90f653acf41afc1e265992e4909315a0dd4a0c89cbe4693210e",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 162200
+    },
+    {
+      "path": "json-array/09-single-element.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 44,
+      "inputSha256": "a101d0296ba41e609214092acca4b62e09a14e051730be0fc87bafeecdb2763e",
+      "status": "compressed",
+      "strategyId": "json-array",
+      "reversibility": "L",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 25,
+      "outputSha256": "142b0266782f019d260ea65ad122319ae20498810d221f959ca23d8f9754607d",
+      "normalisedOutputSha256": "142b0266782f019d260ea65ad122319ae20498810d221f959ca23d8f9754607d",
+      "deltaBytes": 19,
+      "ratio": 0.4318181818181818,
+      "qualityPass": true,
+      "creditedDeltaBytes": 19,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "decode(output) === persisted original, byte-exact"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "parseable, every element findable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 1051900
+    },
+    {
+      "path": "json-array/10-log-records.json",
+      "group": "json-array",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 9562,
+      "inputSha256": "e193d13dde44180eca8482b0575c6ca7b030fcc8fd09501d3bf5c0b17539e163",
+      "status": "compressed",
+      "strategyId": "json-array",
+      "reversibility": "L",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 7401,
+      "outputSha256": "bb18204a0bc1bc11a9dab726f5aa5f0668c1f664e1b75bbaa0d3b1ad766946bc",
+      "normalisedOutputSha256": "bb18204a0bc1bc11a9dab726f5aa5f0668c1f664e1b75bbaa0d3b1ad766946bc",
+      "deltaBytes": 2161,
+      "ratio": 0.22599874503241998,
+      "qualityPass": true,
+      "creditedDeltaBytes": 2161,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "decode(output) === persisted original, byte-exact"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "parseable, every element findable"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 7971900
+    },
+    {
+      "path": "diff/01-multi-file.diff",
+      "group": "diff",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 2285,
+      "inputSha256": "3cc66e041ca7028cf40199c14026856fc9ecb02dbbaca152a4e2f860028864db",
+      "status": "compressed",
+      "strategyId": "diff",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 1567,
+      "outputSha256": "c0f785deb567c84f5d28423348905f7319f3c6b524c0678588a7591306e7fb1d",
+      "normalisedOutputSha256": "5173c4a4f5cd56a9e978e91647c517415fcd584e3746c0b72651e004cc04a527",
+      "deltaBytes": 718,
+      "ratio": 0.31422319474835886,
+      "qualityPass": true,
+      "creditedDeltaBytes": 718,
+      "placeholderOverheadBytes": 170,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "3 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "all hunk headers and every changed line unchanged"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 2090100
+    },
+    {
+      "path": "diff/02-single-hunk.diff",
+      "group": "diff",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 163,
+      "inputSha256": "88eefb2d9f9eaa35418bf1d34a62c9cf91d95dd7e21e5854b2a5bf1c48c71a74",
+      "status": "original",
+      "strategyId": "diff",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 163,
+      "outputSha256": "88eefb2d9f9eaa35418bf1d34a62c9cf91d95dd7e21e5854b2a5bf1c48c71a74",
+      "normalisedOutputSha256": "88eefb2d9f9eaa35418bf1d34a62c9cf91d95dd7e21e5854b2a5bf1c48c71a74",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 816000
+    },
+    {
+      "path": "diff/03-crlf.diff",
+      "group": "diff",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 180,
+      "inputSha256": "1bdc6db991359fa9ba54ecfae8fcacd4827fac237d3226cacb4e6d6f41cee54c",
+      "status": "original",
+      "strategyId": "diff",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 180,
+      "outputSha256": "1bdc6db991359fa9ba54ecfae8fcacd4827fac237d3226cacb4e6d6f41cee54c",
+      "normalisedOutputSha256": "1bdc6db991359fa9ba54ecfae8fcacd4827fac237d3226cacb4e6d6f41cee54c",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 1136900
+    },
+    {
+      "path": "diff/04-rename.diff",
+      "group": "diff",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 306,
+      "inputSha256": "dacbeb1b45c91ccf0181bc6837d91d4a436ad9ce91dac184350b67f2fdefb54c",
+      "status": "original",
+      "strategyId": "diff",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 306,
+      "outputSha256": "dacbeb1b45c91ccf0181bc6837d91d4a436ad9ce91dac184350b67f2fdefb54c",
+      "normalisedOutputSha256": "dacbeb1b45c91ccf0181bc6837d91d4a436ad9ce91dac184350b67f2fdefb54c",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 1677400
+    },
+    {
+      "path": "diff/05-binary.diff",
+      "group": "diff",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 360,
+      "inputSha256": "d87fafba38fa69a28b1b935b6d945dba55852a4b3957ba6755e1415e40fe155a",
+      "status": "original",
+      "strategyId": "diff",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 360,
+      "outputSha256": "d87fafba38fa69a28b1b935b6d945dba55852a4b3957ba6755e1415e40fe155a",
+      "normalisedOutputSha256": "d87fafba38fa69a28b1b935b6d945dba55852a4b3957ba6755e1415e40fe155a",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 550000
+    },
+    {
+      "path": "diff/06-new-file.diff",
+      "group": "diff",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 186,
+      "inputSha256": "b7613b799ca4e6148d675f22499d067c201e5fd672ba3aa5ae7c3713a6e71418",
+      "status": "original",
+      "strategyId": "diff",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 186,
+      "outputSha256": "b7613b799ca4e6148d675f22499d067c201e5fd672ba3aa5ae7c3713a6e71418",
+      "normalisedOutputSha256": "b7613b799ca4e6148d675f22499d067c201e5fd672ba3aa5ae7c3713a6e71418",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 332600
+    },
+    {
+      "path": "diff/07-no-context.diff",
+      "group": "diff",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 129,
+      "inputSha256": "eab8cfa227aaf5e58cba5191401be6309f7e41e211544e8ff098e8c0b50d5e53",
+      "status": "original",
+      "strategyId": "diff",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 129,
+      "outputSha256": "eab8cfa227aaf5e58cba5191401be6309f7e41e211544e8ff098e8c0b50d5e53",
+      "normalisedOutputSha256": "eab8cfa227aaf5e58cba5191401be6309f7e41e211544e8ff098e8c0b50d5e53",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 188300
+    },
+    {
+      "path": "diff/08-large.diff",
+      "group": "diff",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 3270,
+      "inputSha256": "89e8ef4adde86758a58999011b7374b4a133fde7eb3001d11a5ea6d30a6d6300",
+      "status": "compressed",
+      "strategyId": "diff",
+      "reversibility": "R",
+      "reason": null,
+      "diagnostics": [],
+      "outputBytes": 2061,
+      "outputSha256": "f6e2dd67e2aa845db529e8cf817ece1337e257c46d738521645f2b78f14503e0",
+      "normalisedOutputSha256": "1a1b473d2babfe4429ad8ddbb5d3839efc8479b45ffbf3b6c7c6a1c9422b763c",
+      "deltaBytes": 1209,
+      "ratio": 0.3697247706422018,
+      "qualityPass": true,
+      "creditedDeltaBytes": 1209,
+      "placeholderOverheadBytes": 170,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "5 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "all hunk headers and every changed line unchanged"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 812700
+    },
+    {
+      "path": "protected/01-prose.txt",
+      "group": "protected",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 448,
+      "inputSha256": "3884ceba4eacc18d5654f47025254bad6889072702397ebf923e6554205b66b5",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 448,
+      "outputSha256": "3884ceba4eacc18d5654f47025254bad6889072702397ebf923e6554205b66b5",
+      "normalisedOutputSha256": "3884ceba4eacc18d5654f47025254bad6889072702397ebf923e6554205b66b5",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 65500
+    },
+    {
+      "path": "protected/02-too-small.txt",
+      "group": "protected",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 3,
+      "inputSha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 3,
+      "outputSha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "normalisedOutputSha256": "dc51b8c96c2d745df3bd5590d990230a482fd247123599548e0632fdbf97fc22",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 34700
+    },
+    {
+      "path": "protected/03-secret-in-log.txt",
+      "group": "protected",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 126,
+      "inputSha256": "d89c2ab2547a1b9a31c6b6e4a0d073953f3a00043ad50789cc9e56b1a803b978",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_SECRET",
+      "diagnostics": [
+        "MCO_COMPRESS_SECRET"
+      ],
+      "outputBytes": 126,
+      "outputSha256": "d89c2ab2547a1b9a31c6b6e4a0d073953f3a00043ad50789cc9e56b1a803b978",
+      "normalisedOutputSha256": "d89c2ab2547a1b9a31c6b6e4a0d073953f3a00043ad50789cc9e56b1a803b978",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 86300
+    },
+    {
+      "path": "protected/04-stacktrace-only.txt",
+      "group": "protected",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 535,
+      "inputSha256": "ee77b032e80c313af433d167676f4c74fbf8951e6ecfe21e2eb77ebb2dfcee58",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 535,
+      "outputSha256": "ee77b032e80c313af433d167676f4c74fbf8951e6ecfe21e2eb77ebb2dfcee58",
+      "normalisedOutputSha256": "ee77b032e80c313af433d167676f4c74fbf8951e6ecfe21e2eb77ebb2dfcee58",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 265800
+    },
+    {
+      "path": "protected/05-commit-ids.txt",
+      "group": "protected",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 528,
+      "inputSha256": "3e5e05ab1ae758dd9854f9086a89ca544530ba98b927f8c6eac92b5400e026d9",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 528,
+      "outputSha256": "3e5e05ab1ae758dd9854f9086a89ca544530ba98b927f8c6eac92b5400e026d9",
+      "normalisedOutputSha256": "3e5e05ab1ae758dd9854f9086a89ca544530ba98b927f8c6eac92b5400e026d9",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 57300
+    },
+    {
+      "path": "protected/06-instructions.txt",
+      "group": "protected",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "inputBytes": 77,
+      "inputSha256": "7a51d8580a3a8d42435d01c059d6954726d383ef7f5473aeb5f7d27c67de2967",
+      "status": "original",
+      "strategyId": null,
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_UNCLASSIFIED",
+      "diagnostics": [
+        "MCO_COMPRESS_UNCLASSIFIED"
+      ],
+      "outputBytes": 77,
+      "outputSha256": "7a51d8580a3a8d42435d01c059d6954726d383ef7f5473aeb5f7d27c67de2967",
+      "normalisedOutputSha256": "7a51d8580a3a8d42435d01c059d6954726d383ef7f5473aeb5f7d27c67de2967",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 35300
+    },
+    {
+      "path": "protected/07-repo-relative-paths.txt",
+      "group": "protected",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 138,
+      "inputSha256": "be82ef4cce1dc5513b91280dcd9a1d851710c57f05cb748148faf915d1c21fbb",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 138,
+      "outputSha256": "be82ef4cce1dc5513b91280dcd9a1d851710c57f05cb748148faf915d1c21fbb",
+      "normalisedOutputSha256": "be82ef4cce1dc5513b91280dcd9a1d851710c57f05cb748148faf915d1c21fbb",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 213900
+    },
+    {
+      "path": "protected/08-call-ids.txt",
+      "group": "protected",
+      "toolHint": "bash",
+      "origin": "mco-authored",
+      "inputBytes": 94,
+      "inputSha256": "0245412e9f508407f0ab73d87037b4c418c84113aefbb7d1fc4780b23609da93",
+      "status": "original",
+      "strategyId": "log",
+      "reversibility": null,
+      "reason": "MCO_COMPRESS_RESULT_ERROR",
+      "diagnostics": [
+        "MCO_COMPRESS_RESULT_ERROR"
+      ],
+      "outputBytes": 94,
+      "outputSha256": "0245412e9f508407f0ab73d87037b4c418c84113aefbb7d1fc4780b23609da93",
+      "normalisedOutputSha256": "0245412e9f508407f0ab73d87037b4c418c84113aefbb7d1fc4780b23609da93",
+      "deltaBytes": 0,
+      "ratio": 0,
+      "qualityPass": true,
+      "creditedDeltaBytes": 0,
+      "placeholderOverheadBytes": 0,
+      "placeholderOverheadTokens": null,
+      "referenceResolved": true,
+      "quality": {
+        "Q1": {
+          "id": "Q1",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "id": "Q2",
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "id": "Q3",
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "tokens": {
+        "input": null,
+        "output": null,
+        "delta": null
+      },
+      "creditedTokenDelta": null,
+      "elapsedNs": 212600
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "taskSuiteVersion": "1.0.0",
+  "generatedBy": "scripts/build-tk14-fixtures.mjs",
+  "fixtureHash": "e3452eef2a094acba2b0c92bed2d6c54f3d8c91aaebe410715df1c3c3562feaa",
+  "originPolicy": {
+    "admitted": [
+      "mco-authored",
+      "headroomlabs-ai/headroom @ <commit>, Apache-2.0, unchanged|adapted"
+    ],
+    "mandatoryOriginLine": true
+  },
+  "secretFixture": "protected/00-secret.txt",
+  "files": [
+    {
+      "path": "search/01-repeated-payload.txt",
+      "group": "search",
+      "toolHint": "grep",
+      "origin": "mco-authored",
+      "bytes": 4143,
+      "sha256": "4fe931f56098ce8807df4797ffbb1506db1d8014bfd12842eb3c0a1bf0a20fe6"
+    },
+    {
+      "path": "search/02-distinct-payload.txt",
+      "group": "search",
+      "toolHint": "grep",
+      "origin": "mco-authored",
+      "bytes": 1724,
+      "sha256": "d9289861ff0ed8031cf1a0f5fc418111976fa2d22484572807f93731557533aa"
+    },
+    {
+      "path": "tabular/01-padded-csv.txt",
+      "group": "tabular-config",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "bytes": 2891,
+      "sha256": "1d2a97841af90b61e8bdbe73fc4d2e399b243945b54db2651d83371fd4d86da0"
+    },
+    {
+      "path": "tabular/02-plain-csv.txt",
+      "group": "tabular-config",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "bytes": 1144,
+      "sha256": "fb76026f0070b3882a19d7006f842e4b755191045dd86488137dffaca8c39b5a"
+    },
+    {
+      "path": "tabular/03-padded-ini.txt",
+      "group": "tabular-config",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "bytes": 1002,
+      "sha256": "54e6afb332ef734cc29d6436ac68f8ef4f9781b22c224a09e5f96d4ab66ee32d"
+    },
+    {
+      "path": "dense/01-repeated-prose.txt",
+      "group": "dense-lines",
+      "toolHint": "read",
+      "origin": "mco-authored",
+      "bytes": 1977,
+      "sha256": "3457021ad2999d8fbc5542ef4f2aa74543e24ffaebc809c6b423c20e27a402e5"
+    },
+    {
+      "path": "protected/00-secret.txt",
+      "group": "protected",
+      "toolHint": "grep",
+      "origin": "mco-authored",
+      "bytes": 2218,
+      "sha256": "06acfb2f92b105abef36ad4f972217b7450351dae87802c19d759376573369a0"
+    },
+    {
+      "path": "protected/tool-call-ids.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored",
+      "bytes": 109,
+      "sha256": "de6615de116aa5c27f27f71179540666231866f21fe2c4960a97730e391c2767"
+    },
+    {
+      "path": "protected/stacktrace.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored",
+      "bytes": 175,
+      "sha256": "6dfffb3d5eb96c3cfdbb5f101423e77907627e5953bb57310b6b309ea2bb5868"
+    },
+    {
+      "path": "protected/test-failure.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored",
+      "bytes": 131,
+      "sha256": "ad8ff04b34655bcc4e0a6b2f349bb103396d490201b5c7fc0781f83b2d3a81da"
+    },
+    {
+      "path": "protected/diff-hunks.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored",
+      "bytes": 121,
+      "sha256": "5a2ab0af08c822a00aea419e5bc77079ff2d35b0cf97d995ae1951ebf8bf809d"
+    },
+    {
+      "path": "protected/paths-file-line.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored",
+      "bytes": 88,
+      "sha256": "73d47550d86b37c42aa87a70c89a882b1bd6391cd461a8f514c7eb14610e8f34"
+    },
+    {
+      "path": "protected/system-developer.txt",
+      "group": "protected",
+      "toolHint": "other",
+      "origin": "mco-authored",
+      "bytes": 83,
+      "sha256": "b58a75d35f64920b5764323e28bb06013010e688237afd299282ae36e40bc0ab"
+    }
+  ]
+}

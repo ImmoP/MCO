@@ -1,0 +1,1850 @@
+{
+  "benchmark": "tk14-task-suite-v1",
+  "taskSuiteVersion": "1.0.0",
+  "fixtureHash": "e3452eef2a094acba2b0c92bed2d6c54f3d8c91aaebe410715df1c3c3562feaa",
+  "harnessVersion": "tk08-bench-tk07-reused",
+  "mcoVersion": "0.0.0",
+  "providerMockVersion": "offline-mock-v1",
+  "evidenceType": "estimated",
+  "h15": {
+    "status": "unverified_no_actual_source",
+    "note": "H-15 is neither verified nor falsified: this benchmark produces no cost figure at all."
+  },
+  "cost": {
+    "reported": false,
+    "note": "No cost, saving or performance statement is made. The figures below are token consumption."
+  },
+  "tokenizer": {
+    "requested": false,
+    "available": false,
+    "id": null,
+    "version": null,
+    "encoding": null,
+    "reason": "no approved local tokenizer requested; installing one is a separate dependency decision",
+    "note": "no token figure is reported; bytes are the only measured metric"
+  },
+  "fixingHarbour": {
+    "requested_model": "mco-offline-mock",
+    "provider": "offline-mock",
+    "routing_tier": "offline-mock",
+    "fallback_index": 0,
+    "cache_ttl": 0,
+    "cache_breakpoint_count": 0,
+    "stream": false
+  },
+  "suggestions": {
+    "n": 10,
+    "seed": 20261110,
+    "task_order_seed": 20261110,
+    "status": "suggestion",
+    "note": "neither value is prescribed by any source; both are marked as suggestions and recorded in the manifest"
+  },
+  "environment": {
+    "node": "v24.18.0",
+    "platform": "win32",
+    "arch": "x64",
+    "gitHead": "d6dc3e668e60c268ac0d23a0c9689dd8bcb3ea4f",
+    "gitDirty": true,
+    "session": "tk14-benchmark-session"
+  },
+  "arms": {
+    "A": {
+      "label": "baseline",
+      "description": "bypass: nothing persisted, no compressor, store empty"
+    },
+    "B": {
+      "label": "compressed",
+      "description": "original persisted before compression, exactly one stored original"
+    },
+    "baselineNoMco": {
+      "label": "baseline-no-mco",
+      "description": "C8 assert only; no arm statistic, no aggregation"
+    }
+  },
+  "aggregation": {
+    "tasks": [
+      {
+        "task": "dense/01-repeated-prose.txt",
+        "group": "dense-lines",
+        "n": 10,
+        "tokenDelta": 1611,
+        "tokenInput": 19540,
+        "tokenOutput": 3430,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 1954,
+            "valueB": 343,
+            "delta": 1611,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "protected/00-secret.txt",
+        "group": "protected",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 21950,
+        "tokenOutput": 21950,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 2195,
+            "valueB": 2195,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "protected/diff-hunks.txt",
+        "group": "protected",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 980,
+        "tokenOutput": 980,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 98,
+            "valueB": 98,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "protected/paths-file-line.txt",
+        "group": "protected",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 650,
+        "tokenOutput": 650,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 65,
+            "valueB": 65,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "protected/stacktrace.txt",
+        "group": "protected",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 1520,
+        "tokenOutput": 1520,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 152,
+            "valueB": 152,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "protected/system-developer.txt",
+        "group": "protected",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 600,
+        "tokenOutput": 600,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 60,
+            "valueB": 60,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "protected/test-failure.txt",
+        "group": "protected",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 1080,
+        "tokenOutput": 1080,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 108,
+            "valueB": 108,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "protected/tool-call-ids.txt",
+        "group": "protected",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 860,
+        "tokenOutput": 860,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 86,
+            "valueB": 86,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "search/01-repeated-payload.txt",
+        "group": "search",
+        "n": 10,
+        "tokenDelta": 1711,
+        "tokenInput": 41200,
+        "tokenOutput": 24090,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 4120,
+            "valueB": 2409,
+            "delta": 1711,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "search/02-distinct-payload.txt",
+        "group": "search",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 17010,
+        "tokenOutput": 17010,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 1701,
+            "valueB": 1701,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "tabular/01-padded-csv.txt",
+        "group": "tabular-config",
+        "n": 10,
+        "tokenDelta": 1262,
+        "tokenInput": 28680,
+        "tokenOutput": 16060,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 2868,
+            "valueB": 1606,
+            "delta": 1262,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "tabular/02-plain-csv.txt",
+        "group": "tabular-config",
+        "n": 10,
+        "tokenDelta": 0,
+        "tokenInput": 11210,
+        "tokenOutput": 11210,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 1121,
+            "valueB": 1121,
+            "delta": 0,
+            "qualityPass": true
+          }
+        ]
+      },
+      {
+        "task": "tabular/03-padded-ini.txt",
+        "group": "tabular-config",
+        "n": 10,
+        "tokenDelta": 389,
+        "tokenInput": 9790,
+        "tokenOutput": 5900,
+        "passRate": 1,
+        "pairs": [
+          {
+            "iteration": 1,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 2,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 3,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 4,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 5,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 6,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 7,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 8,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 9,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          },
+          {
+            "iteration": 10,
+            "valueA": 979,
+            "valueB": 590,
+            "delta": 389,
+            "qualityPass": true
+          }
+        ]
+      }
+    ],
+    "metric": "bytes",
+    "tokenDeltaTotal": 4973,
+    "tokenInputTotal": 155070,
+    "tokenOutputTotal": 105340,
+    "tokenReductionRatio": 0.3206938801831431,
+    "qualityPassRate": 1,
+    "regressingTasks": 0,
+    "regressingTaskNames": [],
+    "signRule": {
+      "reportable": true,
+      "reason": "no task has a negative median difference and the quality half passes to 100 %"
+    },
+    "evidenceType": "estimated"
+  },
+  "taskBreakdown": [
+    {
+      "task": "dense/01-repeated-prose.txt",
+      "group": "dense-lines",
+      "strategyId": "text-lines",
+      "status": "compressed",
+      "reversibility": "R",
+      "iterations": 10,
+      "inputBytes": 1954,
+      "armABytes": 1954,
+      "armBBytes": 343,
+      "deltaBytes": 1611,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "33 line(s) accounted for; 1 condensed region(s), all marked"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 1611
+    },
+    {
+      "task": "protected/00-secret.txt",
+      "group": "protected",
+      "strategyId": null,
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 2195,
+      "armABytes": 2195,
+      "armBBytes": 2195,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "protected/diff-hunks.txt",
+      "group": "protected",
+      "strategyId": "diff",
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 98,
+      "armABytes": 98,
+      "armBBytes": 98,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "protected/paths-file-line.txt",
+      "group": "protected",
+      "strategyId": "search",
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 65,
+      "armABytes": 65,
+      "armBBytes": 65,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "protected/stacktrace.txt",
+      "group": "protected",
+      "strategyId": null,
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 152,
+      "armABytes": 152,
+      "armBBytes": 152,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "protected/system-developer.txt",
+      "group": "protected",
+      "strategyId": null,
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 60,
+      "armABytes": 60,
+      "armBBytes": 60,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "protected/test-failure.txt",
+      "group": "protected",
+      "strategyId": null,
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 108,
+      "armABytes": 108,
+      "armBBytes": 108,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "protected/tool-call-ids.txt",
+      "group": "protected",
+      "strategyId": null,
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 86,
+      "armABytes": 86,
+      "armBBytes": 86,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "search/01-repeated-payload.txt",
+      "group": "search",
+      "strategyId": "search",
+      "status": "compressed",
+      "reversibility": "R",
+      "iterations": 10,
+      "inputBytes": 4120,
+      "armABytes": 4120,
+      "armBBytes": 2409,
+      "deltaBytes": 1711,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "60 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "60 hit(s), count unchanged, every path and line number exact"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 1711
+    },
+    {
+      "task": "search/02-distinct-payload.txt",
+      "group": "search",
+      "strategyId": "search",
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 1701,
+      "armABytes": 1701,
+      "armBBytes": 1701,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "tabular/01-padded-csv.txt",
+      "group": "tabular-config",
+      "strategyId": "tabular-config",
+      "status": "compressed",
+      "reversibility": "R",
+      "iterations": 10,
+      "inputBytes": 2868,
+      "armABytes": 2868,
+      "armBBytes": 1606,
+      "deltaBytes": 1262,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "3 key(s) present, order preserved"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 1262
+    },
+    {
+      "task": "tabular/02-plain-csv.txt",
+      "group": "tabular-config",
+      "strategyId": "tabular-config",
+      "status": "original",
+      "reversibility": null,
+      "iterations": 10,
+      "inputBytes": 1121,
+      "armABytes": 1121,
+      "armBBytes": 1121,
+      "deltaBytes": 0,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "bypass: the original is the answer"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "bypass returns the original byte-for-byte"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 0
+    },
+    {
+      "task": "tabular/03-padded-ini.txt",
+      "group": "tabular-config",
+      "strategyId": "tabular-config",
+      "status": "compressed",
+      "reversibility": "R",
+      "iterations": 10,
+      "inputBytes": 979,
+      "armABytes": 979,
+      "armBBytes": 590,
+      "deltaBytes": 389,
+      "gates": {
+        "Q1": {
+          "pass": true,
+          "code": null,
+          "note": "0 protected line(s) of the persisted original retained"
+        },
+        "Q2": {
+          "pass": true,
+          "code": null,
+          "note": "reference resolves to the persisted original"
+        },
+        "Q3": {
+          "pass": true,
+          "code": null,
+          "note": "26 key(s) present, order preserved"
+        }
+      },
+      "passRate": 1,
+      "deltaMedian": 389
+    }
+  ],
+  "compressorBreakdown": [
+    {
+      "strategyId": "search",
+      "group": "search",
+      "reversibility": "R",
+      "compressedTasks": 1,
+      "compressedRuns": 10,
+      "armABytes": 4120,
+      "armBBytes": 2409,
+      "deltaBytes": 1711,
+      "reductionRatio": 0.4152912621359223,
+      "gates": {
+        "Q1": true,
+        "Q2": true,
+        "Q3": true
+      }
+    },
+    {
+      "strategyId": "tabular-config",
+      "group": "tabular-config",
+      "reversibility": "R",
+      "compressedTasks": 2,
+      "compressedRuns": 20,
+      "armABytes": 3847,
+      "armBBytes": 2196,
+      "deltaBytes": 1651,
+      "reductionRatio": 0.4291655835716142,
+      "gates": {
+        "Q1": true,
+        "Q2": true,
+        "Q3": true
+      }
+    },
+    {
+      "strategyId": "text-lines",
+      "group": "dense-lines",
+      "reversibility": "R",
+      "compressedTasks": 1,
+      "compressedRuns": 10,
+      "armABytes": 1954,
+      "armBBytes": 343,
+      "deltaBytes": 1611,
+      "reductionRatio": 0.8244626407369499,
+      "gates": {
+        "Q1": true,
+        "Q2": true,
+        "Q3": true
+      }
+    },
+    {
+      "strategyId": "diff",
+      "group": "protected",
+      "reversibility": null,
+      "compressedTasks": 0,
+      "compressedRuns": 0,
+      "armABytes": null,
+      "armBBytes": null,
+      "deltaBytes": null,
+      "reductionRatio": null,
+      "gates": {
+        "Q1": true,
+        "Q2": true,
+        "Q3": true
+      }
+    }
+  ],
+  "weighting": {
+    "scheme": "byte-weighted over the arm-A input bytes of every task",
+    "rule": "the weighted reduction ratio is a ratio of sums, so a task contributes in proportion to its absolute input size",
+    "totalInputBytes": 15507,
+    "tasks": [
+      {
+        "task": "dense/01-repeated-prose.txt",
+        "group": "dense-lines",
+        "inputBytes": 1954,
+        "weight": 0.12600760946669246
+      },
+      {
+        "task": "protected/00-secret.txt",
+        "group": "protected",
+        "inputBytes": 2195,
+        "weight": 0.141548977880957
+      },
+      {
+        "task": "protected/diff-hunks.txt",
+        "group": "protected",
+        "inputBytes": 98,
+        "weight": 0.0063197265750951186
+      },
+      {
+        "task": "protected/paths-file-line.txt",
+        "group": "protected",
+        "inputBytes": 65,
+        "weight": 0.004191655381440639
+      },
+      {
+        "task": "protected/stacktrace.txt",
+        "group": "protected",
+        "inputBytes": 152,
+        "weight": 0.009802024891984265
+      },
+      {
+        "task": "protected/system-developer.txt",
+        "group": "protected",
+        "inputBytes": 60,
+        "weight": 0.003869220352099052
+      },
+      {
+        "task": "protected/test-failure.txt",
+        "group": "protected",
+        "inputBytes": 108,
+        "weight": 0.006964596633778294
+      },
+      {
+        "task": "protected/tool-call-ids.txt",
+        "group": "protected",
+        "inputBytes": 86,
+        "weight": 0.005545882504675308
+      },
+      {
+        "task": "search/01-repeated-payload.txt",
+        "group": "search",
+        "inputBytes": 4120,
+        "weight": 0.2656864641774682
+      },
+      {
+        "task": "search/02-distinct-payload.txt",
+        "group": "search",
+        "inputBytes": 1701,
+        "weight": 0.10969239698200813
+      },
+      {
+        "task": "tabular/01-padded-csv.txt",
+        "group": "tabular-config",
+        "inputBytes": 2868,
+        "weight": 0.1849487328303347
+      },
+      {
+        "task": "tabular/02-plain-csv.txt",
+        "group": "tabular-config",
+        "inputBytes": 1121,
+        "weight": 0.07228993357838395
+      },
+      {
+        "task": "tabular/03-padded-ini.txt",
+        "group": "tabular-config",
+        "inputBytes": 979,
+        "weight": 0.06313277874508287
+      }
+    ]
+  },
+  "admissibility": [
+    {
+      "strategyId": "search",
+      "group": "search",
+      "compressibleTasks": 1,
+      "compressedRuns": 10,
+      "qualityFailedRuns": 0,
+      "deltaTotal": 17110,
+      "reductionRatio": 0.4152912621359223,
+      "decision": "admitted",
+      "reason": "every hard gate of this compressor passed and the reduction is demonstrable"
+    },
+    {
+      "strategyId": "tabular-config",
+      "group": "tabular-config",
+      "compressibleTasks": 2,
+      "compressedRuns": 20,
+      "qualityFailedRuns": 0,
+      "deltaTotal": 16510,
+      "reductionRatio": 0.4291655835716142,
+      "decision": "admitted",
+      "reason": "every hard gate of this compressor passed and the reduction is demonstrable"
+    },
+    {
+      "strategyId": "text-lines",
+      "group": "dense-lines",
+      "compressibleTasks": 1,
+      "compressedRuns": 10,
+      "qualityFailedRuns": 0,
+      "deltaTotal": 16110,
+      "reductionRatio": 0.8244626407369499,
+      "decision": "admitted",
+      "reason": "every hard gate of this compressor passed and the reduction is demonstrable"
+    },
+    {
+      "strategyId": "diff",
+      "group": "protected",
+      "compressibleTasks": 0,
+      "compressedRuns": 0,
+      "qualityFailedRuns": 0,
+      "deltaTotal": 0,
+      "reductionRatio": null,
+      "decision": "not_admitted",
+      "reason": "no run was compressed by this compressor: the reduction is not demonstrable"
+    }
+  ],
+  "errorSummary": {
+    "invalidRuns": 0,
+    "productQualityFailures": 0,
+    "securityCritical": 0,
+    "invalidRunRatio": 0,
+    "armAborted": false,
+    "details": []
+  },
+  "c8Asserts": [
+    {
+      "task": "search/01-repeated-payload.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "a638a0d926c361f0813424e5f152976ecbdde480c1816fb20deddc31b3b31f44",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "search/02-distinct-payload.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "b69ac01a2302de912f982fa6ab8159da79dbd954ca7f38d45123b446b8edc5db",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "tabular/01-padded-csv.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "8a8c5d39bbdcfe77e40393e89a1fbac5826209c0f168760984efe7e10e62a653",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "tabular/02-plain-csv.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "bcff1869fa42f3fb54d6d073486cea3fb3b902d83a6cf4b998ad871b5497c9ee",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "tabular/03-padded-ini.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "ca75a9e949b2220e88d596577ad2372e8d84ac39bced5ebc15a2e0834fac05fb",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "dense/01-repeated-prose.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "42befbdce265d17ae8c9d308c18fa7ed658ac8baf9c95ff61a9862ccc6549c41",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "protected/00-secret.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "3bb7533fb0c4d9e607359b03447527cc5b145292de8cebbed4be6b82228878ba",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "protected/tool-call-ids.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "9434bf09f8721d9a76682bec2a653b027878ad000010bbb177780e2d4565edfc",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "protected/stacktrace.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "0a938ee6cdab314b649005b470007cdbdc955ba04d89b0eacc79e2e2c9b7d4bb",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "protected/test-failure.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "8602c7973e67b762c865dbedeceb0af139f1b04098ad4993cf5bee340ed2fb96",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "protected/diff-hunks.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "00244d4087070d943716dd7492fb80187fbb304c8301156da5d0722bbca58bd1",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "protected/paths-file-line.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "2eb83b4e3614c3b40b0e7e8c47d424cf96d6995e74b306f9803bb0720d8016e7",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    },
+    {
+      "task": "protected/system-developer.txt",
+      "label": "baseline-no-mco",
+      "byteIdentical": true,
+      "sha256": "bb02d3f09bcc4bbe14bdc540ca0025e33bef91a58878d50a22daa1351c6ed835",
+      "isMeasurementArm": false,
+      "note": "C8 assert only: no arm statistic, no token aggregation"
+    }
+  ]
+}

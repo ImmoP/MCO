@@ -1,0 +1,549 @@
+{
+ "corpus": {
+  "sessions": 215,
+  "calls": 37236,
+  "costUsd": 13.1206,
+  "sessions19": 92,
+  "calls19": 14201,
+  "costedSessions": 213,
+  "costedCalls": 37233,
+  "costedCostUsd": 13.1206,
+  "schemaBytes": 21557,
+  "schemaTokens": 6039,
+  "bytesPerToken": 3.57,
+  "schemaTokenCalls": 184471183,
+  "schemaCostUsd": 0.1665,
+  "schemaPctOfCostedCost": 1.27,
+  "schemaPctOfCostedTokens": 2.9
+ },
+ "toolTable": [
+  {
+   "tool": "read",
+   "bytes": 1806,
+   "tokens": 506,
+   "sessions": 189,
+   "calls": 9365,
+   "repos": 14,
+   "s19": 78,
+   "calls19": 2800
+  },
+  {
+   "tool": "bash",
+   "bytes": 3821,
+   "tokens": 1070,
+   "sessions": 185,
+   "calls": 23214,
+   "repos": 14,
+   "s19": 80,
+   "calls19": 11299
+  },
+  {
+   "tool": "edit",
+   "bytes": 2177,
+   "tokens": 610,
+   "sessions": 156,
+   "calls": 6428,
+   "repos": 13,
+   "s19": 54,
+   "calls19": 1711
+  },
+  {
+   "tool": "write",
+   "bytes": 427,
+   "tokens": 120,
+   "sessions": 144,
+   "calls": 1197,
+   "repos": 14,
+   "s19": 55,
+   "calls19": 339
+  },
+  {
+   "tool": "todo",
+   "bytes": 2164,
+   "tokens": 606,
+   "sessions": 142,
+   "calls": 1907,
+   "repos": 13,
+   "s19": 41,
+   "calls19": 391
+  },
+  {
+   "tool": "grep",
+   "bytes": 803,
+   "tokens": 225,
+   "sessions": 84,
+   "calls": 904,
+   "repos": 9,
+   "s19": 28,
+   "calls19": 354
+  },
+  {
+   "tool": "eval",
+   "bytes": 3684,
+   "tokens": 1032,
+   "sessions": 78,
+   "calls": 587,
+   "repos": 10,
+   "s19": 26,
+   "calls19": 199
+  },
+  {
+   "tool": "wait",
+   "bytes": 1306,
+   "tokens": 366,
+   "sessions": 78,
+   "calls": 496,
+   "repos": 10,
+   "s19": 24,
+   "calls19": 166
+  },
+  {
+   "tool": "find",
+   "bytes": 1079,
+   "tokens": 302,
+   "sessions": 45,
+   "calls": 108,
+   "repos": 5,
+   "s19": 20,
+   "calls19": 50
+  },
+  {
+   "tool": "task",
+   "bytes": 2697,
+   "tokens": 756,
+   "sessions": 44,
+   "calls": 98,
+   "repos": 9,
+   "s19": 13,
+   "calls19": 17
+  },
+  {
+   "tool": "glob",
+   "bytes": 521,
+   "tokens": 146,
+   "sessions": 43,
+   "calls": 86,
+   "repos": 9,
+   "s19": 16,
+   "calls19": 23
+  },
+  {
+   "tool": "web_search",
+   "bytes": 638,
+   "tokens": 179,
+   "sessions": 12,
+   "calls": 37,
+   "repos": 6,
+   "s19": 8,
+   "calls19": 17
+  }
+ ],
+ "perToolHoldout": {
+  "eval": {
+   "tool": "eval",
+   "tokens": 1032,
+   "trainSeen": 7,
+   "missedRepos": 2,
+   "testSessions": 13,
+   "missedTestSessions": 4,
+   "missedTestCalls": 42
+  },
+  "glob": {
+   "tool": "glob",
+   "tokens": 146,
+   "trainSeen": 6,
+   "missedRepos": 3,
+   "testSessions": 15,
+   "missedTestSessions": 1,
+   "missedTestCalls": 1
+  },
+  "grep": {
+   "tool": "grep",
+   "tokens": 225,
+   "trainSeen": 5,
+   "missedRepos": 4,
+   "testSessions": 17,
+   "missedTestSessions": 2,
+   "missedTestCalls": 3
+  },
+  "find": {
+   "tool": "find",
+   "tokens": 302,
+   "trainSeen": 3,
+   "missedRepos": 6,
+   "testSessions": 28,
+   "missedTestSessions": 1,
+   "missedTestCalls": 1
+  },
+  "task": {
+   "tool": "task",
+   "tokens": 756,
+   "trainSeen": 7,
+   "missedRepos": 2,
+   "testSessions": 9,
+   "missedTestSessions": 0,
+   "missedTestCalls": 0
+  },
+  "wait": {
+   "tool": "wait",
+   "tokens": 366,
+   "trainSeen": 6,
+   "missedRepos": 3,
+   "testSessions": 18,
+   "missedTestSessions": 2,
+   "missedTestCalls": 10
+  },
+  "todo": {
+   "tool": "todo",
+   "tokens": 606,
+   "trainSeen": 7,
+   "missedRepos": 2,
+   "testSessions": 13,
+   "missedTestSessions": 1,
+   "missedTestCalls": 4
+  },
+  "web_search": {
+   "tool": "web_search",
+   "tokens": 179,
+   "trainSeen": 4,
+   "missedRepos": 5,
+   "testSessions": 42,
+   "missedTestSessions": 1,
+   "missedTestCalls": 2
+  }
+ },
+ "repoHoldoutAll": [
+  {
+   "repo": "--study-repo-d--",
+   "train": 3,
+   "test": 2,
+   "candidates": [
+    "eval",
+    "glob",
+    "grep",
+    "find",
+    "task",
+    "wait",
+    "todo",
+    "web_search"
+   ],
+   "removedTokens": 3612,
+   "testCalls": 2,
+   "hitSessions": 0,
+   "hitCalls": 0,
+   "hits": {},
+   "riskPct": 0,
+   "savedTokens": 7224,
+   "savedUsd": 0,
+   "savedPctOfSchema": 59.8
+  },
+  {
+   "repo": "-study-repo-j",
+   "train": 15,
+   "test": 11,
+   "candidates": [
+    "eval",
+    "glob",
+    "grep",
+    "find",
+    "wait",
+    "todo",
+    "web_search"
+   ],
+   "removedTokens": 2856,
+   "testCalls": 1353,
+   "hitSessions": 6,
+   "hitCalls": 59,
+   "hits": {
+    "eval": 4,
+    "grep": 1,
+    "wait": 2,
+    "todo": 1,
+    "glob": 1
+   },
+   "riskPct": 54.5,
+   "savedTokens": 3864168,
+   "savedUsd": 0.0234,
+   "savedPctOfSchema": 47.3
+  },
+  {
+   "repo": "-study-repo-b",
+   "train": 6,
+   "test": 5,
+   "candidates": [
+    "find",
+    "wait"
+   ],
+   "removedTokens": 668,
+   "testCalls": 500,
+   "hitSessions": 0,
+   "hitCalls": 0,
+   "hits": {},
+   "riskPct": 0,
+   "savedTokens": 334000,
+   "savedUsd": 0,
+   "savedPctOfSchema": 11.1
+  },
+  {
+   "repo": "-study-repo-a",
+   "train": 8,
+   "test": 6,
+   "candidates": [
+    "find"
+   ],
+   "removedTokens": 302,
+   "testCalls": 1600,
+   "hitSessions": 0,
+   "hitCalls": 0,
+   "hits": {},
+   "riskPct": 0,
+   "savedTokens": 483200,
+   "savedUsd": 0.0021,
+   "savedPctOfSchema": 5
+  },
+  {
+   "repo": "--study-mco-3--",
+   "train": 30,
+   "test": 20,
+   "candidates": [
+    "web_search"
+   ],
+   "removedTokens": 179,
+   "testCalls": 5450,
+   "hitSessions": 0,
+   "hitCalls": 0,
+   "hits": {},
+   "riskPct": 0,
+   "savedTokens": 975550,
+   "savedUsd": 0,
+   "savedPctOfSchema": 3
+  },
+  {
+   "repo": "--study-mco-1--",
+   "train": 45,
+   "test": 30,
+   "candidates": [],
+   "removedTokens": 0,
+   "testCalls": 6453,
+   "hitSessions": 0,
+   "hitCalls": 0,
+   "hits": {},
+   "riskPct": 0,
+   "savedTokens": 0,
+   "savedUsd": 0,
+   "savedPctOfSchema": 0
+  },
+  {
+   "repo": "--study-mco-2--",
+   "train": 9,
+   "test": 7,
+   "candidates": [
+    "task",
+    "web_search"
+   ],
+   "removedTokens": 935,
+   "testCalls": 588,
+   "hitSessions": 1,
+   "hitCalls": 2,
+   "hits": {
+    "web_search": 1
+   },
+   "riskPct": 14.3,
+   "savedTokens": 549780,
+   "savedUsd": 0,
+   "savedPctOfSchema": 15.5
+  },
+  {
+   "repo": "--study-repo-c--",
+   "train": 3,
+   "test": 2,
+   "candidates": [
+    "grep",
+    "find"
+   ],
+   "removedTokens": 527,
+   "testCalls": 151,
+   "hitSessions": 1,
+   "hitCalls": 2,
+   "hits": {
+    "grep": 1,
+    "find": 1
+   },
+   "riskPct": 50,
+   "savedTokens": 79577,
+   "savedUsd": 0.0007,
+   "savedPctOfSchema": 8.7
+  },
+  {
+   "repo": "-study-repo-e",
+   "train": 3,
+   "test": 1,
+   "candidates": [
+    "glob",
+    "grep",
+    "find",
+    "web_search"
+   ],
+   "removedTokens": 852,
+   "testCalls": 247,
+   "hitSessions": 0,
+   "hitCalls": 0,
+   "hits": {},
+   "riskPct": 0,
+   "savedTokens": 210444,
+   "savedUsd": 0.0008,
+   "savedPctOfSchema": 14.1
+  }
+ ],
+ "repoHoldout19": [
+  {
+   "repo": "--study-mco-1--",
+   "train": 26,
+   "test": 18,
+   "candidates": [],
+   "removedTokens": 0,
+   "testCalls": 3536,
+   "hitSessions": 0,
+   "hitCalls": 0,
+   "hits": {},
+   "riskPct": 0,
+   "savedTokens": 0,
+   "savedUsd": 0,
+   "savedPctOfSchema": 0
+  },
+  {
+   "repo": "-study-repo-j",
+   "train": 13,
+   "test": 10,
+   "candidates": [
+    "glob",
+    "find",
+    "todo",
+    "web_search"
+   ],
+   "removedTokens": 1233,
+   "testCalls": 1127,
+   "hitSessions": 2,
+   "hitCalls": 5,
+   "hits": {
+    "todo": 1,
+    "glob": 1
+   },
+   "riskPct": 20,
+   "savedTokens": 1389591,
+   "savedUsd": 0.0084,
+   "savedPctOfSchema": 20.4
+  },
+  {
+   "repo": "--study-mco-2--",
+   "train": 9,
+   "test": 7,
+   "candidates": [
+    "task",
+    "web_search"
+   ],
+   "removedTokens": 935,
+   "testCalls": 588,
+   "hitSessions": 1,
+   "hitCalls": 2,
+   "hits": {
+    "web_search": 1
+   },
+   "riskPct": 14.3,
+   "savedTokens": 549780,
+   "savedUsd": 0,
+   "savedPctOfSchema": 15.5
+  },
+  {
+   "repo": "--study-repo-c--",
+   "train": 3,
+   "test": 2,
+   "candidates": [
+    "grep",
+    "find"
+   ],
+   "removedTokens": 527,
+   "testCalls": 151,
+   "hitSessions": 1,
+   "hitCalls": 2,
+   "hits": {
+    "grep": 1,
+    "find": 1
+   },
+   "riskPct": 50,
+   "savedTokens": 79577,
+   "savedUsd": 0.0007,
+   "savedPctOfSchema": 8.7
+  },
+  {
+   "repo": "-study-repo-e",
+   "train": 3,
+   "test": 1,
+   "candidates": [
+    "glob",
+    "grep",
+    "find",
+    "web_search"
+   ],
+   "removedTokens": 852,
+   "testCalls": 247,
+   "hitSessions": 0,
+   "hitCalls": 0,
+   "hits": {},
+   "riskPct": 0,
+   "savedTokens": 210444,
+   "savedUsd": 0.0008,
+   "savedPctOfSchema": 14.1
+  }
+ ],
+ "scenarios": [
+  {
+   "label": "never used anywhere (none)",
+   "removedTokensPerCall": 0,
+   "calls": 37233,
+   "tokensRemoved": 0,
+   "pctOfPromptTokens": 0,
+   "usd": 0
+  },
+  {
+   "label": "prune eval only",
+   "removedTokensPerCall": 1032,
+   "calls": 37233,
+   "tokensRemoved": 38424456,
+   "pctOfPromptTokens": 0.6,
+   "usd": 0.0353
+  },
+  {
+   "label": "prune task+web_search",
+   "removedTokensPerCall": 934,
+   "calls": 37233,
+   "tokensRemoved": 34775622,
+   "pctOfPromptTokens": 0.55,
+   "usd": 0.032
+  },
+  {
+   "label": "prune eval+task+find+web_search",
+   "removedTokensPerCall": 2269,
+   "calls": 37233,
+   "tokensRemoved": 84481677,
+   "pctOfPromptTokens": 1.33,
+   "usd": 0.0777
+  },
+  {
+   "label": "minimal 6-tool palette (read,bash,edit,write,grep,glob)",
+   "removedTokensPerCall": 3241,
+   "calls": 37233,
+   "tokensRemoved": 120672153,
+   "pctOfPromptTokens": 1.9,
+   "usd": 0.1109
+  },
+  {
+   "label": "absolute ceiling: work surface only",
+   "removedTokensPerCall": 3733,
+   "calls": 37233,
+   "tokensRemoved": 138990789,
+   "pctOfPromptTokens": 2.19,
+   "usd": 0.1278
+  }
+ ]
+}

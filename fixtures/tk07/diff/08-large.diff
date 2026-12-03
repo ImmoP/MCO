@@ -1,0 +1,130 @@
+diff --git a/src/module-0.js b/src/module-0.js
+index 0000000..1110111 100644
+--- a/src/module-0.js
++++ b/src/module-0.js
+@@ -10,20 +10,21 @@ function run0() {
+ context 0 in module 0
+ context 1 in module 0
+ context 2 in module 0
+ context 3 in module 0
+ context 4 in module 0
+ context 5 in module 0
+ context 6 in module 0
+ context 7 in module 0
+ context 8 in module 0
+-const value0 = oldCall(input);
++const value0 = newCall(input, opts);
+ context 9 in module 0
+ context 10 in module 0
+ context 11 in module 0
+ context 12 in module 0
+ context 13 in module 0
+ context 14 in module 0
+ context 15 in module 0
+ context 16 in module 0
+ context 17 in module 0
+ }
+diff --git a/src/module-1.js b/src/module-1.js
+index 0001000..1111111 100644
+--- a/src/module-1.js
++++ b/src/module-1.js
+@@ -11,20 +11,21 @@ function run1() {
+ context 0 in module 1
+ context 1 in module 1
+ context 2 in module 1
+ context 3 in module 1
+ context 4 in module 1
+ context 5 in module 1
+ context 6 in module 1
+ context 7 in module 1
+ context 8 in module 1
+-const value1 = oldCall(input);
++const value1 = newCall(input, opts);
+ context 9 in module 1
+ context 10 in module 1
+ context 11 in module 1
+ context 12 in module 1
+ context 13 in module 1
+ context 14 in module 1
+ context 15 in module 1
+ context 16 in module 1
+ context 17 in module 1
+ }
+diff --git a/src/module-2.js b/src/module-2.js
+index 0002000..1112111 100644
+--- a/src/module-2.js
++++ b/src/module-2.js
+@@ -12,20 +12,21 @@ function run2() {
+ context 0 in module 2
+ context 1 in module 2
+ context 2 in module 2
+ context 3 in module 2
+ context 4 in module 2
+ context 5 in module 2
+ context 6 in module 2
+ context 7 in module 2
+ context 8 in module 2
+-const value2 = oldCall(input);
++const value2 = newCall(input, opts);
+ context 9 in module 2
+ context 10 in module 2
+ context 11 in module 2
+ context 12 in module 2
+ context 13 in module 2
+ context 14 in module 2
+ context 15 in module 2
+ context 16 in module 2
+ context 17 in module 2
+ }
+diff --git a/src/module-3.js b/src/module-3.js
+index 0003000..1113111 100644
+--- a/src/module-3.js
++++ b/src/module-3.js
+@@ -13,20 +13,21 @@ function run3() {
+ context 0 in module 3
+ context 1 in module 3
+ context 2 in module 3
+ context 3 in module 3
+ context 4 in module 3
+ context 5 in module 3
+ context 6 in module 3
+ context 7 in module 3
+ context 8 in module 3
+-const value3 = oldCall(input);
++const value3 = newCall(input, opts);
+ context 9 in module 3
+ context 10 in module 3
+ context 11 in module 3
+ context 12 in module 3
+ context 13 in module 3
+ context 14 in module 3
+ context 15 in module 3
+ context 16 in module 3
+ context 17 in module 3
+ }
+diff --git a/src/module-4.js b/src/module-4.js
+index 0004000..1114111 100644
+--- a/src/module-4.js
++++ b/src/module-4.js
+@@ -14,20 +14,21 @@ function run4() {
+ context 0 in module 4
+ context 1 in module 4
+ context 2 in module 4
+ context 3 in module 4
+ context 4 in module 4
+ context 5 in module 4
+ context 6 in module 4
+ context 7 in module 4
+ context 8 in module 4
+-const value4 = oldCall(input);
++const value4 = newCall(input, opts);
+ context 9 in module 4
+ context 10 in module 4
+ context 11 in module 4
+ context 12 in module 4
+ context 13 in module 4
+ context 14 in module 4
+ context 15 in module 4
+ context 16 in module 4
+ context 17 in module 4
+ }

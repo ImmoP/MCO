@@ -1,0 +1,28 @@
+# origin: mco-authored
+[server]
+timeout-0        =   0                 
+timeout-1        =   30                
+timeout-2        =   60                
+timeout-3        =   90                
+timeout-4        =   120               
+timeout-5        =   150               
+timeout-6        =   180               
+timeout-7        =   210               
+timeout-8        =   240               
+timeout-9        =   270               
+timeout-10       =   300               
+timeout-11       =   330               
+
+[client]
+retry-0          =   0                 
+retry-1          =   1                 
+retry-2          =   2                 
+retry-3          =   3                 
+retry-4          =   4                 
+retry-5          =   5                 
+retry-6          =   6                 
+retry-7          =   7                 
+retry-8          =   8                 
+retry-9          =   9                 
+retry-10         =   10                
+retry-11         =   11                

@@ -1,0 +1,13 @@
+diff --git a/win.txt b/win.txt
+index 1111111..2222222 100644
+--- a/win.txt
++++ b/win.txt
+@@ -1,8 +1,8 @@
+ alpha
+ beta
+ gamma
+-old line
++new line
+ delta
+ epsilon
+ zeta

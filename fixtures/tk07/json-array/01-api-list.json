@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1000,
+    "login": "user-0",
+    "active": false,
+    "score": 0,
+    "role": "maintainer",
+    "createdAt": "2026-11-10T18:45:39Z"
+  },
+  {
+    "id": 1001,
+    "login": "user-1",
+    "active": true,
+    "score": 1.25,
+    "role": "contributor",
+    "createdAt": "2026-11-10T18:45:39Z"
+  },
+  {
+    "id": 1002,
+    "login": "user-2",
+    "active": true,
+    "score": 2.5,
+    "role": "maintainer",
+    "createdAt": "2026-11-10T18:45:39Z"
+  },
+  {
+    "id": 1003,
+    "login": "user-3",
+    "active": false,
+    "score": 3.75,
+    "role": "contributor",
+    "createdAt": "2026-11-10T18:45:39Z"
+  },
+  {
+    "id": 1004,
+    "login": "user-4",
+    "active": true,
+    "score": 5,
+    "role": "maintainer",
+    "createdAt": "2026-11-10T18:45:39Z"
+  },
+  {
+    "id": 1005,
+    "login": "user-5",
+    "active": true,
+    "score": 6.25,
+    "role": "contributor",
+    "createdAt": "2026-11-10T18:45:39Z"
+  },
+  {
+    "id": 1006,
+    "login": "user-6",
+    "active": false,
+    "score": 7.5,
+    "role": "maintainer",
+    "createdAt": "2026-11-10T18:45:39Z"
+  },
+  {
+    "id": 1007,
+    "login": "user-7",
+    "active": true,
+    "score": 8.75,
+    "role": "contributor",
+    "createdAt": "2026-11-10T18:45:39Z"
+  }
+]

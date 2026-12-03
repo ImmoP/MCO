@@ -1,0 +1,10 @@
+[mco-log-summary:v1 lines=59 kept=7 omitted=52]
+[mco-ref:650e2765bc976ca87e22389e5f9ee99e162ddc54e757d3c9d6b8b536e77de6ed:tool-result:988:fixture-session:ec27dcc0331cb7886192c55385bd667ebbbd2db3b73cc674dd5c65f616f265c7]
+[mco-omitted: 52 lines: build-progress+blank]
+CompressorTest > diffHunksSurvive FAILED
+    java.lang.AssertionError: hunk header changed
+        at org.junit.Assert.fail(Assert.java:89)
+
+24 actionable tasks: 24 executed
+
+BUILD FAILED in 5s

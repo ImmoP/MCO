@@ -1,0 +1,11 @@
+[mco-log-summary:v1 lines=20 kept=8 omitted=12]
+[mco-ref:bcd9009512ff16eeddd8729b9f26bd9bfd6275eb7c56c385a83aba043ae600df:tool-result:890:fixture-session:e382b397a091b0800a82b1aee78b26d9d29bc4e52a9e418b9553729f185948f3]
+  Determining projects to restore...
+[mco-omitted: 12 lines: build-progress+blank]
+/work/mco/src/Compression/Dispatcher.cs(120,17): error CS0246: The type or namespace name 'ICompressor' could not be found (are you missing a using directive or an assembly reference?)
+
+Build FAILED.
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:02.41

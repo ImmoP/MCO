@@ -1,0 +1,7 @@
+diff --git a/a.js b/a.js
+index 1111111..2222222 100644
+--- a/a.js
++++ b/a.js
+@@ -1 +1 @@
+-const answer = 41;
++const answer = 42;

@@ -1,0 +1,6 @@
+PASS src/a.test.js
+  ✓ ok one
+  ✓ ok two
+  ✓ ok three
+FAIL src/deep/nested/b.test.js
+  ✖ broke at src/deep/nested/b.test.js:88:14

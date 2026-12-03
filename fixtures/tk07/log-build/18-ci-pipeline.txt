@@ -1,0 +1,18 @@
+2026-11-11T09:41:00.001Z  ##[section]Starting: npm ci
+2026-11-11T09:41:00.120Z  npm notice New minor version of npm available
+2026-11-11T09:41:00.320Z  added 214 packages in 6s
+2026-11-11T09:41:01.102Z  ✓ step 1/12 finished
+2026-11-11T09:41:02.102Z  ✓ step 2/12 finished
+2026-11-11T09:41:03.102Z  ✓ step 3/12 finished
+2026-11-11T09:41:04.102Z  ✓ step 4/12 finished
+2026-11-11T09:41:05.102Z  ✓ step 5/12 finished
+2026-11-11T09:41:06.102Z  ✓ step 6/12 finished
+2026-11-11T09:41:07.102Z  ✓ step 7/12 finished
+2026-11-11T09:41:08.102Z  ✓ step 8/12 finished
+2026-11-11T09:41:09.102Z  ✓ step 9/12 finished
+2026-11-11T09:41:10.102Z  ✓ step 10/12 finished
+2026-11-11T09:41:11.102Z  ✓ step 11/12 finished
+2026-11-11T09:41:12.102Z  ✓ step 12/12 finished
+2026-11-11T09:41:12.900Z  ##[error]Process completed with exit code 1.
+2026-11-11T09:41:12.901Z  FAIL src/compression.test.mjs
+2026-11-11T09:41:12.902Z  AssertionError: expected 4 to equal 5

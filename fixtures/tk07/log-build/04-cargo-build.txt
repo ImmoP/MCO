@@ -1,0 +1,20 @@
+   Compiling mco-core v0.1.0 (/work/mco/crates/mco-core)
+warning: unused variable: `context`
+  --> crates/mco-core/src/compressor.rs:42:9
+   |
+42 |     let context = load();
+   |         ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_context`
+   |
+   = note: `#[warn(unused_variables)]` on by default
+
+   Compiling mco-cli v0.1.0 (/work/mco/crates/mco-cli)
+error[E0308]: mismatched types
+  --> crates/mco-cli/src/main.rs:88:24
+   |
+88 |     let store: Store = create_store(config);
+   |                        ^^^^^^^^^^^^^^^^^^^^ expected `Store`, found `Result<Store, StoreError>`
+   |
+   = note: expected struct `Store`
+   = note:    found enum `Result<Store, StoreError>`
+
+error: could not compile `mco-cli` (bin "mco") due to 1 previous error

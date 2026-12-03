@@ -1,0 +1,5 @@
+## Rules
+
+- Never print secrets.
+- Always run the tests.
+- Keep paths exact.

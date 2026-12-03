@@ -1,0 +1,15 @@
+diff --git a/assets/logo.png b/assets/logo.png
+index 1111111..2222222 100644
+Binary files a/assets/logo.png and b/assets/logo.png differ
+diff --git a/src/index.js b/src/index.js
+index 3333333..4444444 100644
+--- a/src/index.js
++++ b/src/index.js
+@@ -1,7 +1,7 @@
+ const a = 1;
+ const b = 2;
+ const c = 3;
+-const d = 4;
++const d = 5;
+ const e = 6;
+ const f = 7;

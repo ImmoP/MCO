@@ -1,0 +1,43 @@
+ RUN  v2.1.8 C:/work/mco
+
+ ✓ test/unit/compressor-0.test.mjs (8 tests) 20ms
+ ❯ test/unit/store-0.test.mjs (4 tests | 1 failed) 11ms
+   × restores session-0 through its authority 2ms
+     → expected [mco-ref:…] to resolve, got MCO_STORE_UNKNOWN_REF
+
+ ✓ test/unit/compressor-1.test.mjs (9 tests) 21ms
+ ❯ test/unit/store-1.test.mjs (4 tests | 1 failed) 12ms
+   × restores session-1 through its authority 3ms
+     → expected [mco-ref:…] to resolve, got MCO_STORE_UNKNOWN_REF
+
+ ✓ test/unit/compressor-2.test.mjs (10 tests) 22ms
+ ❯ test/unit/store-2.test.mjs (4 tests | 1 failed) 13ms
+   × restores session-2 through its authority 4ms
+     → expected [mco-ref:…] to resolve, got MCO_STORE_UNKNOWN_REF
+
+ ✓ test/unit/compressor-3.test.mjs (11 tests) 23ms
+ ❯ test/unit/store-3.test.mjs (4 tests | 1 failed) 14ms
+   × restores session-3 through its authority 5ms
+     → expected [mco-ref:…] to resolve, got MCO_STORE_UNKNOWN_REF
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/unit/store-0.test.mjs > restores session-0 through its authority
+AssertionError: expected [mco-ref:…] to resolve, got MCO_STORE_UNKNOWN_REF
+
+- Expected
++ Received
+
+- "session-a"
++ "session-b"
+
+ ❯ test/unit/store-0.test.mjs:142:20
+    140|   const store = createRedactedStore({ mode: 'apply', backend });
+    141|   const ref = await store.put('body', { kind: 'tool-result', sessionId: 'session-a' });
+    142|   const restored = await store.get({ ...ref, sessionId: 'session-b' });
+       |                    ^
+    143|   expect(restored.ok).toBe(false);
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  1 failed | 133 passed (134)
+   Duration  1.42s

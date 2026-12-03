@@ -1,0 +1,9 @@
+# MCO — Manifest Context Optimizer
+
+MCO is a provider-independent context optimisation engine for AI coding
+agents. It compresses tool outputs before they reach an LLM, keeps the
+originals retrievable, and must not measurably degrade task quality.
+
+The MVP covers a deterministic, purely local compression core, two agent
+adapters, a backend-neutral original store, an offline measurement
+substrate, a JSONC configuration and a native CI matrix.

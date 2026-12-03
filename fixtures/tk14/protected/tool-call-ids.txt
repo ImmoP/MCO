@@ -1,0 +1,4 @@
+# origin: mco-authored
+tool_call_id: call_abcdef012345
+tool_use_id: toolu_01ABCDEF
+the call must keep its id

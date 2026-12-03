@@ -1,0 +1,3 @@
+# origin: mco-authored
+src/tool.ts:44:const value = 1;
+src/tool.ts:120:const other = 2;

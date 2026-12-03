@@ -1,0 +1,40 @@
+> Task :compileJava
+> Task :module-1:compileJava
+
+> Task :module-2:compileJava
+
+> Task :module-3:compileJava
+
+> Task :module-4:compileJava
+
+> Task :module-5:compileJava
+
+> Task :module-6:compileJava
+
+> Task :module-7:compileJava
+
+> Task :module-8:compileJava
+
+> Task :module-9:compileJava
+
+> Task :module-10:compileJava
+
+> Task :module-11:compileJava
+
+> Task :module-12:compileJava
+
+> Task :module-13:compileJava
+
+> Task :module-14:compileJava
+
+> Task :test
+
+CompressorTest > jsonArrayRoundTrip FAILED
+    java.lang.AssertionError: expected:<12> but was:<13>
+        at org.junit.Assert.fail(Assert.java:89)
+        at org.junit.Assert.failNotEquals(Assert.java:835)
+        at org.junit.Assert.assertEquals(Assert.java:120)
+
+14 actionable tasks: 13 executed, 1 up-to-date
+
+BUILD FAILED in 3s

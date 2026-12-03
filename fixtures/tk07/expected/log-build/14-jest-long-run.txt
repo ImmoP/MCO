@@ -1,0 +1,54 @@
+[mco-log-summary:v1 lines=123 kept=34 omitted=89]
+[mco-ref:6a57a6a0d97ba67c24398edea31b939329221c33ac7e359f242709a8c3e6d885:tool-result:3922:fixture-session:5b82b07675b073b6dd50b286191b50b65fd6df1975f5ad0fb7acae8f5e4d7193]
+> mco@0.0.0 test
+> node --test
+
+PASS test/unit/module-0.test.mjs
+  module 0
+[mco-omitted: 5 lines: passing-tests]
+  module 1
+[mco-omitted: 5 lines: passing-tests]
+  module 2
+[mco-omitted: 5 lines: passing-tests]
+  module 3
+[mco-omitted: 5 lines: passing-tests]
+  module 4
+[mco-omitted: 5 lines: passing-tests]
+  module 5
+[mco-omitted: 5 lines: passing-tests]
+  module 6
+[mco-omitted: 5 lines: passing-tests]
+  module 7
+[mco-omitted: 5 lines: passing-tests]
+  module 8
+[mco-omitted: 5 lines: passing-tests]
+  module 9
+[mco-omitted: 5 lines: passing-tests]
+  module 10
+[mco-omitted: 5 lines: passing-tests]
+  module 11
+[mco-omitted: 5 lines: passing-tests]
+  module 12
+[mco-omitted: 5 lines: passing-tests]
+  module 13
+[mco-omitted: 5 lines: passing-tests]
+  module 14
+[mco-omitted: 5 lines: passing-tests]
+  module 15
+[mco-omitted: 5 lines: passing-tests]
+  module 16
+[mco-omitted: 5 lines: passing-tests]
+  module 17
+[mco-omitted: 4 lines: passing-tests]
+FAIL test/unit/store.test.mjs
+  store
+    ✕ refuses a foreign session (4 ms)
+
+  ● store › refuses a foreign session
+
+    expect(received).toBe(expected)
+
+      at Object.<anonymous> (test/unit/store.test.mjs:88:22)
+
+Tests: 1 failed, 72 passed, 73 total
+Time:  3.412 s

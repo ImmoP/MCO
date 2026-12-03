@@ -1,0 +1,4 @@
+# origin: mco-authored
+Error: boom while resolving dependency graph
+    at resolve (/src/tool.ts:44)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)

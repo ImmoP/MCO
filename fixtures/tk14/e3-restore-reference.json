@@ -1,0 +1,75 @@
+{
+  "note": "The redacted evidence of the first live A/B run (MiniMax M3, 2026-11-15). Every value here was read back from the run's own session transcript and its surviving store; nothing is reconstructed. The originals are redacted already, so they are safe to keep.",
+  "originPolicy": {
+    "admitted": [
+      "mco-authored"
+    ],
+    "mandatoryOriginLine": true
+  },
+  "sessionId": "0f0f0f00-0000-4000-8000-f99b2f84bf21",
+  "canonicalReference": "[mco-ref:4a0d494728571a48b81fda433d2fbef182ff022cd238dbc17fd7076016f89871:tool-result:1125:0f0f0f00-0000-4000-8000-f99b2f84bf21:946d947904800e93e613c73163d3f95d09abc9afe815d9e7f123017608c63bf9]",
+  "modelTranscribedReference": "mco-ref:4a0d494728571a48b81fda433d2fbef182ff022cd238dbc17fd7076016f89871:tool-result:1125:0f0f0f00-0000-4000-8000-f99b2f84bf21:946d947904800e93e613c73163d3f95d09abc9afe815d9e7f123017608c63bf9",
+  "referenceFields": {
+    "contentId": "4a0d494728571a48b81fda433d2fbef182ff022cd238dbc17fd7076016f89871",
+    "kind": "tool-result",
+    "sizeBytes": 1125,
+    "sessionId": "0f0f0f00-0000-4000-8000-f99b2f84bf21",
+    "authority": "946d947904800e93e613c73163d3f95d09abc9afe815d9e7f123017608c63bf9"
+  },
+  "originalFile": "e3-add100-listing.txt",
+  "originalBytes": 1125,
+  "journalEntry": {
+    "id": "4a0d494728571a48b81fda433d2fbef182ff022cd238dbc17fd7076016f89871",
+    "storageId": "2e8816090bdce2ebe778cf2fcee29f571079c1f4a9ff36f5106ba0a4b604d5a4",
+    "authority": "946d947904800e93e613c73163d3f95d09abc9afe815d9e7f123017608c63bf9",
+    "sessionId": "0f0f0f00-0000-4000-8000-f99b2f84bf21",
+    "kind": "tool-result",
+    "sizeBytes": 1125,
+    "createdAt": "2026-11-15T15:56:48.824Z",
+    "expiresAt": null
+  },
+  "restoreAttempts": [
+    {
+      "attempt": 1,
+      "phase": "task",
+      "tool": "mco_restore_original",
+      "reference": "modelTranscribedReference",
+      "result": "[mco-restore-error: unavailable or unauthorized]"
+    },
+    {
+      "attempt": 2,
+      "phase": "restore-proof",
+      "tool": "mco_restore_original",
+      "reference": "modelTranscribedReference",
+      "result": "[mco-restore-error: unavailable or unauthorized]"
+    },
+    {
+      "attempt": 3,
+      "phase": "restore-proof",
+      "tool": "mco_restore_original",
+      "reference": "modelTranscribedReference",
+      "result": "[mco-restore-error: unavailable or unauthorized]"
+    },
+    {
+      "attempt": 4,
+      "phase": "restore-proof",
+      "tool": "mco_restore_original",
+      "reference": "modelTranscribedReference",
+      "result": "[mco-restore-error: unavailable or unauthorized]"
+    },
+    {
+      "attempt": 5,
+      "phase": "restore-proof",
+      "tool": "mco_restore_original",
+      "reference": "modelTranscribedReference",
+      "result": "[mco-restore-error: unavailable or unauthorized]"
+    },
+    {
+      "attempt": 6,
+      "phase": "restore-proof",
+      "tool": "mco_restore_original",
+      "reference": "modelTranscribedReference",
+      "result": "[mco-restore-error: unavailable or unauthorized]"
+    }
+  ]
+}

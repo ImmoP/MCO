@@ -1,0 +1,38 @@
+[mco-diff-summary:v1 hunks=3 kept-lines=17 omitted=27 patch-applicable=no]
+[mco-ref:3cc66e041ca7028cf40199c14026856fc9ecb02dbbaca152a4e2f860028864db:tool-result:2285:fixture-session:50cb23ee1c10215007aba57f16ccae94e9e57e03033d3e8927961dd9c851084f]
+diff --git a/src/compression/dispatcher.js b/src/compression/dispatcher.js
+index 3f2a1b4..9c8d7e6 100644
+--- a/src/compression/dispatcher.js
++++ b/src/compression/dispatcher.js
+@@ -118,15 +118,16 @@ export function createDispatcher({ registry, minimumConfidence }) {
+   const candidates = [];
+[mco-omitted: 4 context lines]
+     } catch {
+-      continue;
++      diagnostics.push(compressionDiagnostic("MCO_COMPRESS_DETECT_THREW"));
++      continue;
+     }
+[mco-omitted: 3 context lines]
+ }
+diff --git a/src/store/seam.js b/src/store/seam.js
+index 1a2b3c4..5d6e7f8 100644
+--- a/src/store/seam.js
++++ b/src/store/seam.js
+@@ -396,26 +396,28 @@ function put(content, meta) {
+ context line 0 of the surrounding function
+[mco-omitted: 10 context lines]
+ context line 11 of the surrounding function
+-const oldValue = compute(input);
++const newValue = compute(input, options);
+ context line 12 of the surrounding function
+[mco-omitted: 10 context lines]
+ context line 23 of the surrounding function
+diff --git a/test/dispatcher.test.mjs b/test/dispatcher.test.mjs
+index 7c8d9e0..1f2a3b4 100644
+--- a/test/dispatcher.test.mjs
++++ b/test/dispatcher.test.mjs
+@@ -42,4 +42,5 @@
+   assert.equal(dispatch.selected.id, "fixture-a");
+   assert.equal(dispatch.candidates.length, 2);
++  assert.equal(dispatch.diagnostics.length, 0);
+ });

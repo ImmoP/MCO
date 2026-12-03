@@ -1,0 +1,158 @@
+# GENERATED FILE - do not edit by hand.
+# Source of truth: tools/ci/generate-matrix.mjs (spec §11.2, TK-01).
+# Regenerate: node tools/ci/generate-matrix.mjs
+# Verified in CI: node tools/ci/generate-matrix.mjs --check
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  # Four required rows x Node 22/24: every PR, every push to main.
+  test:
+    name: ${{ matrix.id }} / node ${{ matrix.node }}
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.continue-on-error }}
+    strategy:
+      # One failing row must never hide the others (spec §11.2).
+      fail-fast: false
+      matrix:
+        include:
+          - id: windows-x64
+            os: windows-latest
+            arch: x64
+            node: 22.23.4
+            continue-on-error: false
+            target: 'Windows 10/11 x64 (CI proxy: Windows Server 2025)'
+          - id: windows-x64
+            os: windows-latest
+            arch: x64
+            node: 24.22.2
+            continue-on-error: false
+            target: 'Windows 10/11 x64 (CI proxy: Windows Server 2025)'
+          - id: linux-x64
+            os: ubuntu-24.04
+            arch: x64
+            node: 22.23.4
+            continue-on-error: false
+            target: 'Linux x64, glibc 2.39'
+          - id: linux-x64
+            os: ubuntu-24.04
+            arch: x64
+            node: 24.22.2
+            continue-on-error: false
+            target: 'Linux x64, glibc 2.39'
+          - id: macos-arm64
+            os: macos-latest
+            arch: arm64
+            node: 22.23.4
+            continue-on-error: false
+            target: 'macOS ARM64'
+          - id: macos-arm64
+            os: macos-latest
+            arch: arm64
+            node: 24.22.2
+            continue-on-error: false
+            target: 'macOS ARM64'
+          - id: macos-x64
+            os: macos-15-intel
+            arch: x64
+            node: 22.23.4
+            continue-on-error: false
+            target: 'macOS x64 (Node experimental tier; release-blocking for MCO)'
+          - id: macos-x64
+            os: macos-15-intel
+            arch: x64
+            node: 24.22.2
+            continue-on-error: false
+            target: 'macOS x64 (Node experimental tier; release-blocking for MCO)'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: 'Set up Node'
+        uses: actions/setup-node@v7
+        with:
+          node-version: '${{ matrix.node }}'
+          architecture: '${{ matrix.arch }}'
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - name: 'Show runtime'
+        run: 'node --version'
+      - name: 'Install workspace'
+        run: 'npm ci'
+      - name: 'Guard: dependency direction, packaging, licence'
+        run: 'node tools/guards/dependency-graph.mjs'
+      - name: 'Guard: no built-in API above Node 22'
+        run: 'node tools/guards/toolchain.mjs'
+      - name: 'Guard: workflow matrix in sync'
+        run: 'node tools/ci/generate-matrix.mjs --check'
+      - name: Test
+        run: 'npm test'
+      - name: 'Verify tests actually ran'
+        run: 'node scripts/verify.mjs'
+
+  # Nightly rows: schedule and manual dispatch only. Not release-blocking.
+  nightly:
+    name: ${{ matrix.id }} / node ${{ matrix.node }}
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.continue-on-error }}
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    strategy:
+      # One failing row must never hide the others (spec §11.2).
+      fail-fast: false
+      matrix:
+        include:
+          - id: linux-x64-floor
+            os: ubuntu-22.04
+            arch: x64
+            node: 22.23.4
+            continue-on-error: false
+            target: 'glibc floor 2.35'
+          - id: linux-arm64
+            os: ubuntu-24.04-arm
+            arch: arm64
+            node: 26.13.0
+            continue-on-error: true
+            target: 'Linux ARM64 (not a declared MVP target)'
+          - id: windows-arm64
+            os: windows-11-arm
+            arch: arm64
+            node: 26.13.0
+            continue-on-error: true
+            target: 'Windows ARM64 (not a declared MVP target)'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: 'Set up Node'
+        uses: actions/setup-node@v7
+        with:
+          node-version: '${{ matrix.node }}'
+          architecture: '${{ matrix.arch }}'
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - name: 'Show runtime'
+        run: 'node --version'
+      - name: 'Install workspace'
+        run: 'npm ci'
+      - name: 'Guard: dependency direction, packaging, licence'
+        run: 'node tools/guards/dependency-graph.mjs'
+      - name: 'Guard: no built-in API above Node 22'
+        run: 'node tools/guards/toolchain.mjs'
+      - name: 'Guard: workflow matrix in sync'
+        run: 'node tools/ci/generate-matrix.mjs --check'
+      - name: Test
+        run: 'npm test'
+      - name: 'Verify tests actually ran'
+        run: 'node scripts/verify.mjs'

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/work/mco/scripts/bench.py", line 118, in <module>
+    main()
+  File "/work/mco/scripts/bench.py", line 92, in main
+    run_fixtures(paths)
+  File "/work/mco/scripts/bench.py", line 61, in run_fixtures
+    raise RuntimeError("fixture corpus is empty")
+RuntimeError: fixture corpus is empty
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/work/mco/scripts/bench.py", line 121, in <module>
+    raise SystemExit(1)
+SystemExit: 1

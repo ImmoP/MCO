@@ -1,0 +1,48 @@
+webpack 5.94.0 compiled with 1 error in 1842 ms
+
+asset main.js 812 KiB [emitted] [minimized] (name: main)
+orphan modules 412 KiB [orphan] 120 modules
+  [built] ./src/feature-1.js 2.4 KiB {main} [depth 1]
+  [built] ./src/feature-2.js 2.4 KiB {main} [depth 2]
+  [built] ./src/feature-3.js 2.4 KiB {main} [depth 3]
+  [built] ./src/feature-4.js 2.4 KiB {main} [depth 4]
+  [built] ./src/feature-5.js 2.4 KiB {main} [depth 5]
+  [built] ./src/feature-6.js 2.4 KiB {main} [depth 6]
+  [built] ./src/feature-7.js 2.4 KiB {main} [depth 0]
+  [built] ./src/feature-8.js 2.4 KiB {main} [depth 1]
+  [built] ./src/feature-9.js 2.4 KiB {main} [depth 2]
+  [built] ./src/feature-10.js 2.4 KiB {main} [depth 3]
+  [built] ./src/feature-11.js 2.4 KiB {main} [depth 4]
+  [built] ./src/feature-12.js 2.4 KiB {main} [depth 5]
+  [built] ./src/feature-13.js 2.4 KiB {main} [depth 6]
+  [built] ./src/feature-14.js 2.4 KiB {main} [depth 0]
+  [built] ./src/feature-15.js 2.4 KiB {main} [depth 1]
+  [built] ./src/feature-16.js 2.4 KiB {main} [depth 2]
+  [built] ./src/feature-17.js 2.4 KiB {main} [depth 3]
+  [built] ./src/feature-18.js 2.4 KiB {main} [depth 4]
+  [built] ./src/feature-19.js 2.4 KiB {main} [depth 5]
+  [built] ./src/feature-20.js 2.4 KiB {main} [depth 6]
+  [built] ./src/feature-21.js 2.4 KiB {main} [depth 0]
+  [built] ./src/feature-22.js 2.4 KiB {main} [depth 1]
+  [built] ./src/feature-23.js 2.4 KiB {main} [depth 2]
+  [built] ./src/feature-24.js 2.4 KiB {main} [depth 3]
+  [built] ./src/feature-25.js 2.4 KiB {main} [depth 4]
+  [built] ./src/feature-26.js 2.4 KiB {main} [depth 5]
+  [built] ./src/feature-27.js 2.4 KiB {main} [depth 6]
+  [built] ./src/feature-28.js 2.4 KiB {main} [depth 0]
+  [built] ./src/feature-29.js 2.4 KiB {main} [depth 1]
+  [built] ./src/feature-30.js 2.4 KiB {main} [depth 2]
+  [built] ./src/feature-31.js 2.4 KiB {main} [depth 3]
+  [built] ./src/feature-32.js 2.4 KiB {main} [depth 4]
+  [built] ./src/feature-33.js 2.4 KiB {main} [depth 5]
+  [built] ./src/feature-34.js 2.4 KiB {main} [depth 6]
+  [built] ./src/feature-35.js 2.4 KiB {main} [depth 0]
+  [built] ./src/feature-36.js 2.4 KiB {main} [depth 1]
+  [built] ./src/feature-37.js 2.4 KiB {main} [depth 2]
+  [built] ./src/feature-38.js 2.4 KiB {main} [depth 3]
+  [built] ./src/feature-39.js 2.4 KiB {main} [depth 4]
+  [built] ./src/feature-40.js 2.4 KiB {main} [depth 5]
+
+ERROR in ./src/index.js 14:9-27
+Module not found: Error: Can't resolve './missing.js' in '/work/mco/src'
+ @ ./src/index.js 14:9-27

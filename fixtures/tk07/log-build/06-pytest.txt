@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform win32 -- Python 3.12.10, pytest-9.1.1
+collected 24 items
+
+tests/test_module_0.py::test_roundtrip PASSED
+tests/test_module_0.py::test_restore PASSED
+tests/test_module_1.py::test_roundtrip PASSED
+tests/test_module_1.py::test_restore PASSED
+tests/test_module_2.py::test_roundtrip PASSED
+tests/test_module_2.py::test_restore PASSED
+tests/test_module_3.py::test_roundtrip PASSED
+tests/test_module_3.py::test_restore PASSED
+tests/test_module_4.py::test_roundtrip PASSED
+tests/test_module_4.py::test_restore PASSED
+tests/test_module_5.py::test_roundtrip PASSED
+tests/test_module_5.py::test_restore PASSED
+tests/test_module_6.py::test_roundtrip PASSED
+tests/test_module_6.py::test_restore PASSED
+tests/test_module_7.py::test_roundtrip PASSED
+tests/test_module_7.py::test_restore PASSED
+tests/test_module_8.py::test_roundtrip PASSED
+tests/test_module_8.py::test_restore PASSED
+tests/test_module_9.py::test_roundtrip PASSED
+tests/test_module_9.py::test_restore PASSED
+
+=================================== FAILURES ===================================
+___________________________ test_restore ___________________________
+
+    def test_restore():
+>       assert store.get(ref).code == "MCO_STORE_UNKNOWN_REF"
+E       AssertionError: assert None == "MCO_STORE_UNKNOWN_REF"
+
+tests/test_store.py:88: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_store.py::test_restore - AssertionError: assert None == ...
+========================= 1 failed, 23 passed in 0.42s =========================

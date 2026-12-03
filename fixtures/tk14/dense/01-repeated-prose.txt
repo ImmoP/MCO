@@ -1,0 +1,37 @@
+# origin: mco-authored
+# Release notes
+
+The change is described below.
+
+    const handler0 = createHandler(options, context, logger);
+    const handler1 = createHandler(options, context, logger);
+    const handler2 = createHandler(options, context, logger);
+    const handler3 = createHandler(options, context, logger);
+    const handler4 = createHandler(options, context, logger);
+    const handler5 = createHandler(options, context, logger);
+    const handler6 = createHandler(options, context, logger);
+    const handler7 = createHandler(options, context, logger);
+    const handler8 = createHandler(options, context, logger);
+    const handler9 = createHandler(options, context, logger);
+    const handler10 = createHandler(options, context, logger);
+    const handler11 = createHandler(options, context, logger);
+    const handler12 = createHandler(options, context, logger);
+    const handler13 = createHandler(options, context, logger);
+    const handler14 = createHandler(options, context, logger);
+    const handler15 = createHandler(options, context, logger);
+    const handler16 = createHandler(options, context, logger);
+    const handler17 = createHandler(options, context, logger);
+    const handler18 = createHandler(options, context, logger);
+    const handler19 = createHandler(options, context, logger);
+    const handler20 = createHandler(options, context, logger);
+    const handler21 = createHandler(options, context, logger);
+    const handler22 = createHandler(options, context, logger);
+    const handler23 = createHandler(options, context, logger);
+    const handler24 = createHandler(options, context, logger);
+    const handler25 = createHandler(options, context, logger);
+    const handler26 = createHandler(options, context, logger);
+    const handler27 = createHandler(options, context, logger);
+    const handler28 = createHandler(options, context, logger);
+    const handler29 = createHandler(options, context, logger);
+
+The change is complete.

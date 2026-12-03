@@ -1,0 +1,123 @@
+> mco@0.0.0 test
+> node --test
+
+PASS test/unit/module-0.test.mjs
+  module 0
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-1.test.mjs
+  module 1
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-2.test.mjs
+  module 2
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-3.test.mjs
+  module 3
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-4.test.mjs
+  module 4
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-5.test.mjs
+  module 5
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-6.test.mjs
+  module 6
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-7.test.mjs
+  module 7
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-8.test.mjs
+  module 8
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-9.test.mjs
+  module 9
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-10.test.mjs
+  module 10
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-11.test.mjs
+  module 11
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-12.test.mjs
+  module 12
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-13.test.mjs
+  module 13
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-14.test.mjs
+  module 14
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-15.test.mjs
+  module 15
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-16.test.mjs
+  module 16
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+PASS test/unit/module-17.test.mjs
+  module 17
+    ✓ handles an empty input (2 ms)
+    ✓ handles a populated input (1 ms)
+    ✓ handles a nested input (2 ms)
+    ✓ handles a unicode input (1 ms)
+FAIL test/unit/store.test.mjs
+  store
+    ✕ refuses a foreign session (4 ms)
+
+  ● store › refuses a foreign session
+
+    expect(received).toBe(expected)
+
+      at Object.<anonymous> (test/unit/store.test.mjs:88:22)
+
+Tests: 1 failed, 72 passed, 73 total
+Time:  3.412 s

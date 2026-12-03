@@ -1,0 +1,12 @@
+=== RUN   TestCompressorJSONArray
+--- PASS: TestCompressorJSONArray (0.00s)
+=== RUN   TestCompressorLog
+--- PASS: TestCompressorLog (0.01s)
+=== RUN   TestCompressorDiff
+    diff_test.go:42: hunk header changed
+--- FAIL: TestCompressorDiff (0.00s)
+=== RUN   TestStoreRestore
+--- PASS: TestStoreRestore (0.02s)
+FAIL
+exit status 1
+FAIL	mco/core	0.041s

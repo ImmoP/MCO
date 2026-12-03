@@ -1,0 +1,14 @@
+{
+  "name": "@mco/benchmarks",
+  "version": "0.0.0",
+  "private": true,
+  "description": "MCO benchmark harness and mock provider. Scaffold only (TK-01).",
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "dependencies": {
+    "@mco/core": "0.0.0"
+  }
+}

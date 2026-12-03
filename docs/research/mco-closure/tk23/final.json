@@ -1,0 +1,147 @@
+{
+ "rows": [
+  {
+   "lane": "failRepeat",
+   "episodes": 10,
+   "calls": 35,
+   "out": 20437,
+   "carry": 180441,
+   "tok": 200878,
+   "usd": 0.013457083097549151,
+   "pricedCalls": 0,
+   "pricedUsd": 0,
+   "pricedTok": 0,
+   "sessions": 7,
+   "sub": 2
+  },
+  {
+   "lane": "verifyPostGreen",
+   "episodes": 11,
+   "calls": 12,
+   "out": 2109,
+   "carry": 150939,
+   "tok": 153048,
+   "usd": 0.002264920396478479,
+   "pricedCalls": 1,
+   "pricedUsd": 0.0008338293847403267,
+   "pricedTok": 6116,
+   "sessions": 9,
+   "sub": 2
+  },
+  {
+   "lane": "verifyRerunFail",
+   "episodes": 0,
+   "calls": 0,
+   "out": 0,
+   "carry": 0,
+   "tok": 0,
+   "usd": 0,
+   "pricedCalls": 0,
+   "pricedUsd": 0,
+   "pricedTok": 0,
+   "sessions": 0,
+   "sub": 0
+  },
+  {
+   "lane": "readRepeat",
+   "episodes": 119,
+   "calls": 313,
+   "out": 141295,
+   "carry": 6708397,
+   "tok": 6849692,
+   "usd": 0.1292001088663304,
+   "pricedCalls": 4,
+   "pricedUsd": 0.008201868926378125,
+   "pricedTok": 351224,
+   "sessions": 60,
+   "sub": 151
+  },
+  {
+   "lane": "failStreak",
+   "episodes": 65,
+   "calls": 514,
+   "out": 196223,
+   "carry": 2791578,
+   "tok": 2987801,
+   "usd": 0.13621967276555813,
+   "pricedCalls": 0,
+   "pricedUsd": 0,
+   "pricedTok": 0,
+   "sessions": 25,
+   "sub": 303
+  }
+ ],
+ "aTot": {
+  "calls": 874,
+  "out": 360064,
+  "carry": 9831355,
+  "tok": 10191419,
+  "usd": 0.28114178512591614,
+  "pricedCalls": 5,
+  "pricedUsd": 0.009035698311118452,
+  "pricedTok": 357340,
+  "episodes": 205,
+  "sessions": 0
+ },
+ "tail": {
+  "calls": 1143,
+  "tok": 50853520,
+  "usd": 0.006676697999999999,
+  "carry": 14541289,
+  "pricedCalls": 5,
+  "pricedUsd": 0.006676697999999999,
+  "pricedTok": 1139338,
+  "episodes": 425,
+  "sessions": 74,
+  "perLane": {
+   "failRepeat": {
+    "calls": 48,
+    "tok": 3481554,
+    "usd": 0,
+    "carry": 219639
+   },
+   "verifyPostGreen": {
+    "calls": 13,
+    "tok": 2536830,
+    "usd": 0.00079419,
+    "carry": 154237
+   },
+   "verifyRerunFail": {
+    "calls": 0,
+    "tok": 0,
+    "usd": 0,
+    "carry": 0
+   },
+   "readRepeat": {
+    "calls": 568,
+    "tok": 31496081,
+    "usd": 0.005882508,
+    "carry": 11375835
+   },
+   "failStreak": {
+    "calls": 514,
+    "tok": 13339055,
+    "usd": 0,
+    "carry": 2791578
+   }
+  }
+ },
+ "holdout": {
+  "train": {
+   "n": 264,
+   "tok": 4258643818,
+   "usd": 4.302820055999995,
+   "ep": 111,
+   "ubTok": 31690487,
+   "ubUsd": 0.004532087999999999
+  },
+  "test": {
+   "n": 176,
+   "tok": 3490529132,
+   "usd": 10.258934343000028,
+   "ep": 314,
+   "ubTok": 33704322,
+   "ubUsd": 0.00214461
+  }
+ }
+}

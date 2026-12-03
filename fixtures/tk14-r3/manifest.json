@@ -1,0 +1,19 @@
+{
+  "taskSuiteVersion": "1.0.0",
+  "generatedBy": "scripts/build-tk14-r3-tasks.mjs",
+  "note": "two synthetic but realistic tasks: one whose information must survive the compression, one whose bytes must survive the restore",
+  "files": [
+    {
+      "path": "task1-test-log.txt",
+      "task": "compression-effectiveness",
+      "bytes": 39325,
+      "sha256": "189f36dba00571b5e03fa4be59166c6bc8bc1b8491b51b85c69accf6912effb3"
+    },
+    {
+      "path": "task2-byte-manifest.txt",
+      "task": "restore-regression",
+      "bytes": 4171,
+      "sha256": "e0b2526e9f7c063f4a5b4a26b105726af5cfe6a6dab0d1e56fbbec2eef96afae"
+    }
+  ]
+}

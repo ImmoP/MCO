@@ -1,0 +1,59 @@
+> Task :compileJava
+
+> Task :feature-1:compileJava
+
+> Task :feature-2:compileJava
+
+> Task :feature-3:compileJava
+
+> Task :feature-4:compileJava
+
+> Task :feature-5:compileJava
+
+> Task :feature-6:compileJava
+
+> Task :feature-7:compileJava
+
+> Task :feature-8:compileJava
+
+> Task :feature-9:compileJava
+
+> Task :feature-10:compileJava
+
+> Task :feature-11:compileJava
+
+> Task :feature-12:compileJava
+
+> Task :feature-13:compileJava
+
+> Task :feature-14:compileJava
+
+> Task :feature-15:compileJava
+
+> Task :feature-16:compileJava
+
+> Task :feature-17:compileJava
+
+> Task :feature-18:compileJava
+
+> Task :feature-19:compileJava
+
+> Task :feature-20:compileJava
+
+> Task :feature-21:compileJava
+
+> Task :feature-22:compileJava
+
+> Task :feature-23:compileJava
+
+> Task :feature-24:compileJava
+
+> Task :test
+
+CompressorTest > diffHunksSurvive FAILED
+    java.lang.AssertionError: hunk header changed
+        at org.junit.Assert.fail(Assert.java:89)
+
+24 actionable tasks: 24 executed
+
+BUILD FAILED in 5s

@@ -1,0 +1,12 @@
+[mco-log-summary:v1 lines=40 kept=9 omitted=31]
+[mco-ref:0c3e2fefb8b145435ed19684342bb25825a140f571c7623bcc0641ce958ee743:tool-result:793:fixture-session:caaade19f5feb78137363455dd1f269c4b379caef573676039024903ab11102b]
+[mco-omitted: 31 lines: build-progress+blank]
+CompressorTest > jsonArrayRoundTrip FAILED
+    java.lang.AssertionError: expected:<12> but was:<13>
+        at org.junit.Assert.fail(Assert.java:89)
+        at org.junit.Assert.failNotEquals(Assert.java:835)
+        at org.junit.Assert.assertEquals(Assert.java:120)
+
+14 actionable tasks: 13 executed, 1 up-to-date
+
+BUILD FAILED in 3s

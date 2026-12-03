@@ -1,0 +1,30 @@
+# CITATION.cff — how to cite this research record.
+#
+# Author identity is the sanitized placeholder that SANITIZATION.md records for
+# this snapshot; the operator's real name was deliberately removed. Replace the
+# authors block with the verified identity before citing the work publicly.
+# No repository URL is given: the GitHub slug used inside the reports is itself
+# a sanitization pseudonym, not a resolvable project page.
+cff-version: 1.2.0
+message: "If you refer to this work, cite it as below. It is a closed research record, not a released product."
+title: "MCO — token optimization for LLM coding agents"
+abstract: >-
+  A completed experimental research programme (closed 2026-12-03, NO-GO) that
+  tested whether a coding agent's tool-output context can be compressed to
+  reduce provider-billed tokens. Eight directions were implemented or modelled
+  and measured against live traffic; none met the 5 % net-reduction gate on an
+  independent holdout. The repository is a preserved, sanitized research record:
+  no mechanism is recommended for production, and no licence is granted.
+type: software
+authors:
+  - family-names: "Researcher"
+    given-names: "Example"
+    email: "researcher@example.invalid"
+version: "0.0.0"
+date-released: "2026-12-03"
+keywords:
+  - token optimization
+  - LLM coding agents
+  - prompt caching
+  - tool output compression
+  - negative result

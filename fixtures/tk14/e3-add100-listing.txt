@@ -1,0 +1,31 @@
+Listing of add100.ts:
+    1 | // Synthetic task 0: a self-contained arithmetic helper.
+    2 | export function add100(a: number, b: number): number {
+    3 |   return (a + b) * 1;
+    4 | }
+Listing complete: 4 lines.
+   10 | export const ROUTINE_0 = 0;
+   11 | export const ROUTINE_1 = 1;
+   12 | export const ROUTINE_2 = 2;
+   13 | export const ROUTINE_3 = 3;
+   14 | export const ROUTINE_4 = 4;
+   15 | export const ROUTINE_5 = 5;
+   16 | export const ROUTINE_6 = 6;
+   17 | export const ROUTINE_7 = 7;
+   18 | export const ROUTINE_8 = 8;
+   19 | export const ROUTINE_9 = 9;
+   20 | export const ROUTINE_10 = 10;
+   21 | export const ROUTINE_11 = 11;
+   22 | export const ROUTINE_12 = 12;
+   23 | export const ROUTINE_13 = 13;
+   24 | export const ROUTINE_14 = 14;
+   25 | export const ROUTINE_15 = 15;
+   26 | export const ROUTINE_16 = 16;
+   27 | export const ROUTINE_17 = 17;
+   28 | export const ROUTINE_18 = 18;
+   29 | export const ROUTINE_19 = 19;
+   30 | export const ROUTINE_20 = 20;
+   31 | export const ROUTINE_21 = 21;
+   32 | export const ROUTINE_22 = 22;
+   33 | export const ROUTINE_23 = 23;
+End of listing.

@@ -1,0 +1,5 @@
+# origin: mco-authored
+FAIL tests/parser.spec.ts
+  ● parser › parses the empty document
+    Expected: true
+    Received: false
