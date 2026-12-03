@@ -1,7 +1,7 @@
 # MCO — Architecture Reassessment
 
 Read-only. No code changed, no provider call made, no benchmark run, no test suite executed.
-Sources: `/work/mco-tk12-windows` @ `c76a27c`, OMP 19.4.1 docs (`ext.md`, `omp://compaction.md`, `omp://settings.md`), journals in `C:/Users/researcher/.omp/agent/sessions/--C--study-repo-c--` (5 sessions / 641 calls / 784 tool results / 1 174 289 B), `/work/tmp/tk19-e2e-03` (30 sessions), `/work/tmp/tk20-holdout` (12), `/work/mco-Archive/tk20-e2e-04` (8).
+Sources: `/work/mco-tk12-windows` @ `c76a27c`, OMP 19.4.1 docs (`ext.md`, `omp://compaction.md`, `omp://settings.md`), journals in `…/agent/sessions/study-repo-c/` (5 sessions / 641 calls / 784 tool results / 1 174 289 B), `/work/tmp/tk19-e2e-03` (30 sessions), `/work/tmp/tk20-holdout` (12), `/work/mco-Archive/tk20-e2e-04` (8).
 
 ---
 
@@ -14,7 +14,7 @@ Two measured regimes exist and they behave oppositely:
 | Regime | Where | cacheRead/ctx | Incremental ctx token that is cached |
 |---|---|---|---|
 | **Short sessions** (2–7 calls) | TK19/TK20 benchmark | median **0.48**; 27/32 non-first calls ≥90 % of the *previous* prompt | **0.325** — i.e. 2/3 of new context is billed full price |
-| **Long sessions** (24–314 calls) | production `--C--study-repo-c--` | **98.8 %** cached (622/640 non-first calls) | new context is mostly cache-read |
+| **Long sessions** (24–314 calls) | production `study-repo-c` | **98.8 %** cached (622/640 non-first calls) | new context is mostly cache-read |
 
 Consequence: **in the benchmark regime, deleting carried bytes saves real money; in the production regime it does not, because the same bytes are re-read at 1/50 the input price.** Any mechanism evaluated only on TK19/TK20-style 2–7-call tasks will look profitable and be worthless where users actually live. This single split invalidates every savings number in the TK19/TK20 line as a deployment argument.
 
@@ -194,7 +194,7 @@ Carry after first use | 418 641 byte-calls ≈ 83 728 tok = 13.2 % of arm A | TK
 Tool-result share of carry | 99.3 % (2 220 993 of 2 236 985) | TK19 journals |
 Mean calls after a result | 2.30 (hist 1:33, 2:29, 3:25, 4:7, 5:4, 6:3) | TK19 journals |
 Break-even calls for a 45 734 B result | 1.49 | computed at 5 B/tok, 13 660 tok/call |
-Production cache regime | 622/640 non-first calls ≥90 % cached; cacheRead 78.2 M of 79.8 M prompt tokens = **98.8 %** | `--C--study-repo-c--`, 5 sessions |
+Production cache regime | 622/640 non-first calls ≥90 % cached; cacheRead 78.2 M of 79.8 M prompt tokens = **98.8 %** | `study-repo-c`, 5 sessions |
 Production carry | 163 012 690 byte-calls ≈ 32.6 M tok; superseded reads 3 959 875 = **2.4 %** | same |
 Production compactions | 0 in 5 sessions; max ctx 251 453 tok | same |
 Transformer ceiling | 38/784 detected, 5 664 B = **0.48 %** of tool bytes | `mco-audit/ceiling2.mjs` |

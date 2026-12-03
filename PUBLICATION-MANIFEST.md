@@ -10,12 +10,27 @@ source tree, and the digest of every file that does not.
 | Export method | `git archive main` (files only, no history) |
 | Git history | absent by design (no `.git`) |
 | Content files from source | 804 |
-| Snapshot-only documents | 4 (`SANITIZATION.md`, `SECURITY.md`, `CITATION.cff`, this manifest) |
-| Total bytes (all files) | 29751027 (28.4 MB) |
-| Modified vs source | 135 |
+| Snapshot-only documents | 5 (`LICENSE`, `SANITIZATION.md`, `SECURITY.md`, `CITATION.cff`, this manifest) |
+| Total bytes (all files) | 29748464 (28.4 MB) |
+| Modified vs source | 142 |
 | Added vs source | 4 (re-keyed TK-14 store envelopes) |
 | Removed vs source | 4 (the original TK-14 store envelope names; their content survives under re-keyed names, listed below as `added`) |
-| Byte-identical | 665 |
+| Byte-identical | 658 |
+
+## Publication clearance (2026-12-03)
+
+Final clearance for GitHub source publication. No application code, experiment, test or numerical
+result was changed.
+
+- `LICENSE` added (MIT) for MCO-owned contributions only. Third-party material is not relicensed.
+- `license` set to `MIT` in the root and the five workspace manifests and in `package-lock.json`.
+  All packages stay `private: true`; nothing is published to npm.
+- E6 (Headroom Apache-2.0 `LICENSE` interpretation) and E8 (`@mco` npm scope) remain `nicht
+  erteilt`. Neither is triggered: no Headroom-derived bytes are redistributed, and no npm
+  publication occurs. `docs/planning/external-approvals.md` is left unedited as the historical
+  record.
+- Operator session-directory labels were normalised to the pseudonyms and neutral placeholders
+  already used in the reports. Row order, counts and estimated savings are unchanged.
 
 ## Changed files
 
@@ -24,10 +39,10 @@ A `modified` file exists in both trees with different bytes; an `added` file is 
 
 | Status | Path | SHA-256 |
 | --- | --- | --- |
-| modified | `README.md` | `63d3762d72a5b4f9480d45647b938db09b90eac2cfa88fccf20f956e3b9b7f7c` |
+| modified | `README.md` | `8fa59c63475fd6596d269e18d5b9b9be333fe8581d2b5fb72eb05e1ee675b03b` |
 | modified | `docs/development/e3-live-ab-run.md` | `38c2ceaf21db26bdb5b0f09634630a19590865d934e342721422e8a3b59e05ad` |
 | modified | `docs/development/mco-preservation-2026-12-03.md` | `c721369441a13a4078ec4953857d4e8d0ad331712a785e768670fb7fd9812ab3` |
-| modified | `docs/development/mco-programme-closure-2026-12-03.md` | `95ad0878e3a3c431137e9b94f50bf7b89c187d5c9d7bb5eb19cd31a7db95a496` |
+| modified | `docs/development/mco-programme-closure-2026-12-03.md` | `16ec99d2449422f2a22e4433a6d068c2946c6d306f0c7f2ee5ab9c4cc8086912` |
 | modified | `docs/development/real-model-pilot-runbook.md` | `600494cc48b88e23f21c4e07a87c16e82c0968a4bc6786cd289a0f00c0f7ab67` |
 | modified | `docs/development/subscription-route-readiness.md` | `a92f0658cc6ddacb4a3a1742f1acde1c827c812e8863e8b600804779cdb5e897` |
 | modified | `docs/development/tk-05-acceptance.md` | `ad64a3b117ce28fe2065bf368b48c7f8368b44a24e0ea4551dc82241e6e12f10` |
@@ -50,7 +65,7 @@ A `modified` file exists in both trees with different bytes; an `added` file is 
 | modified | `docs/development/tk14-minimax-native-provider-analysis.md` | `73cd2840e663277b8f8bee8145d5455bf1788194ccab844759641027bd4275af` |
 | modified | `docs/development/tk14-post-e3-findings.md` | `35b7750c992409e79c178836919455ccf90b5e07f38253f1f6470a27cc8bd4a9` |
 | modified | `docs/development/tk14-r10-controlled-context-replay.md` | `18cf2479fc83942b97e31f384160a96e4477dc8fcfcea17f32ee2449acd5e22b` |
-| modified | `docs/development/tk14-r11-response-contract-audit.md` | `d61e96e061e1c64a59fffec6a3ec2d01e773eee4a46f025404842c48d9b777b8` |
+| modified | `docs/development/tk14-r11-response-contract-audit.md` | `6730525ef520a9d1a010eba012e37f008c7f2d877f8fa690dd116011ceb8350d` |
 | modified | `docs/development/tk14-r12-gateway-response-forensics.md` | `29fe428b3962ab408fcb6ea525ebbb4a3792bfbcf32a147f7693372b6bce0f76` |
 | modified | `docs/development/tk14-r13-reproducibility-plan.md` | `4e8b422fe4194996535400cb0ccb27224f93b945831131784b0cfa67b06059d8` |
 | modified | `docs/development/tk14-r14-autonomous-e2e-plan.md` | `fd896d178cd3019db288cca504845f188c92db5864abcf03eda6f974cc75d578` |
@@ -105,11 +120,11 @@ A `modified` file exists in both trees with different bytes; an `added` file is 
 | modified | `docs/research/01-environment.md` | `102292f18994366ef7459d09bc2a1de119318b3f7d94dc524f4d56c4d44f1248` |
 | modified | `docs/research/03-integration-surfaces.md` | `955ae16038405732b2acb1b3785071d9d522242ee1d4d934e55a5704e47e75dc` |
 | modified | `docs/research/05-cost-measurement.md` | `ed27c4acc2130ee8c4ed78452265dd8cf2d1aee03fbf50595daf5a955d3aa134` |
-| modified | `docs/research/06-agent-hook-contracts.md` | `748b5f2932c7211221a798974d6d085513c5935119ce16902597218369b4ad6b` |
-| modified | `docs/research/07-pi-lauffaehigkeit.md` | `80bc9dc1dd28bbba331b9fd4ae9184565ad3ee611b10566ba01ee70ad95b55b5` |
-| modified | `docs/research/mco-closure/MCO_ARCH_REASSESSMENT.md` | `9c3ccfae4207cba16a9770eb912982213798b39794a9ce968cdd87b307dbee91` |
+| modified | `docs/research/06-agent-hook-contracts.md` | `7e4996e89d059f512f6eb37cac489034f6dcfa0f6c31eae9b7839a5cd7170232` |
+| modified | `docs/research/07-pi-lauffaehigkeit.md` | `3bfdfb9e9f53b3d59b983cfe4a07fb2371306df6ddbef7e3d747878c684c0331` |
+| modified | `docs/research/mco-closure/MCO_ARCH_REASSESSMENT.md` | `10f1995ea2046b421733c9ca7ca83b35c59c84737a2ec66bc73576e80e267bab` |
 | modified | `docs/research/mco-closure/README.md` | `30f8839fea0bbab94060a1b5caa26c3627ff3ebd2ea376afd6f1643daf9c3f8f` |
-| modified | `docs/research/mco-closure/tk21/TK21-REPORT.md` | `4282b0cc6ba0c6726482c382aefcdcf6fa92d902297cadeb3e5c57e4470b0bb6` |
+| modified | `docs/research/mco-closure/tk21/TK21-REPORT.md` | `2523f65d010deee4cfb2d82722278483cf247c36d5118d8f27f80d3c7523e316` |
 | modified | `docs/research/mco-closure/tk21/analysis.json` | `c9cb127b0693f20a30e57b3d2e7225457c61a367a49608beb163fba97cde6add` |
 | modified | `docs/research/mco-closure/tk21/evidence.json` | `361c6a23c8d4a56fd71ed6a126d4716569f3af8c9b26d738c414e1bbce588023` |
 | modified | `docs/research/mco-closure/tk21/final.json` | `4faa6059ca522415e3a5f1b7f160076b3d82b77efc056e1b6d2a4f7a6312a4c3` |
@@ -123,6 +138,13 @@ A `modified` file exists in both trees with different bytes; an `added` file is 
 | modified | `fixtures/tk14/e3-mco-arm-session.jsonl` | `699ee2596f647f6a7c47382e5149da2d8d260c86d34c58d7fa248212e729d3b5` |
 | modified | `fixtures/tk14/e3-restore-reference.json` | `7ebf4e75158a78ee190a8da9f30bc249da0d1380a46a09ebf35adb3034ae9a8c` |
 | modified | `fixtures/tk14/e3-store/2d61ca945ef6abfb3bdf248de8717a364c395e55a589eb570ca80daaace1dca5.json` | `3cef446bd4851c315e2d6028783e4673ddd12d93551a4b0c1c622d8d8abd740f` |
+| modified | `package-lock.json` | `af689e0fe5552d6e98d66b835c5c1b05ac36eddd4d3d630aae7465a1a14eae2f` |
+| modified | `package.json` | `09dc8c8f05119ec534c412f4c71daaabaf4715ee4796886b0b0647bf4f0cc07c` |
+| modified | `packages/mco-adapter-omp/package.json` | `3727bfb87000aaf7a4e0651ed84d45359740fd4769fd76bb133e5b3ccef71683` |
+| modified | `packages/mco-adapter-pi/package.json` | `3396068a6c26270fbb8b8baa79edcc8f0c096b67d4323d66db2efa161e5a90d1` |
+| modified | `packages/mco-benchmarks/package.json` | `412a234d03513d15c6ee9b513776474f4b8958a4ce69553293ec504488f84014` |
+| modified | `packages/mco-config/package.json` | `78246355f89313c38487198426ba362ed0bc7c54e72f89ec0fd7aa5d217a840f` |
+| modified | `packages/mco-core/package.json` | `a90f8f42342efbb158d3469d4c2b76206d96b0055fc4bb67f9563bf21aad89af` |
 | added | `fixtures/tk14/e3-store/2e8816090bdce2ebe778cf2fcee29f571079c1f4a9ff36f5106ba0a4b604d5a4.json` | `567ed8544e1c721c4895f659da18fd3dd0980e81d0f3fd0a8d390d680d16c3f8` |
 | added | `fixtures/tk14/e3-store/63e0d858d791fc4826e84102c619a06452c09c353339f8f97e16bc87c1ee9442.json` | `487e90f671ab7696510c0df7ade49b99d2e7b3b4ed23e62f8ee543a729672384` |
 | added | `fixtures/tk14/e3-store/9ae1319ca955e851f68f1c10dc27dc164e2b49b60c74d8a14a4485981f59fe58.json` | `403308f11a7a1fa73eecf57ddf6af511d39baa4864278bdc162eea723546d0bf` |
@@ -163,8 +185,10 @@ A `modified` file exists in both trees with different bytes; an `added` file is 
 | modified | `test/tk14-r36-tool-calling.test.mjs` | `27b8124350723c1660bbff5370f84f187bee14f8ddd3201799314c3c5cd0f87b` |
 | modified | `.gitattributes` | `5548474f3cf58db01d305c24859cec52f37930773c93b165e550bbb7f5a2fa55` |
 | modified | `.gitignore` | `65ff8f11124b0be59ccb3d7bb98b6399580a483b2e399da6ce9ff547aa4fd73a` |
-| snapshot-only | `CITATION.cff` | `2d039b420f98fa8906b4147190faf2ae66cf683a93a658f4a7b42d666445393d` |
+| snapshot-only | `CITATION.cff` | `756cf2c9e33295cd14786fe5a4cd374914127ac3fe2864a38d2a6f5bad68e19c` |
 | snapshot-only | `SECURITY.md` | `be0a56ca152d00ebf7b3f5beb4a370fac1d1b4d10621869dac6fd76171f33850` |
+| snapshot-only | `LICENSE` | `67fda449b744d14590d0d8e1d21d774c992c25a38947cfc03f1ca85a76666aa3` |
+| snapshot-only | `SANITIZATION.md` | `5f700f38950e9ba958abab5ec8655580e1bb00692942ef3a7e337e763eebe614` |
 
 ## Removed relative to the source tree
 
@@ -658,9 +682,6 @@ Every file below is byte-for-byte the source `main` tree file.
 | `fixtures/tk14/tasks.json` | `24085cac15fdfc4ec08399a5be8f465465d95315175daf6a525adb19637b68a8` |
 | `fixtures/tk16-optimizer-native.ts` | `d17c95f3086b1a37c888b25226d8172412f95ab3fbd49dd0aa099b665856ad49` |
 | `fixtures/tk18-read-guard-native.ts` | `a6df20fd7e0ef863cc914aae63596ad42bd8ab131abb09b78b4fca3fc8dc1ff1` |
-| `package-lock.json` | `676e02930a19ac90d0bcccdf47a01d3510d08dbcd3ecf9d308471af6fe0a8630` |
-| `package.json` | `ee07cdf620c1e34078780282ff4522b54cabeb5fcd0536455ce6890bfbd3efd5` |
-| `packages/mco-adapter-omp/package.json` | `3cbf21fe0a1bd51d8ecf365bdfa9b180da036766178fd23b206e6bfa865df6fa` |
 | `packages/mco-adapter-omp/src/index.cjs` | `a710855ff1a2291a0360ffdff8ae040da03573b91c1a91d75e17bbae9b11a631` |
 | `packages/mco-adapter-omp/src/index.js` | `676f1070f2bfa8484ed1f790440b338dfd6045bd4d60413ef77d6a16f127a85d` |
 | `packages/mco-adapter-omp/src/mco-extension.js` | `1cb90403e1348d1eb6ca01e913d4110730990cfbe7b63d11b6f5b090ac59f192` |
@@ -750,21 +771,17 @@ Every file below is byte-for-byte the source `main` tree file.
 | `packages/mco-adapter-omp/test/tk19-host-shapes.test.mjs` | `e4481f59582c315b686e7c427add23e320a00866d7ecbc5c32e30624c6d29dcb` |
 | `packages/mco-adapter-omp/test/tk19-offload.test.mjs` | `dd92c2300fcd0016fd6a454e7636d1d1efcd8410f5631822e37803c9570a2c26` |
 | `packages/mco-adapter-omp/test/tk20-query-aware-offload.test.mjs` | `44a31b546dcd083f90ed85708fa6f0f9e72c8fc7a290d19223a653bcca4baf5a` |
-| `packages/mco-adapter-pi/package.json` | `06c080fc7b5e7d4dc3f0c85ee7aeb4336f13fbafbe03dd61fec431eebfde23bb` |
 | `packages/mco-adapter-pi/src/index.cjs` | `550a7a2889c9e3d173c357d34fc3750a8d47a15e826506fa656db0644a2282d0` |
 | `packages/mco-adapter-pi/src/index.js` | `7e6f931321b904632ed385bd1a3f5a65f43236084d475220a189f73c7ea6ce73` |
 | `packages/mco-adapter-pi/test/adapter-pi.test.mjs` | `8d05fb6705d38d9f1080b24a8f503b85b8a7e52af821e7ccd9039ac3fc80582c` |
 | `packages/mco-adapter-pi/test/native-pi.test.mjs` | `5342cefe45f63c4fd63ee4c20171eb15005c0620817f1e592654e654196a49d5` |
-| `packages/mco-benchmarks/package.json` | `af5fc9356becd8e9f75f3959044a1d59732abd1cd3b54654f78e18e47565c068` |
 | `packages/mco-benchmarks/src/agent-contracts.js` | `314bc2bdf6c664820d409c9500faef08c3c5d154e0fc8e3de48b6018627fdeb1` |
 | `packages/mco-benchmarks/src/index.js` | `c159db2fbc1eac483c42d43024412d4f1afaacf22174d0aca3068e3d205c66dc` |
 | `packages/mco-benchmarks/src/loopback-mock.js` | `32becbd2d28decb5120278433a682ccdad32f5c7f297fdcf1cdad5eb26bc59c2` |
 | `packages/mco-benchmarks/test/agent-contracts.test.mjs` | `9c6d8f7d4103bee7a8f942cbbd0c62f6d9ebb403d6a99da76b2f940348c95a67` |
 | `packages/mco-benchmarks/test/benchmarks.test.mjs` | `eea23f1fc2590c0390df9d1b8e93e2b2568634a42f63677d215ebada1fe26ae4` |
-| `packages/mco-config/package.json` | `0101d2346f575fe20e052bafef68cf9618f55e58d1a610c9b794ca34d7e3e7d7` |
 | `packages/mco-config/src/index.js` | `9b5a4e3dafac4dccb7f2c5817c0380818057451d247d15241b81f35c18dea289` |
 | `packages/mco-config/test/config.test.mjs` | `134743eeba1b4ea5a6fd6d1117d97cd8ff3374a5345fdb8e09638828be1c3f17` |
-| `packages/mco-core/package.json` | `b4fcf366bd9774a900ca058eab7ccaa1b77e5452cf4d41fcfd6de78ef20a6039` |
 | `packages/mco-core/src/compression/ansi-sgr.js` | `cd90d0aebc853fb3bb53d24a2a914fdf6a0e5f7de5a0f102992819e9fa585752` |
 | `packages/mco-core/src/compression/contracts.js` | `c3c6f2448c825c258a1e476c0420b46d6d75fbae536aa247d7245cca4623df63` |
 | `packages/mco-core/src/compression/dispatcher.js` | `e704ca099deaf0240d5ff6e4d25762e8c025b58addd51f933461f874faa797e8` |

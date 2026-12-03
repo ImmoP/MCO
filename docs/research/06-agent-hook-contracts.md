@@ -110,7 +110,7 @@ Quelle: installiertes Paket `C:/Users/researcher/AppData/Roaming/npm/node_module
 | Ablehnen möglich | ja, `undefined` ⇒ unverändert | `[DOK]` `docs/extensions.md:848-851`: "Handlers run in extension load order / Each handler sees the latest result after previous handler changes / Handlers can return partial patches … omitted fields keep their current values" |
 | Middleware-Verkettung | ja, partial patches | `[DOK]` `docs/extensions.md:848-851` |
 | Typ-Guards | `isBashToolResult`, `isReadToolResult`, … , `isToolCallEventType` | `[DOK]` `types.d.ts:772-808` |
-| Persistenz | **mutiert** — das ersetzte Ergebnis wird in die Session-JSONL geschrieben | `[MESS]` `pi-home/sessions/--C--tmp-mco-proto--/*.jsonl` |
+| Persistenz | **mutiert** — das ersetzte Ergebnis wird in die Session-JSONL geschrieben | `[MESS]` `pi-home/sessions/<probe-session>/*.jsonl` |
 | Agent-Identität | `ctx` enthält **kein** `agent`-Feld (OMP schon) | `[DOK]` `types.d.ts:209-249` (`ExtensionContext`: `ui, mode, hasUI, cwd, sessionManager, modelRegistry, model, scopedModels, thinkingLevel, isIdle, isProjectTrusted, signal, abort, hasPendingMessages, shutdown, getContextUsage, compact, getSystemPrompt`) |
 
 > **Asymmetrie:** OMP liefert `ctx.agent` (`kind: "main" | "sub"`), Pi liefert es **nicht** im ExtensionContext. Ein gemeinsamer Adapter braucht daher eine **Adapter-spezifische** Agent-Subagent-Erkennung (OMP: `ctx.agent.kind`; Pi: Pfad über `ctx.sessionManager.getBranch()` oder Subagent-Sessions). `[DOK]` `omp://extensions.md:393` vs. `types.d.ts:209-249` · `[INFERENZ]` für die Pi-Ersatzlösung.
@@ -278,7 +278,7 @@ Hash über `json.dumps(body, sort_keys=True, ensure_ascii=False)`.
 
 **Befund:** In der Session-JSONL steht **nicht** das Original, sondern der MCO-Text:
 
-**Pi** (`pi-home/sessions/--C--tmp-mco-proto--/2026-11-10T14-30-15-538Z_…jsonl`):
+**Pi** (`pi-home/sessions/<probe-session>/2026-11-10T14-30-15-538Z_…jsonl`):
 ```
 PERSISTED toolResult
   toolCallId: call_mco_stable_0001

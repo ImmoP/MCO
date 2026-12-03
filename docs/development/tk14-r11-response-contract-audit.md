@@ -64,7 +64,7 @@ Die Rekonstruktion stützt sich auf drei Quellen:
 | Quelle | Was sie belegt |
 | --- | --- |
 | `artifacts/tk14-r10/*.json` (drei Dateien) | die drei Läufe des R10-Einstiegspunkts mit `providerCalls`, Route, Usage und Antwort |
-| die Sitzungsprotokolle des OMP-Hosts vom 16.11.2026 unter `~/.omp/agent/sessions/--C--MCO--/` | die **ausgeführten Kommandos**, ihre Ausgaben und die **Zeitpunkte** — einschließlich der Kommandos, die **kein** Artefakt hinterlassen haben |
+| die Sitzungsprotokolle des OMP-Hosts vom 16.11.2026 unter `~/.omp/agent/sessions/study-mco-3/` | die **ausgeführten Kommandos**, ihre Ausgaben und die **Zeitpunkte** — einschließlich der Kommandos, die **kein** Artefakt hinterlassen haben |
 | `scripts/e3-preflight.mjs` §„RETRY_GAP“ | der dokumentierte Retry-Deselbsthilfe-Pfad des Hosts |
 
 Die Artefakte allein reichen **nicht**: sie zeigen drei Läufe, nicht die

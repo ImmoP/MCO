@@ -100,17 +100,17 @@ repository's training sessions; `read/bash/edit/write` never removed.
 
 | Repository | Train / test sessions | Policy removes (tok/call) | Test sessions hitting a removed tool | Est. saving |
 |---|---:|---:|---:|---:|
-| `--C--MCO-tk12-windows--` | 45 / 30 | 0 | 0 % | $0 |
-| `--C--MCO--` | 30 / 20 | 179 | 0 % | $0 |
-| `-tmp` | 12 / 9 | 3 612 | **66.7 %** (6 of 9) | $0.026 |
-| `--E--MCO-tk12-windows--` | 9 / 7 | 935 | **14.3 %** (`web_search`) | $0 |
-| `-study-repo-a` | 8 / 6 | 302 | 0 % | $0.002 |
-| `-study-repo-b` | 6 / 5 | 668 | 0 % | $0 |
-| `--C--WINDOWS-system32--` | 3 / 2 | 3 612 | 0 % | $0 |
-| `--C--study-repo-c--` | 3 / 2 | 527 | **50 %** (`grep`) | $0.001 |
+| `study-mco-1` | 45 / 30 | 0 | 0 % | $0 |
+| `study-mco-3` | 30 / 20 | 179 | 0 % | $0 |
+| `<scratch-dir>` | 12 / 9 | 3 612 | **66.7 %** (6 of 9) | $0.026 |
+| `study-mco-2` | 9 / 7 | 935 | **14.3 %** (`web_search`) | $0 |
+| `study-repo-a` | 8 / 6 | 302 | 0 % | $0.002 |
+| `study-repo-b` | 6 / 5 | 668 | 0 % | $0 |
+| `<system-path>` | 3 / 2 | 3 612 | 0 % | $0 |
+| `study-repo-c` | 3 / 2 | 527 | **50 %** (`grep`) | $0.001 |
 
 Aggregate: **8 of 81 test sessions (9.9 %) would have called a tool the policy removed**; total
-hypothetical saving **≈ $0.029**, of which `-tmp` alone is $0.026 (90 %). `-study-repo-a` is the only repository whose policy fires without a single hit.
+hypothetical saving **≈ $0.029**, of which `<scratch-dir>` alone is $0.026 (90 %). `study-repo-a` is the only repository whose policy fires without a single hit.
 
 Robustness of the result:
 
@@ -183,7 +183,7 @@ from the *next* session. OMP can decide once, at start, from the same history.
    `MCO_ARCH_REASSESSMENT.md §0`.
 3. **The corpus is not representative.** 208 journals, 14 repositories, one operator, one route
    (`ollama-cloud/deepseek-v4.1-flash`), and 16 journals predate the schema snapshot. The
-   per-repository risk rates rest on 2–30 test sessions; `-tmp` at 66.7 % is 6 of 9.
+   per-repository risk rates rest on 2–30 test sessions; `<scratch-dir>` at 66.7 % is 6 of 9.
 4. **Bytes-per-token is an estimate.** 3.57 B/token from 19.4.1's own
    `toolSchemaTokens = 6039` against a measured 21 557 B payload; ±5 % on every per-tool token
    figure.

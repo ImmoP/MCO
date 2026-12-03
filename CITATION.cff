@@ -14,13 +14,15 @@ abstract: >-
   reduce provider-billed tokens. Eight directions were implemented or modelled
   and measured against live traffic; none met the 5 % net-reduction gate on an
   independent holdout. The repository is a preserved, sanitized research record:
-  no mechanism is recommended for production, and no licence is granted.
+  no mechanism is recommended for production. MCO-authored material is
+  released under the MIT licence; third-party material is not relicensed.
 type: software
 authors:
   - family-names: "Researcher"
     given-names: "Example"
     email: "researcher@example.invalid"
 version: "0.0.0"
+license: MIT
 date-released: "2026-12-03"
 keywords:
   - token optimization

@@ -236,9 +236,10 @@ attribution or NOTICE text accompanies the code.
 This tree is the **sanitized publication snapshot** of the research repository: the `main` tree
 only, with no Git history, and with operator identities, tailnet addresses, personal paths,
 session identifiers and unrelated private repository names replaced. Numerical results and
-dataset groupings are unchanged. The 16 corpus labels are unique stems; the surface form around a
-stem still varies with the path context it was substituted in, and one published table keeps its
-raw directory names — see the *Pseudonym audit* in [`SANITIZATION.md`](SANITIZATION.md). Three
+dataset groupings are unchanged. The 16 corpus labels are unique stems; inside the recorded
+session data the surface form around a stem still varies with the path context it was substituted
+in, while every published report table carries only pseudonyms or neutral placeholders — see the
+*Pseudonym audit* in [`SANITIZATION.md`](SANITIZATION.md). Three
 artifact classes are no longer byte-identical to the private tree — the recorded TK-14 store, two TK-07 log fixtures, and the R30 plan whose digest
 the R31 guard pins. [`SANITIZATION.md`](SANITIZATION.md) lists every substitution, the files
 whose historical digests are void, and which tests fail because their external evidence was

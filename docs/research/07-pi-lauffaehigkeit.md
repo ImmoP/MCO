@@ -107,7 +107,7 @@ $ cat C:/Users/researcher/.pi/agent/auth.json
 
 | Aspekt | Befund | Beleg |
 | - | - | - |
-| Mutiertes Ergebnis wird persistiert | Session-JSONL enthält `[mco-compressed]`, nicht das Original | `[MESS]` `pi-home/sessions/--C--tmp-mco-proto--/*.jsonl` |
+| Mutiertes Ergebnis wird persistiert | Session-JSONL enthält `[mco-compressed]`, nicht das Original | `[MESS]` `pi-home/sessions/<probe-session>/*.jsonl` |
 | ⇒ Original nur extern wiederherstellbar | MCO muss eigenen Store führen | `[MESS]` siehe 06, §4.3 |
 | `details` ist bei `bash` `null` | kein Secret-Leak-Pfad über `details` bei Pi | `[MESS]` `details type: NoneType` |
 

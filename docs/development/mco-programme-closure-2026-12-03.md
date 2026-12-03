@@ -381,7 +381,7 @@ Every item below was hit in a real run and cost at least one experiment.
    shape, one question shape (count + sum). The aggregator refuses everything else by
    design, so the measured population is the accepted population.
 3. **The TK19 corpus is 784 tool results from 5 sessions of one repository**
-   (`--C--study-repo-c--`), of which 17 results were publishable. It is a byte corpus, not a
+   (`study-repo-c`), of which 17 results were publishable. It is a byte corpus, not a
    token corpus.
 4. **Task counts are small and unbalanced.** TK19: 15 pairs; TK20: 4 pairs and,
    separately, 6 pairs; R49: 3 pairs with n = 1 per scenario. No run has repeated

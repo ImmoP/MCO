@@ -2,6 +2,7 @@
   "name": "mco",
   "version": "0.0.0",
   "private": true,
+  "license": "MIT",
   "description": "MCO monorepo workspace root (scaffold only: no runtime code, no build step).",
   "type": "module",
   "engines": {

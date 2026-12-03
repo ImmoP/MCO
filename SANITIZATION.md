@@ -40,30 +40,27 @@ backslash-escaped, and as Windows path literals. Those forms were substituted as
 Every one of the 16 unrelated repositories has its own label: ten `study-repo-a` … `study-repo-j`
 and six `study-mco-1` … `study-mco-6`. The stems are unique and one-to-one — `sessions.json`
 holds 208 sessions, each file carries exactly one label, and no file appears under two labels. The
-six `study-mco-*` stems denote this project's own working directories (their pre-sanitization
-`--C--MCO…` forms survive in the TK21 report table below); the ten `study-repo-*` stems denote
-other repositories.
+six `study-mco-*` stems denote this project's own working directories; the ten `study-repo-*`
+stems denote other repositories.
 
-Two properties of the *recorded* labels fall short of "one consistent spelling per repository",
-and were left as recorded rather than normalised:
+One property of the *recorded data files* falls short of "one consistent spelling per
+repository":
 
-1. **The decoration around a stem varies with the path being encoded.** `study-repo-c` appears as
-   `--C--study-repo-c--` (6) and `--study-repo-c--` (10); `study-repo-a` as `--study-repo-a--`
-   (1) and `-study-repo-a` (20); `study-repo-j` as `--study-repo-j--` (1) and `-study-repo-j`
-   (28). The prefixes are OMP's session-directory encoding of the drive letter (`--C--`, `--E--`)
-   and the trailing `--` is part of that encoding, so the stem is the identity and the two forms
-   are the same repository in a path context and in a data context.
-2. **One report table still uses raw directory labels.** The repository table in
-   `docs/research/mco-closure/tk21/TK21-REPORT.md` keeps five pre-sanitization names. Three map
-   exactly onto a pseudonym by train/test sessions and removed tokens per call:
-   `--C--MCO-tk12-windows--` = `study-mco-1` (45/30, 0), `--C--MCO--` = `study-mco-3` (30/20,
-   179) and `--E--MCO-tk12-windows--` = `study-mco-2` (9/7, 935). The remaining two, `-tmp`
-   (12/9) and `--C--WINDOWS-system32--` (3/2), **cannot** be matched one-to-one from the published
-   aggregates: `repoHoldoutAll` has no 12/9 row, and its 3/2 rows (`study-repo-c` 527,
-   `study-repo-d` 3612) do not both agree with the table. No identity is claimed for them. They
-   are scratch and system paths rather than third-party repository names, but they are not
-   pseudonyms. The table was not rewritten — it is a published report — so this note is the
-   record.
+1. **The decoration around a stem varies with the path being encoded.** Inside the recorded
+   session data, a stem may carry OMP's session-directory encoding of the drive letter around it,
+   and the same stem also appears with a single-dash form. The stem is the identity; the
+   decoration is path context. It was left as recorded, because normalising it would rewrite
+   recorded bytes without changing any aggregate.
+
+The **report tables** carry only pseudonyms. The repository table in
+`docs/research/mco-closure/tk21/TK21-REPORT.md` names the three repositories that map exactly onto
+a pseudonym by train/test sessions and removed tokens per call: `study-mco-1` (45/30, 0),
+`study-mco-3` (30/20, 179) and `study-mco-2` (9/7, 935). Its two remaining rows are scratch
+directories, not repositories, and carry the neutral labels `<scratch-dir>` (12/9) and
+`<system-path>` (3/2). Neither can be matched one-to-one to a `study-repo-*` pseudonym from the
+published aggregates — `repoHoldoutAll` has no 12/9 row, and its 3/2 rows (`study-repo-c` 527,
+`study-repo-d` 3612) do not both agree with the table — so no identity is claimed for them. Row
+order, train/test counts, removed tokens per call and estimated savings are unchanged.
 
 `StudyRepoA`/`StudyRepoE`, which an earlier version of this table listed, do not occur anywhere in
 the snapshot; that row was wrong and has been corrected above.
