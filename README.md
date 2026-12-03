@@ -207,25 +207,29 @@ A red suite is not a release signal here — this repository is an archive, not 
 
 ## Licensing
 
-**No `LICENSE` file is included, deliberately.** Every workspace package declares
-`"license": "UNLICENSED"` and `"private": true`, and the two decisions that would permit a
-public grant are recorded as *not granted*:
+MCO-owned contributions are released under the **MIT licence** ([`LICENSE`](LICENSE)). Every
+workspace package declares `"license": "MIT"`; all five remain `"private": true`, because no npm
+publication is planned or authorised.
 
-- **E6**, the legal confirmation of the Apache-2.0 `LICENSE` interpretation for the Headroom
-  reference, is `nicht erteilt` (`docs/planning/external-approvals.md`).
-- **E8**, verification of the right to use the `@mco` npm scope before publishing, is
-  `nicht erteilt`.
-- No licence for MCO's own code was ever decided; adding one now would be a decision the
-  programme did not take.
+The MIT grant covers **MCO-authored material only**. It does not relicense anything third-party,
+and it is not an npm namespace claim. Two recorded decisions stay *not granted* and are narrowed
+here to what they actually gate:
 
-Third-party content was checked before deciding: no vendored or copied source is present; the two
-fixture manifests record **57 of 57** fixtures as `origin: mco-authored` and none as
-`headroomlabs-ai/headroom`, so no Apache-2.0 `LICENSE`/`NOTICE` obligation is triggered by
-published bytes; the three foreign host manuals (`ext.md`, `task.md`, `tasktool.md`) that the
-reports cite were never tracked and are not part of this snapshot.
+- **E6** — the legal confirmation of the deviating Apache-2.0 `LICENSE` text of the Headroom
+  reference (`docs/planning/external-approvals.md`) — is `nicht erteilt`. It gates
+  **redistribution of Headroom-derived code**. Nothing Headroom-derived is redistributed: no
+  vendored or copied source is present, and the two fixture manifests record **57 of 57** fixtures
+  as `origin: mco-authored` and none as `headroomlabs-ai/headroom`. No `LICENSE-Headroom`,
+  `NOTICE-Headroom` or modified-file marking obligation is therefore triggered by published
+  bytes. The three foreign host manuals (`ext.md`, `task.md`, `tasktool.md`) that the reports cite
+  were never tracked and are not part of this snapshot.
+- **E8** — verification of the right to use the `@mco` npm scope — is `nicht erteilt` and gates
+  **npm publication only**. Publishing this repository's source on GitHub is not an npm publish,
+  and the package names are not published under any scope. E8 stays open for any future publish.
 
-Consequence: this snapshot carries **no redistribution permission**. Treat it as an
-all-rights-reserved research record until the licence question is decided by the rights holder.
+Dependencies are ordinary external dependencies, not redistributed material: the lockfile's
+external graph is empty (only `link: true` workspace entries), so no third-party licence,
+attribution or NOTICE text accompanies the code.
 
 ## Publication snapshot
 
